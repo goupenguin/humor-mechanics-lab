@@ -347,6 +347,128 @@ L03_HTML = f"""<!DOCTYPE html>
 """
 
 
+L03_CARD1_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+html, body, .canvas {{ width: 1456px; }}
+.vs-grid {{ display: grid; grid-template-columns: 1fr 1fr; gap: 26px; width: 100%; }}
+.sec-title {{ font-size: 22px; font-weight: 700; margin-bottom: 14px; line-height: 1.4; }}
+.row-box {{
+  margin-top: 12px; padding: 14px 18px; border-radius: 14px;
+  background: rgba(255,255,255,0.045); border: 1px solid rgba(186,208,255,0.16);
+  font-size: 16px; color: #dbe5f5; line-height: 1.58;
+}}
+.deadlock {{
+  margin-top: 14px; padding: 14px 18px; border-radius: 14px;
+  background: rgba(255,107,107,0.11); border: 1px solid rgba(255,125,125,0.45);
+  font-size: 16px; color: #ffd4d4; line-height: 1.55;
+}}
+.bridge-bar {{
+  margin-top: 24px; padding: 18px 26px; border-radius: 18px;
+  background: linear-gradient(145deg, rgba(46,215,189,0.14), rgba(91,140,255,0.12));
+  border: 1.5px solid rgba(46,215,189,0.55);
+  font-size: 17.5px; color: #f1f7ff; line-height: 1.6;
+}}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">⚖️ 两千年旧理论死结：为什么“优越论”太刻薄、“释压论”太偏科？</div>
+<div class="subtitle">Hobbes (1651)《利维坦》与 Freud (1905)《诙谐及其与无意识的关系》的贡献与各自缺失的那把锁</div>
+
+<div class="vs-grid">
+  <div class="card card-orange">
+    <span class="badge b-orange">古典优越论 · Thomas Hobbes (1651)</span>
+    <div class="sec-title">👑 “突然的荣耀感”（Sudden Glory）</div>
+    <div class="row-box">
+      <strong>核心机制：</strong>看到他人体面破功，或回望“两小时前犯傻的自己” → 瞬间产生比较优势，引爆笑声。
+    </div>
+    <div class="row-box">
+      <strong>解释成功处：</strong>说清了为何精妙几何辅助线不笑（三角形不会出丑），而“千万客户被指去修空调”会笑。
+    </div>
+    <div class="deadlock">
+      <strong>❌ 致命死结（缺安全锁）：</strong>街上看见老人真摔断腿，身体优越感更强，但正常人只会心疼救援，绝不会笑。
+    </div>
+  </div>
+
+  <div class="card card-blue">
+    <span class="badge b-blue">心理经济学释压论 · Sigmund Freud (1905)</span>
+    <div class="sec-title">🎭 “节省压抑能量”（Saved Inhibition）</div>
+    <div class="row-box">
+      <strong>核心机制：</strong>用严密逻辑外壳骗睡脑内“道德审查官” 0.5 秒 → 平时压抑真心话的心理能量省下来化作大笑。
+    </div>
+    <div class="row-box">
+      <strong>原著双案例：</strong>① <em>三文鱼配蛋黄酱</em>（借来的救急钱偷换成“我有钱”）；② <em>媒人漏嘴</em>（护住银餐具却抖出信用破产）。
+    </div>
+    <div class="deadlock">
+      <strong>❌ 致命死结（偏科潜意识）：</strong>猫咪跳空进纸箱、买跑步机挂衣服等全年龄日常好梗，毫无阴暗压抑却照样爆笑。
+    </div>
+  </div>
+</div>
+
+<div class="bridge-bar">
+  🔑 <strong>统合破局点 → McGraw &amp; Warren (2010)：</strong>霍布斯和弗洛伊德抓住了<strong>“破格 / 越界（Violation）”</strong>，却漏掉了必须同时亮起的<strong>“安全无损绿灯（Benign）”</strong>——两者取交集（<strong>破格 ∩ 安全</strong>），三大古典流派瞬间合龙。
+</div>
+</div></body></html>
+"""
+
+L03_CARD2_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+html, body, .canvas {{ width: 1456px; }}
+.engine-grid {{ display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 22px; width: 100%; }}
+.e-title {{ font-size: 20.5px; font-weight: 700; margin-bottom: 10px; line-height: 1.4; }}
+.e-body {{ font-size: 15.8px; color: #d6e2f5; line-height: 1.6; }}
+.e-miss {{
+  margin-top: 12px; padding: 10px 14px; border-radius: 12px;
+  background: rgba(255,255,255,0.055); font-size: 14.8px; color: #ffe08a; line-height: 1.5;
+}}
+.next-unit {{
+  margin-top: 24px; padding: 20px 26px; border-radius: 18px;
+  background: linear-gradient(145deg, rgba(255,212,59,0.13), rgba(91,140,255,0.12));
+  border: 1.5px solid rgba(255,212,59,0.65);
+  display: grid; grid-template-columns: 1.05fr 1.2fr; gap: 24px; align-items: center;
+}}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">⚙️ 第一单元收官总咬合：三把认知锁 × 第二单元语言学图纸预告</div>
+<div class="subtitle">HUMOR-301 Unit 1 Synthesis (L01 + L02 + L03) → Unit 2 Formal Linguistics Bridge (L04)</div>
+
+<div class="engine-grid">
+  <div class="card card-blue">
+    <span class="badge b-blue">第一把锁 · L01 心智排错</span>
+    <div class="e-title">🕵️ 暗中潜入假设 H₀ 翻转</div>
+    <div class="e-body">铺垫诱导工作记忆偷偷脑补默认画面 H₀，包袱词迫使大脑瞬间抓出并删掉那个脑补 bug。</div>
+    <div class="e-miss">⚠️ 缺了这把锁 → 变成“查清空调漏水”的普通现实排障，无反转惊喜。</div>
+  </div>
+
+  <div class="card card-teal">
+    <span class="badge b-teal">第二把锁 · L02 脉冲导数</span>
+    <div class="e-title">⚡ 倒 U 甜点与 ΔC ÷ Δt 剃刀</div>
+    <div class="e-body">难度卡在 0.8 秒秒懂甜点区；引爆词死死钉在句尾最后一个词，把脑内小剧场留白还给听众。</div>
+    <div class="e-miss">⚠️ 缺了这把锁 → 句尾多解释 5 个字或自配“哈哈哈”，分母 Δt 暴涨踩灭笑意。</div>
+  </div>
+
+  <div class="card card-orange">
+    <span class="badge b-orange">第三把锁 · L03 良性冒犯</span>
+    <div class="e-title">🛡️ 破格 ∩ 安全 + 距离调音</div>
+    <div class="e-body">既要体面/规矩破功（红灯），又要零实质伤害（绿灯）；小糗事拉到零距离自嘲，大危机拉远假想距离。</div>
+    <div class="e-miss">⚠️ 缺了这把锁 → 几何辅助线（无破格不笑）或刻薄霸凌（无安全翻车）。</div>
+  </div>
+</div>
+
+<div class="next-unit">
+  <div>
+    <div style="font-size:18.5px;font-weight:700;color:#ffe066;margin-bottom:6px">🧐 BVT 的学术软肋：概念泛化陷阱</div>
+    <div style="font-size:15.5px;color:#dbe5f5;line-height:1.58">把纯语言双关也硬叫“冒犯语言规范”，会让 BVT 退化为“事后裁判”——能打分安不安全，却没给写作者一张<strong>造梗零件组装图纸</strong>。</div>
+  </div>
+  <div style="border-left:1.5px solid rgba(255,212,59,0.35);padding-left:22px">
+    <div style="font-size:18.5px;font-weight:700;color:#63f5df;margin-bottom:6px">📐 下一讲预告 → 第四讲 (L04) 形式语言学双璧</div>
+    <div style="font-size:15.5px;color:#dbe5f5;line-height:1.58">精读 <strong>Raskin (1985) SSTH 双脚本对立</strong> 与 <strong>Attardo &amp; Raskin (1991) GTVH 六层知识资源模型</strong>（SO → LM → SI → TA → NS → LA）。</div>
+  </div>
+</div>
+</div></body></html>
+"""
+
+
 def launch_browser(p):
     for ch in ("msedge", "chrome", None):
         try:
@@ -358,15 +480,15 @@ def launch_browser(p):
     raise RuntimeError("No Chromium/Edge browser available for Playwright")
 
 
-def render_card(browser, html_str: str, out_path: Path) -> None:
-    page = browser.new_page(viewport={"width": 1280, "height": 900}, device_scale_factor=2)
+def render_card(browser, html_str: str, out_path: Path, width: int = 1280) -> None:
+    page = browser.new_page(viewport={"width": width, "height": 900}, device_scale_factor=2)
     page.set_content(html_str, wait_until="load")
     box = page.locator(".canvas").bounding_box()
     height = int(box["height"])
-    page.set_viewport_size({"width": 1280, "height": height})
+    page.set_viewport_size({"width": width, "height": height})
     page.locator(".canvas").screenshot(path=str(out_path))
     page.close()
-    print(f"[OK] Rendered {out_path} (1280x{height} @2x)")
+    print(f"[OK] Rendered {out_path} ({width}x{height} @2x)")
 
 
 def main() -> None:
@@ -376,6 +498,8 @@ def main() -> None:
             render_card(browser, L01_HTML, ASSETS_DIR / "L01_suls_vs_inside_jokes.png")
             render_card(browser, L02_HTML, ASSETS_DIR / "L02_brain_and_inverted_u.png")
             render_card(browser, L03_HTML, ASSETS_DIR / "L03_benign_violation_and_distance.png")
+            render_card(browser, L03_CARD1_HTML, ASSETS_DIR / "L03_card1_hobbes_vs_freud.png", width=1456)
+            render_card(browser, L03_CARD2_HTML, ASSETS_DIR / "L03_card2_unit1_engine.png", width=1456)
         finally:
             browser.close()
 
