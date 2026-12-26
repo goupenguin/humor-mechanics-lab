@@ -1,0 +1,289 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Render crisp 2x PNG diagrams for HUMOR-301 seminar lectures (course/assets/*.png)
+following clean dark-navy frosted-glass hierarchy: large CJK typography, generous padding,
+true Unicode arrows (→), symmetric margins, and zero text/line overlap.
+"""
+
+import sys
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
+
+ROOT = Path(__file__).resolve().parent.parent
+ASSETS_DIR = ROOT / "course" / "assets"
+ASSETS_DIR.mkdir(parents=True, exist_ok=True)
+
+COMMON_CSS = """
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1280px;
+  background: #071018;
+  color: #f6f8ff;
+  font-family: "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", sans-serif;
+}
+.canvas {
+  width: 1280px;
+  padding: 48px 52px;
+  position: relative;
+  overflow: hidden;
+}
+.bg-glow-tl {
+  position: absolute; top: -120px; left: -100px; width: 640px; height: 440px;
+  background: radial-gradient(circle, rgba(91,140,255,0.22) 0%, rgba(7,16,24,0) 70%);
+  pointer-events: none;
+}
+.bg-glow-tr {
+  position: absolute; top: -100px; right: -80px; width: 540px; height: 400px;
+  background: radial-gradient(circle, rgba(46,215,189,0.17) 0%, rgba(7,16,24,0) 70%);
+  pointer-events: none;
+}
+.title { font-size: 35px; font-weight: 700; letter-spacing: 0.4px; margin-bottom: 10px; position: relative; }
+.subtitle { font-size: 18.5px; color: rgba(200,212,232,0.8); margin-bottom: 30px; line-height: 1.5; position: relative; }
+.card {
+  background: linear-gradient(145deg, rgba(255,255,255,0.08) 0%, rgba(46,215,189,0.03) 100%);
+  border: 1.5px solid rgba(186,208,255,0.22);
+  border-radius: 22px;
+  padding: 22px 26px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.18);
+  position: relative;
+}
+.card-blue { border-color: rgba(91,140,255,0.68); background: linear-gradient(145deg, rgba(91,140,255,0.14), rgba(7,16,24,0.88)); }
+.card-gold { border-color: rgba(255,212,59,0.75); background: linear-gradient(145deg, rgba(255,212,59,0.15), rgba(7,16,24,0.88)); }
+.card-teal { border-color: rgba(46,215,189,0.8); background: linear-gradient(145deg, rgba(46,215,189,0.16), rgba(7,16,24,0.88)); }
+.card-orange { border-color: rgba(255,155,82,0.75); background: linear-gradient(145deg, rgba(255,155,82,0.14), rgba(7,16,24,0.88)); }
+.badge {
+  display: inline-block; font-size: 14px; font-weight: 700; padding: 4px 12px;
+  border-radius: 999px; margin-bottom: 10px;
+}
+.b-blue { background: rgba(91,140,255,0.22); color: #9ec0ff; }
+.b-gold { background: rgba(255,212,59,0.22); color: #ffe066; }
+.b-teal { background: rgba(46,215,189,0.22); color: #63f5df; }
+.b-orange { background: rgba(255,155,82,0.22); color: #ffc18a; }
+"""
+
+L01_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+.flow-col {{ display: flex; flex-direction: column; gap: 16px; width: 100%; }}
+.arrow-down {{ text-align: center; font-size: 23px; color: #5b8cff; font-weight: 700; line-height: 1.2; padding: 2px 0; }}
+.grid-3 {{ display: grid; grid-template-columns: 1fr 1fr 1.08fr; gap: 20px; margin-top: 4px; width: 100%; }}
+.node-title {{ font-size: 21px; font-weight: 700; margin-bottom: 10px; line-height: 1.4; }}
+.node-desc {{ font-size: 16.5px; color: rgba(200,212,232,0.88); line-height: 1.6; }}
+.teal {{ color: #63f5df; font-weight: 700; }}
+.footer-note {{
+  margin-top: 22px; padding: 18px 24px; border-radius: 16px;
+  background: rgba(255,255,255,0.045); border: 1px solid rgba(186,208,255,0.18);
+  font-size: 16.5px; color: rgba(200,212,232,0.88); line-height: 1.55; width: 100%;
+}}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">🧠 第一讲核心机制图：为什么“意外 + 解开谜团”不一定好笑？</div>
+<div class="subtitle">从 Suls (1972) 失谐-消解两阶段模型 → Hurley, Dennett &amp; Adams (2011)《Inside Jokes》心智排错分流</div>
+
+<div class="flow-col">
+  <div class="card card-blue">
+    <span class="badge b-blue">1. 输入与即时扩散激活 (JITSA)</span>
+    <div class="node-title">接收前半句铺垫 → 大脑在工作记忆中自动搭建临时“心智空间”</div>
+    <div class="node-desc">• 若结尾毫无意外（例：“买台跑步机，每天坚持跑步”）→ 预测完全命中 → <b>平淡接收，不发笑</b></div>
+  </div>
+
+  <div class="arrow-down">↓ 结尾出现意外冲突（遇到失谐 Incongruity）</div>
+
+  <div class="card card-gold">
+    <span class="badge b-gold">2. 关键分水岭（《Inside Jokes》破局点）</span>
+    <div class="node-title">半秒内找到规则讲通了，但被推翻的假设是怎么来的？有没有现实损失？</div>
+    <div class="node-desc">同样完成了“失谐 → 消解”，根据 <b>是否暗中脑补（Covert）</b> 与 <b>是否安全无损</b>，大脑走向三条截然不同的分支：</div>
+  </div>
+
+  <div class="grid-3">
+    <div class="card card-orange">
+      <span class="badge b-orange">分支 A · 现实排障（不笑）</span>
+      <div class="node-title">🛠️ 地板有水 → 空调管松了</div>
+      <div class="node-desc">1. 推门前<b>并未暗自脑补</b>默认故事，是先见异常再找原因<br>2. 有真实麻烦（得拿拖把擦地）<br>→ <b>反应：叹气干活</b></div>
+    </div>
+
+    <div class="card">
+      <span class="badge b-blue">分支 B · 公开解谜（Aha!）</span>
+      <div class="node-title">🔍 侦探小说揭晓真凶</div>
+      <div class="node-desc">1. 从第一页就拉响警报，全程处于<b>主动防备猜谜（Overt）</b><br>2. 解开的是明面智力题<br>→ <b>反应：哦！恍然大悟</b></div>
+    </div>
+
+    <div class="card card-teal">
+      <span class="badge b-teal">分支 C · 心智排错奖赏（Ha-ha!）</span>
+      <div class="node-title">😂 吸肚子两小时 → Wi-Fi 码</div>
+      <div class="node-desc">1. 毫无防备<b>自己暗中塞入默认假设 H₀</b>（她在偷拍我）<br>2. 当场穿帮抓自己现行 + 零危险<br>→ <span class="teal">反应：发放排错奖金，扑哧发笑</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="footer-note">
+  💡 <b>为什么一解释笑话就死？</b> 一旦作者提前写“我本来以为…”或事后多嘴解释，就把听众本该<b>暗中私自脑补（Covert）</b>的假设变成了<b>台面明牌（Overt）</b>，直接从分支 C 退化为普通陈述。
+</div>
+</div></body></html>
+"""
+
+L02_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+.two-col {{ display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 24px; align-items: stretch; width: 100%; }}
+.sec-title {{ font-size: 21px; font-weight: 700; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }}
+.bar-row {{ margin-bottom: 16px; }}
+.bar-label {{ display: flex; justify-content: space-between; font-size: 15.5px; margin-bottom: 6px; color: #e6eeff; }}
+.bar-track {{ width: 100%; height: 20px; background: rgba(255,255,255,0.07); border-radius: 10px; overflow: hidden; }}
+.bar-fill {{ height: 100%; border-radius: 10px; }}
+.brain-flow {{ display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; width: 100%; }}
+.converge {{
+  margin-top: 16px; padding: 18px 24px; border-radius: 18px; width: 100%;
+  border: 1.5px solid rgba(46,215,189,0.75);
+  background: linear-gradient(145deg, rgba(46,215,189,0.16), rgba(7,16,24,0.9));
+  text-align: center; position: relative;
+}}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">⚡ 第二讲定量动力学图：倒 U 型甜点区、压缩率导数与脑成像双通路</div>
+<div class="subtitle">Goel &amp; Dolan (2001) fMRI 硬件阀门 × Wyer &amp; Collins (1992) 倒 U 曲线 × Schmidhuber (2009) I ≈ ΔC ÷ Δt</div>
+
+<div class="two-col">
+  <div class="card" style="padding:22px 24px">
+    <div class="sec-title">📈 Wyer &amp; Collins 理解难度倒 U 型曲线</div>
+    <svg viewBox="0 0 580 330" width="100%" height="315" style="display:block">
+      <defs>
+        <linearGradient id="curveGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#ff9b52"/>
+          <stop offset="46%" stop-color="#2ed7bd"/>
+          <stop offset="100%" stop-color="#a66bff"/>
+        </linearGradient>
+        <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#2ed7bd" stop-opacity="0.26"/>
+          <stop offset="100%" stop-color="#2ed7bd" stop-opacity="0.0"/>
+        </linearGradient>
+      </defs>
+
+      <!-- Y Axis title placed cleanly at top-left -->
+      <text x="20" y="22" fill="#c8d4e8" font-size="13.5" font-weight="600">▲ 好笑程度 (VmPFC 奖赏脉冲)</text>
+
+      <!-- Axes -->
+      <line x1="42" y1="268" x2="556" y2="268" stroke="#5c7099" stroke-width="2"/>
+      <line x1="42" y1="268" x2="42" y2="36" stroke="#5c7099" stroke-width="2"/>
+
+      <!-- Threshold dashed line -->
+      <line x1="42" y1="164" x2="552" y2="164" stroke="#ffd43b" stroke-width="1.5" stroke-dasharray="6,6" opacity="0.72"/>
+      <rect x="424" y="141" width="124" height="20" rx="5" fill="#071018" fill-opacity="0.88"/>
+      <text x="430" y="156" fill="#ffd43b" font-size="13" font-weight="600">VmPFC 点火阈值</text>
+
+      <!-- Curve (peak at x=265, y=86) -->
+      <path d="M 64 252 C 145 244, 195 86, 265 86 C 335 86, 415 240, 520 252 L 520 268 L 64 268 Z" fill="url(#areaGrad)"/>
+      <path d="M 64 252 C 145 244, 195 86, 265 86 C 335 86, 415 240, 520 252" fill="none" stroke="url(#curveGrad)" stroke-width="4.5" stroke-linecap="round"/>
+
+      <!-- Peak D label cleanly ABOVE peak with dark pill backing -->
+      <rect x="141" y="40" width="256" height="32" rx="8" fill="#091a22" stroke="#2ed7bd" stroke-opacity="0.55" stroke-width="1.2"/>
+      <text x="269" y="61" text-anchor="middle" fill="#63f5df" font-size="14" font-weight="700">★ 版本 D：0.8s 甜点波峰 (句末留白)</text>
+      <circle cx="265" cy="86" r="8.5" fill="#2ed7bd" stroke="#ffffff" stroke-width="2.5"/>
+
+      <!-- Point A label cleanly ABOVE-LEFT of curve foot -->
+      <rect x="52" y="204" width="132" height="26" rx="6" fill="#071018" fill-opacity="0.9"/>
+      <text x="58" y="222" fill="#ffc18a" font-size="13.5" font-weight="700">版本 A (0.1s 直给)</text>
+      <circle cx="80" cy="250" r="6.5" fill="#ff9b52"/>
+      <text x="52" y="290" fill="#9fb0cc" font-size="12.5">全说破 · 零挑战</text>
+
+      <!-- Point B label cleanly to the RIGHT of right slope -->
+      <circle cx="344" cy="176" r="6.5" fill="#ffd43b"/>
+      <rect x="358" y="166" width="166" height="26" rx="6" fill="#071018" fill-opacity="0.9"/>
+      <text x="364" y="184" fill="#ffe066" font-size="13" font-weight="700">版本 B (句中拖尾泄气)</text>
+
+      <!-- Point C label cleanly ABOVE right tail -->
+      <rect x="398" y="212" width="144" height="26" rx="6" fill="#071018" fill-opacity="0.9"/>
+      <text x="404" y="230" fill="#d0bfff" font-size="13.5" font-weight="700">版本 C (4.0s 谜语)</text>
+      <circle cx="496" cy="250" r="6.5" fill="#a66bff"/>
+      <text x="418" y="290" fill="#9fb0cc" font-size="12.5">R410A 压力表 · 疲劳</text>
+
+      <!-- X Axis title cleanly at bottom center -->
+      <text x="295" y="320" text-anchor="middle" fill="#c8d4e8" font-size="13.5" font-weight="600">理解消解难度 / 耗时 Δt →</text>
+    </svg>
+  </div>
+
+  <div class="card" style="padding:22px 24px">
+    <div class="sec-title">🧮 四版本压缩率导数手算 (I = ΔC ÷ Δt)</div>
+
+    <div class="bar-row">
+      <div class="bar-label"><span><b>1. 版本 D · 句末留白</b> (24 bits ÷ 0.8s)</span><span style="color:#63f5df;font-weight:700">30.0 bits/s</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:100%;background:linear-gradient(90deg,#2ed7bd,#5b8cff)"></div></div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-label"><span><b>2. 版本 B · 句中拖尾</b> (14 bits ÷ 2.0s)</span><span style="color:#ffe066;font-weight:700">7.0 bits/s</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:23.3%;background:#ffd43b"></div></div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-label"><span><b>3. 版本 C · 冷门词烧脑</b> (24 bits ÷ 4.0s)</span><span style="color:#d0bfff;font-weight:700">6.0 bits/s</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:20%;background:#a66bff"></div></div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-label"><span><b>4. 版本 A · 开头全说破</b> (2 bits ÷ 0.5s)</span><span style="color:#ffc18a;font-weight:700">4.0 bits/s</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:13.3%;background:#ff9b52"></div></div>
+    </div>
+
+    <div style="margin-top:22px;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,0.045);border:1px solid rgba(186,208,255,0.14);font-size:15px;color:#c8d4e8;line-height:1.6">
+      ✂️ <b>句号后为什么必须闭嘴？</b><br>接通后的 1~2 秒大脑自动开启 <b>认知详述（脑内小剧场衍生画面）</b>；句尾多塞“哈哈哈”或解释词会强行打断脑内延展带宽。
+    </div>
+  </div>
+</div>
+
+<div class="brain-flow">
+  <div class="card card-blue" style="padding:18px 22px">
+    <div style="font-size:18px;font-weight:700;margin-bottom:6px">🔤 表层语音双关通路（谐音梗）</div>
+    <div style="font-size:15px;color:#c8d4e8;line-height:1.5">激活左后颞下回 + 左额下回（布洛卡区附近）→ 仅在声音外壳层打转，脉冲较弱</div>
+  </div>
+  <div class="card card-gold" style="padding:18px 22px">
+    <div style="font-size:18px;font-weight:700;margin-bottom:6px">🌐 深层语义概念通路（动机与常识反转）</div>
+    <div style="font-size:15px;color:#c8d4e8;line-height:1.5">激活双侧后颞中回（Bilateral Posterior MTG）→ 调动世界常识跨界重整，高压缩落差</div>
+  </div>
+</div>
+<div class="converge">
+  <div style="font-size:18.5px;font-weight:700;color:#63f5df">↓ 双路汇流总阀门：腹内侧前额叶（VmPFC · 多巴胺奖赏中枢）</div>
+  <div style="font-size:15px;color:#d6e4ff;margin-top:5px">只有“解谜脉冲强度 ΔC ÷ Δt”在短时间内集中猛敲过阈值，才会从“听懂冷笑话”变成真正的发笑愉悦感</div>
+</div>
+</div></body></html>
+"""
+
+
+def launch_browser(p):
+    for ch in ("msedge", "chrome", None):
+        try:
+            if ch:
+                return p.chromium.launch(channel=ch, headless=True)
+            return p.chromium.launch(headless=True)
+        except Exception:
+            continue
+    raise RuntimeError("No Chromium/Edge browser available for Playwright")
+
+
+def render_card(browser, html_str: str, out_path: Path) -> None:
+    page = browser.new_page(viewport={"width": 1280, "height": 900}, device_scale_factor=2)
+    page.set_content(html_str, wait_until="load")
+    box = page.locator(".canvas").bounding_box()
+    height = int(box["height"])
+    page.set_viewport_size({"width": 1280, "height": height})
+    page.locator(".canvas").screenshot(path=str(out_path))
+    page.close()
+    print(f"[OK] Rendered {out_path} (1280x{height} @2x)")
+
+
+def main() -> None:
+    with sync_playwright() as p:
+        browser = launch_browser(p)
+        try:
+            render_card(browser, L01_HTML, ASSETS_DIR / "L01_suls_vs_inside_jokes.png")
+            render_card(browser, L02_HTML, ASSETS_DIR / "L02_brain_and_inverted_u.png")
+        finally:
+            browser.close()
+
+
+if __name__ == "__main__":
+    main()

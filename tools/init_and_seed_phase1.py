@@ -150,7 +150,7 @@ LITERATURE_SEED = [
         "Critique of Judgment (Expectation Transformed into Nothing)",
         "Immanuel Kant", 1790, "Kritik der Urteilskraft, §54",
         "笑产生于『一种高度紧绷的期待，突然之间化为乌有（plötzliche Verwandlung einer gespannten Erwartung in nichts）』。",
-        "Laughter = High_Tension_Expectation -> Instant_Zero_Threat_Collapse",
+        "Laughter = High_Tension_Expectation → Instant_Zero_Threat_Collapse",
         "只讲了期待落空，但没解释为什么有的期待落空让人愤怒（比如外卖撒了），有的却让人发笑。",
         "铺垫（Setup）的任务不是搞笑，而是『把期待的弓拉满』——铺垫越像真的、越严肃正经，最后一秒抽掉梯子时弹性势能释放越猛。",
         "中文网帖经典『一本正经胡说八道』或知乎长文神转折：前面三百字极其严谨的学术/职场推理，最后一句突然落到『所以我决定今天中午吃麻辣烫』。",
@@ -207,7 +207,7 @@ LITERATURE_SEED = [
         "Logic and Conversation (Cooperative Principle & Conversational Implicature)",
         "H. Paul Grice", 1975, "Syntax and Semantics, Vol. 3, 41-58",
         "人类正常沟通默认遵守合作原则四准则（量：信息适量；质：说真话；关系：切题；方式：清晰无歧义）。冷面幽默、反讽与神吐槽的核心技术，就是『表面一本正经地公然违背其中一条准则』，逼听众自己算出言外之意。",
-        "Deadpan_Irony = Ostensible_Violation_of(Quantity | Quality | Relation | Manner) -> Implicature_Pop",
+        "Deadpan_Irony = Ostensible_Violation_of(Quantity | Quality | Relation | Manner) → Implicature_Pop",
         "并非所有违背准则都好笑（胡言乱语也违背准则），必须保证听众能瞬间反推出说话人的真实意图。",
         "专门治 AI 说话太满、太爱解释的毛病！训练 AI 用『故意少说半句（违背量准则）』或『极度精确地答非所问（违背关系准则）』制造高级冷幽默。",
         "中文互联网神回复：问『这道菜怎么做得这么难吃还能开下去？』答『可能老板掌握了某种不靠回头客也能交房租的商业模式，比如房东就是他自己。』/ 问『你觉得我唱歌怎么样？』答『我觉得你很有勇气。』（违背关系准则实现礼貌暴击）。",
@@ -219,8 +219,8 @@ LITERATURE_SEED = [
         "LIT-PSYCH-01", "PSYCH", "3. 实验心理学",
         "A Two-Stage Model for the Appreciation of Jokes and Cartoons",
         "Jerry M. Suls", 1972, "The Psychology of Humor (Academic Press), 81-100",
-        "失谐-消解（Incongruity-Resolution）两阶段信息处理模型：读者读到结尾遇到预期违背（失谐）-> 触发大脑快速搜索一条认知规则去解释这个违背 -> 若瞬间找到规则使失谐合理化则发笑；若没遇到失谐=平淡；若找不到规则=困惑。",
-        "If Surprise == 0 -> Boring; Else If Rule_Found_Fast -> Laugh; Else -> Confusion",
+        "失谐-消解（Incongruity-Resolution）两阶段信息处理模型：读者读到结尾遇到预期违背（失谐）→ 触发大脑快速搜索一条认知规则去解释这个违背 → 若瞬间找到规则使失谐合理化则发笑；若没遇到失谐=平淡；若找不到规则=困惑。",
+        "If Surprise == 0 → Boring; Else If Rule_Found_Fast → Laugh; Else → Confusion",
         "纯荒诞无厘头（Nonsense humor）有时并不完全消解，但大部分叙事与语言幽默严格服从该两阶段检验。",
         "AI 写完梗必须过两道独立探针：探针1测『能不能提前猜到』（防无失谐），探针2测『陌生读者1秒内能不能找回逻辑桥』（防纯困惑谜语）。",
         "『弱智吧』高赞帖之所以让人发笑，不是因为胡说，而是初看极其离谱（强失谐），细想半秒发现它在字面逻辑上居然自洽（强消解），例如：『只要我睡得够快，寂寞就追不上我』『熬夜对身体不好，所以我建议直接通宵』。没有消解的纯胡话只会让人困惑。",
@@ -279,7 +279,7 @@ LITERATURE_SEED = [
         "The Functional Anatomy of Humor: Segregating Cognitive and Affective Components",
         "Vinod Goel & Raymond J. Dolan", 2001, "Nature Neuroscience, 4(3), 237-238",
         "利用事件相关 fMRI 首次在活体人脑中分离出幽默的两个硬件回路：『听懂梗（认知解谜）』走不同模态的额颞叶通路（语义梗走颞叶后部，语音双关走左额下回布洛卡区附近），但无论哪种梗，只要真正觉得『好笑（愉悦奖赏）』，最终都汇聚激活**腹内侧前额叶（VmPFC）**多巴胺奖赏中枢！",
-        "Brain_Humor = Modality_Specific_Resolution(Frontotemporal) -> Unified_Reward_Spike(VmPFC)",
+        "Brain_Humor = Modality_Specific_Resolution(Frontotemporal) → Unified_Reward_Spike(VmPFC)",
         "fMRI 时间分辨率有限，但证明了谐音双关（浅层语音回路）与深层语义反转（概念整合回路）认知深度截然不同，最终都要靠奖赏落差兑现。",
         "为什么谐音烂梗容易让人翻白眼？因为它在语音皮层太浅层就触发，如果缺乏语义层面的二次合理化，VmPFC 奖赏极弱。AI 必须优先攻克『深层语义概念反转』，慎用低成本纯谐音！",
         "中文脱口秀界共识『谐音梗扣钱』的脑科学证据：纯同音字替换只能蹭一下左额下回语音区；只有像高水平双关那样『音同且两层语义都扎进痛点』才能真正点燃 VmPFC 爆笑。",
@@ -327,10 +327,10 @@ LITERATURE_SEED = [
         "Step by Step to Stand-Up Comedy (Greg Dean 双故事与连接器工程学)",
         "Greg Dean", 2000, "Heinemann Drama",
         "把单口喜剧写作从玄学变成可复现的机械图纸：观众听铺垫脑补的是『第一故事（Story 1）』；铺垫里藏着一个多义连接器（Connector，一个词、一个假设或一个画面细节）；包袱通过这个连接器瞬间把整件事拽进完全意想不到的『第二故事（Story 2）』。",
-        "Setup(Builds_Story_1_via_Connector_C) -> Punch(Reveals_C_Actually_Belongs_to_Story_2)",
+        "Setup(Builds_Story_1_via_Connector_C) → Punch(Reveals_C_Actually_Belongs_to_Story_2)",
         "偏重单口短包袱（One-liner / Setup-Punch），长段叙事需叠加角色态度（Attitude）。",
         "给 AI 提供了可分步执行的逆向造梗法：先找连接器 C（一件事能被误读成的两种截然不同的动机），先写死 Story 2（底），再倒推写出完全不露破绽的 Story 1（铺垫）！",
-        "脱口秀开放麦标准手艺：比如连接器是『每天早上在地铁上被人挤得双脚离地』-> Story 1（通勤惨）-> Story 2（『这是我三十岁以后唯一不用花钱还能体验悬浮飞行的机会』）。",
+        "脱口秀开放麦标准手艺：比如连接器是『每天早上在地铁上被人挤得双脚离地』→ Story 1（通勤惨）→ Story 2（『这是我三十岁以后唯一不用花钱还能体验悬浮飞行的机会』）。",
         "verified_primary"
     ),
     (
@@ -349,7 +349,7 @@ LITERATURE_SEED = [
         "中国传统相声与日式漫才节奏工程学：铺平垫稳、三翻四抖、捧逗/装傻吐槽双人动力学",
         "侯宝林、薛宝琨《相声溯源》及现代漫才（Boke-Tsukkomi）剧作法；实证参见 C3 Dataset (ACL 2023)", 1980, "人民文学出版社 / ACL 2023 Proceedings (Can Language Models Make Fun?)",
         "东方喜剧独步天下的节奏律：(1)『铺平垫稳』——前提哪怕再荒诞，前面的日常细节必须交代得像真事一样瓷实；(2)『三翻四抖』——第1次建立规律，第2次巩固预期，第3次加码蓄力，第4次反方向猛抖包袱（Rule of Three 东方加强版）；(3)『装傻（逗/Boke）+ 吐槽（捧/Tsukkomi）』——吐槽役本质上是观众在台上的替身，用最精准的一句大白话把失谐点喊出来完成二次引爆！",
-        "Rhythm = Establish(1) -> Reinforce(2) -> Escalate_or_Twist(3/4) + Audience_Avatar_Tsukkomi",
+        "Rhythm = Establish(1) → Reinforce(2) → Escalate_or_Twist(3/4) + Audience_Avatar_Tsukkomi",
         "如果前两翻没垫稳或节奏拖沓，第三四抖就会泄气。",
         "直接赋予 AI 中文节奏感！写段子或改文案时善用『三连排比递进 + 第四拍塌方反转』，以及在荒诞描述后补半句『精准人话吐槽』。",
         "经典三翻四抖网帖：『为了省钱我开始自己做饭：第一天买了空气炸锅，第二天买了全套铸铁锅和进口香料，第三天把厨房炸跳闸请师傅修花了五百——算下来只要我再坚持自己做十年饭，就能把点外卖的钱省回来了。』",
@@ -362,7 +362,7 @@ LITERATURE_SEED = [
         "ChatGPT is fun, but it is not funny! Humor is still challenging Large Language Models",
         "Sophie Jentzsch & Kristian Kersting", 2023, "ACL 2023 Workshop (WASSA), arXiv:2306.04563",
         "对 ChatGPT 进行 1,008 次不同提示词的讲笑话采样后发现惊人的『模式坍缩（Mode Collapse）』：超过 90% 的生成结果翻来覆去只是完全相同的 25 个老掉牙英文双关梗！且模型会一本正经地为根本不好笑的假笑话编造头头是道的『笑点解析』。",
-        "Vanilla_LLM_Joke_Request -> 90%_Collapse_into_Top25_Memorized_Cliches + Hallucinated_Explanation",
+        "Vanilla_LLM_Joke_Request → 90%_Collapse_into_Top25_Memorized_Cliches + Hallucinated_Explanation",
         "测试基于早期 GPT-3.5，但后续研究证明即便在更大模型上，直接 zero-shot 让模型『讲个笑话』依然会滑向高概率陈词滥调吸引子。",
         "铁证：永远禁止在系统里直接裸调『请讲一个幽默的段子』！必须用**预期拉黑器（禁止前10种高频套路）+ 远距矩阵强制碰撞**把模型逼出那 25 个老梗的引力井！",
         "中文大模型同理：一让它幽默，它就高频蹦出『小明去医院』『程序员脱发格子衫』『天气冷得像前任的心』三大陈年烂梗——必须列入硬性拉黑词库！",
@@ -372,7 +372,7 @@ LITERATURE_SEED = [
         "LIT-COMP-02", "COMP", "8. 计算幽默学与LLM前沿",
         "Do Androids Laugh at Electric Sheep? Humor 'Understanding' Benchmarks from The New Yorker Caption Contest",
         "Jack Hessel, Ana Marasović, Jena D. Hwang, Lillian Lee, Jeff Da, Rowan Zellers, Robert Mankoff, Yejin Choi", 2023, "ACL 2023 Main Conference, arXiv:2209.06293",
-        "用《纽约客》漫画配文大赛检验多模态与大语言模型的三层幽默能力：匹配 -> 选出更优胜的包袱 -> 解释为什么好笑。发现模型即便能识别表面主题，在『优选出真正微妙、留白更高级的冠军包袱』上仍显著落后于人类审美。",
+        "用《纽约客》漫画配文大赛检验多模态与大语言模型的三层幽默能力：匹配 → 选出更优胜的包袱 → 解释为什么好笑。发现模型即便能识别表面主题，在『优选出真正微妙、留白更高级的冠军包袱』上仍显著落后于人类审美。",
         "Gap(Surface_Topic_Match, Subtle_Winner_Selection_via_World_Knowledge_Implicature) >> 0",
         "主要基于美式知识分子冷幽默漫评。",
         "说明单个 LLM 当评委很容易给『说得最直白、最热闹的平庸笑话』打高分，而漏掉『留白高级的真好笑话』！因此我们的评估探针不能问『这好笑吗打1-10分』，必须用成对盲测 + 留白度/惊奇度专项指标！",
@@ -384,7 +384,7 @@ LITERATURE_SEED = [
         "Getting Serious about Humor: Crafting Humor Datasets with Unfunny Large Language Models",
         "Zachary Horvitz, Jingru Chen, Rahul Aditya, Harshvardhan Srivastava, Robert West, Zhou Yu, Kathleen McKeown", 2024, "ACL 2024 (**Outstanding Paper Award**), arXiv:2403.00794",
         "斩获 ACL 2024 杰出论文奖的天才发现：虽然 LLM 很难凭空写出顶级新笑话，但存在着剧烈的『计算不对称性』——**LLM 极度擅长做逆运算『去幽默化（Unfunning）』**，即只微调人类真笑话里的两三个词，就把笑点精准抹杀变成严肃平淡的普通句子，从而构造出极高质量的最小编辑距离正负对照集！",
-        "Hard(Scratch -> Funny) >> Easy(Human_Funny --Minimal_Edit_Unfunning--> Mundane_Counterpart)",
+        "Hard(Scratch → Funny) >> Easy(Human_Funny --Minimal_Edit_Unfunning-→ Mundane_Counterpart)",
         "Unfunning 本身不直接生成新笑话，但它构造出的最小编辑对（Minimal-Edit Pairs）是训练判别器与教会模型『笑点到底长在哪几个字上』的核武器！",
         "本仓库核心训练方法论的直接顶会背书！我们用『好笑原版 vs 最小改动杀死版』成对入库，无论是教 AI 还是给人类上课，一眼就能看穿那 3 个字的生死线！",
         "比如把『这班是一天也上不下去了，除非发工资那天』微调去幽默化成『上班虽然很累不想去，但为了领工资还是得坚持』——语义几乎没变，但笑点瞬间死透！对比这两句就能摸到中文网感的脉门。",
@@ -395,7 +395,7 @@ LITERATURE_SEED = [
         "Chumor 1.0 & 2.0: Towards Better Benchmarking Chinese Humor Understanding from 弱智吧 (Ruo Zhi Ba) & CFunSet",
         "He et al. / Chinese Humor Benchmark Teams", 2024, "Findings of ACL 2024 / 2025 & arXiv (Chumor / CFunSet)",
         "专门针对中文互联网传奇社区『百度贴吧-弱智吧』构建高难度中文幽默推理解释基准。实验发现顶级大模型在深层中文一词多义、字面化死抠、常识前提偷换面前准确率显著低于人类（~60% vs ~78%），且**常规的一板一眼思维链（Standard CoT）有时反而会破坏对中文跳跃幽默的领悟**！",
-        "Chinese_RuoZhiBa_Humor = Literal_Semantic_Hijack(Idioms_or_CommonSense) -> Logical_Short_Circuit",
+        "Chinese_RuoZhiBa_Humor = Literal_Semantic_Hijack(Idioms_or_CommonSense) → Logical_Short_Circuit",
         "弱智吧体裁偏重短句逻辑脑筋急转弯/哲思冷幽默，需与叙事型生活喜剧配合覆盖全谱系。",
         "揭示了中文互联网独特的『汉字多义性与短句常识短路』特征。同时提醒我们：处理这类幽默必须区分『字面物理义 vs 日常惯用比喻义』，不能靠死板的常规推理。",
         "弱智吧全年龄典型句式拆解：『既然水是生命之源，那喝水呛着算不算生命之源漏电了？』『退一步海阔天空，那一直倒着走能不能走到海边？』——把成语/俗语的比喻义冻结，强行按字面物理义往下推一步。",
@@ -418,7 +418,7 @@ LITERATURE_SEED = [
 MECHANISMS_SEED = [
     (
         "MECH-01", "暗中假设诱导与纠错翻转", "Covert Assumption & Debugging Flip",
-        "1. 铺垫留白 -> 3. 结尾翻转", "LIT-COG-02,LIT-PSYCH-01,LIT-PHIL-02",
+        "1. 铺垫留白 → 3. 结尾翻转", "LIT-COG-02,LIT-PSYCH-01,LIT-PHIL-02",
         "不直接写滑稽字眼，而是用平实自然的叙述让读者大脑自动补全默认背景假设 H0，再在最后半句给出一个与前文完全兼容、却推翻 H0 的具体事实 H1。",
         "第1步：选定日常场景，明确读者顺着经验99%会自动补全的默认画面 H0；第2步：绝不在前半句点破 H0，只平实描述一个动作；第3步：最后几个字亮出真实原因 H1（如背后的 Wi-Fi 二维码），不加任何解释。",
         "读者读前半句时，H0 是他自己不知不觉补全的，还是被你提前写出来了？如果遮住最后六个字，前半句听起来像不像一句毫无破绽的日常实话？",
@@ -438,7 +438,7 @@ MECHANISMS_SEED = [
         "MECH-03", "字面化劫持（弱智吧短路术）", "Literal Semantic Hijack",
         "2. 暗桥切换", "LIT-COMP-04,LIT-LING-01",
         "把中文里大家习以为常的成语、惯用隐喻或生活俗语，突然剥离比喻义，强行按100%物理字面意思接续推理，制造0.8秒逻辑短路。",
-        "抓取含隐喻动词/量词的中文高频熟语 -> 锁定其中已被日常忽略的字面物理含义 -> 顺着字面物理定律推导出一个看似无懈可击的荒诞推论。",
+        "抓取含隐喻动词/量词的中文高频熟语 → 锁定其中已被日常忽略的字面物理含义 → 顺着字面物理定律推导出一个看似无懈可击的荒诞推论。",
         "字面推导那一环在物理/数学上是不是真的自洽？如果连字面逻辑都不通，那就是胡言乱语而不是弱智吧神帖。",
         "强凑谐音错别字（低级谐音梗），而非同一词组的『隐喻义 vs 字面义』合法双轨重叠。",
         "『说明书上写着“请在成人陪同下使用”，可我一个人住，去哪儿找第二个成年人陪我拆这包泡面？』（或者：『既然退一步海阔天空，那我一直往后退是不是就能看到海了？』）"
@@ -447,7 +447,7 @@ MECHANISMS_SEED = [
         "MECH-04", "错置焦点（宏大危机里的鸡毛蒜皮）", "Misplaced Focus",
         "2. 暗桥切换", "LIT-CRAFT-02,LIT-PSYCH-03",
         "当面对巨大的危机、宏大的场面或严肃的转折时，角色完全跳过正常人最该关心的核心大事，死死盯住一个极度渺小、极度现实的琐碎细节。",
-        "构建高张力大事件背景 S_macro -> 屏蔽所有常规情绪反应（害怕/崇高/悲伤） -> 切入打工人/普通人最世俗的一件小事 S_micro 作为唯一关注点。",
+        "构建高张力大事件背景 S_macro → 屏蔽所有常规情绪反应（害怕/崇高/悲伤） → 切入打工人/普通人最世俗的一件小事 S_micro 作为唯一关注点。",
         "那个渺小细节是不是真实刺中普通人日常的条件反射？越真实越炸。",
         "关注的小事太刻意、不接地气，引不起『换我我也先想这个』的秒懂共鸣。",
         "『如果明天陨石真的撞地球，希望它早上八点半之前撞完，别等我挤了一个小时地铁刚打卡坐到工位上才撞，那也太亏了。』"
@@ -456,7 +456,7 @@ MECHANISMS_SEED = [
         "MECH-05", "良性冒犯安全阀（自嘲与心理距离调音）", "Benign Violation Distance Tuner",
         "4. 安全缓冲", "LIT-PSYCH-03,LIT-PHIL-01,LIT-PHIL-04",
         "好笑必须有一点『刺破体面或规矩（Violation）』，但必须同时用自嘲、夸张假想或拉远心理距离确保100%安全无伤害（Benign）。",
-        "检查包袱里的攻击靶标（Target）：若指向他人痛处 -> 调转枪口改成『我自己/咱们这类人的共同狼狈』，或把程度夸张到明显脱离真实伤害的童话级荒诞（Play Signal）。",
+        "检查包袱里的攻击靶标（Target）：若指向他人痛处 → 调转枪口改成『我自己/咱们这类人的共同狼狈』，或把程度夸张到明显脱离真实伤害的童话级荒诞（Play Signal）。",
         "这句话发在全年龄群里，会不会让任何一个具体弱势群体感到被真刺痛？如果没有任何破格，会不会又变成温吞水心灵鸡汤？",
         "要么毫无破格（变成正能量标语，Violation=0），要么用力过猛真伤人（Benign=0）。",
         "『别人三十岁实现了财富自由，我三十岁实现了超市自由——去逛一圈可以自由地什么都不买就走出来，心理素质极强。』"
@@ -465,7 +465,7 @@ MECHANISMS_SEED = [
         "MECH-06", "三翻四抖（中文节奏蓄力与塌方）", "Rule of Three & Fourth-Beat Collapse",
         "5. 节奏修剪", "LIT-CRAFT-03",
         "第1拍定调，第2拍顺延加固读者的趋势预测，第3拍推高期待或轻微加码，第4拍突然反向塌方，把前面攒的势能一次性砸响。",
-        "设计同句式三连递进 `[A1 -> A2 -> A3]` 让读者大脑形成惯性滑轨 -> 在第4拍 `[B]` 保持同样语法节奏但填入彻底违背该趋势的真相。",
+        "设计同句式三连递进 `[A1 → A2 → A3]` 让读者大脑形成惯性滑轨 → 在第4拍 `[B]` 保持同样语法节奏但填入彻底违背该趋势的真相。",
         "前两拍够不够稳、够不够短？如果前三拍写了200字，读者早累了，前三拍必须在两行字内完成蓄力！",
         "四拍之间句式太散没有韵律感，或者第3拍就已经提前漏了底。",
         "『办健身卡第一天我去练了胸，第二天去洗了个澡，第三天路过门口闻了闻里面的蛋白粉味儿，第四个月我把它挂闲鱼上标了个“九九新仅精神使用过”。』"
@@ -477,31 +477,31 @@ MECHANISMS_SEED = [
         "初稿完成后执行三刀手术：(1) 删掉所有『其实/也就是说/没想到吧/哈哈哈』；(2) 若引爆词在句中，重组语序把它挪到句号前最后一词；(3) 删掉点破结局的最后一句补充说明。",
         "把包袱句最后4个字遮住，前面还会不会提前泄底？句号前面那一个词是不是整段话信息量最大、反差最猛的词？",
         "包袱响完之后还舍不得停笔，非要再补半句解释或加个感叹词，相当于气球刚炸完又往破皮里吹气。",
-        "原稿：『我妈说我做的这道红烧排骨颜色很特别像煤矿一样，拿去给壁炉当燃料肯定很旺。』-> 剃刀版：『我妈尝了一口我做的红烧排骨，默默把家里的燃气灶关了，说这块应该够烧一晚上。』"
+        "原稿：『我妈说我做的这道红烧排骨颜色很特别像煤矿一样，拿去给壁炉当燃料肯定很旺。』→ 剃刀版：『我妈尝了一口我做的红烧排骨，默默把家里的燃气灶关了，说这块应该够烧一晚上。』"
     ),
     (
         "MECH-08", "合作原则蓄意违背（冷面答非所问）", "Gricean Deadpan Implicature",
         "3. 预期爆破", "LIT-LING-03,LIT-ANTHRO-02",
         "面对尖锐问题，故意用极度礼貌、极度客观的语气『少说关键信息（违背量准则）』或『精准夸赞完全无关的边角料（违背关系准则）』，让听众自己品出震耳欲聋的潜台词。",
-        "当要表达负面评价『X太烂了』时 -> 严禁出现任何贬义词 -> 找一个与 X 核心质量完全无关、甚至越夸越显得 X 烂的物理边角属性，真诚地夸它！",
+        "当要表达负面评价『X太烂了』时 → 严禁出现任何贬义词 → 找一个与 X 核心质量完全无关、甚至越夸越显得 X 烂的物理边角属性，真诚地夸它！",
         "字面上是不是一个贬义词都没有，但谁都能在一秒内听出暴击？",
         "忍不住在后面补一句『我其实是在讽刺它不好』，彻底毁掉冷面感（Deadpan）。",
         "朋友问：『我新剪的这个发型显年轻吗？』答：『非常显发量，尤其是剪下来掉在理发店地上的那一部分。』（或：『你这PPT做得真好，字号大得连后排近视眼不戴眼镜都能看清你写跑题了。』）"
     ),
     (
         "MECH-09", "装傻与观众嘴替吐槽（Boke + Tsukkomi 双打）", "Boke-Tsukkomi Double Tap",
-        "3. 预期爆破 -> 5. 节奏修剪", "LIT-CRAFT-03,LIT-ANTHRO-01",
+        "3. 预期爆破 → 5. 节奏修剪", "LIT-CRAFT-03,LIT-ANTHRO-01",
         "第一拍先一本正经抛出一个离谱但自洽的荒诞行为（装傻 Boke），紧接着用半句最接地气的日常大白话替读者把槽吐出来（吐槽 Tsukkomi），完成双响炮。",
-        "Boke 句负责制造荒诞画面（不解释） -> Tsukkomi 句站在普通常识人视角，用一句精准比喻给这个荒诞行为定性（例如『你这是去…还是去…？』）。",
+        "Boke 句负责制造荒诞画面（不解释） → Tsukkomi 句站在普通常识人视角，用一句精准比喻给这个荒诞行为定性（例如『你这是去…还是去…？』）。",
         "吐槽句有没有说出读者心里刚想骂的那句话？如果吐槽句只是干巴巴说『你这样不对』就毫无笑点，吐槽本身必须带画面比喻！",
         "吐槽役太凶像真吵架，或者吐槽比装傻还绕口。",
         "装傻：『为了防止手机半夜诱惑我熬夜，我买了个定时保险箱把它锁到早上七点。』嘴替吐槽：『好家伙，别人戒网瘾是靠自律，你这是直接给手机判了八小时有期徒刑。』"
     ),
     (
         "MECH-10", "预期拉黑与反陈词滥调逃逸", "Top-K Cliché Escape Operator",
-        "1. 铺垫诱导 -> 2. 暗桥切换", "LIT-COMP-01,LIT-CRAFT-01",
+        "1. 铺垫诱导 → 2. 暗桥切换", "LIT-COMP-01,LIT-CRAFT-01",
         "针对大模型90%概率坍缩进25个陈年老梗的死穴，在动笔前显式生成并拉黑最高频的5~10种第一反应套路，强迫搜索第二层、第三层真实生活细节。",
-        "给定主题 T -> 先快速列出最俗的5个联想词（如写程序员必出『脱发/格子衫/产品经理』，写穷必出『吃土』） -> 设为当前轮禁用词 -> 追问『在这个场景下，真正具体到几点几分、哪个App弹窗、哪个动作细节最让人破防？』",
+        "给定主题 T → 先快速列出最俗的5个联想词（如写程序员必出『脱发/格子衫/产品经理』，写穷必出『吃土』） → 设为当前轮禁用词 → 追问『在这个场景下，真正具体到几点几分、哪个App弹窗、哪个动作细节最让人破防？』",
         "这段话里有没有任何一个词是十年前段子手就已经用烂的？有没有具体到能看见画面的生活颗粒度？",
         "偷懒使用万能网络口水词（『家人们谁懂啊』『绝绝子』『吃土』）掩盖包袱本身毫无新意。",
         "写『月底没钱』拉黑『吃土/西北风』后：『月底打开付款码那一刻，我手机屏幕的亮度都比平时调暗了三格，怕余额刺伤收银员的眼睛。』"
@@ -607,7 +607,7 @@ ABLATION_PAIRS_SEED = [
         "既然『退一步海阔天空』，那我上班路上一直倒着走，是不是就能直接去海边度假了？",
         "俗话说退一步海阔天空，意思是让人宽容大度，如果按字面意思理解成往后退就能看到大海，那上班时倒着走岂不是能去海边了，这显然是不可能的。",
         "成语『退一步海阔天空』在中文母语者脑中默认100%激活『情绪宽容隐喻脚本』。",
-        "『一直倒着走 -> 去海边度假』——强行冻结比喻义，按纯物理位移执行字面逻辑。",
+        "『一直倒着走 → 去海边度假』——强行冻结比喻义，按纯物理位移执行字面逻辑。",
         "去幽默版把隐喻义和字面义的区别像语文教案一样解释了一遍，最后还补一句『这显然是不可能的』，彻底摧毁了玩耍场（Play Frame）。",
         "ALL_AGES"
     ),
@@ -789,7 +789,7 @@ ROADMAP_BATCHES_SEED = [
     ("B09", 2, "Phase 2: 真实样本逆向解剖与Unfunning消融库", "跨文化通用经典幽默迁移解剖包（美式One-liner/洋葱标题/英式冷面吐槽及其地道中文网感转译规律）", 50.0, "独立中批次", "pending", "跨语境幽默同构映射表 + 100组对照", None, ""),
 
     # Phase 3: 解耦生成流水线与防自嗨盲测裁判团
-    ("B10", 3, "Phase 3: 解耦生成管线与盲测探针工程", "开发四步解耦生成管线脚本（痛点挖掘 -> Top-10陈词滥调拉黑 -> 多机制并发寻桥 -> 句末剃刀修剪）", 40.0, "独立小批次", "pending", "tools/humor_pipeline.py", None, ""),
+    ("B10", 3, "Phase 3: 解耦生成管线与盲测探针工程", "开发四步解耦生成管线脚本（痛点挖掘 → Top-10陈词滥调拉黑 → 多机制并发寻桥 → 句末剃刀修剪）", 40.0, "独立小批次", "pending", "tools/humor_pipeline.py", None, ""),
     ("B11", 3, "Phase 3: 解耦生成管线与盲测探针工程", "开发三重防自嗨盲测裁判探针（前80%猜包袱拦截器 + 0.8秒理解度测试 + 反事实换词扰动鲁棒性检验）", 50.0, "独立小批次", "pending", "tools/blind_jury.py + 裁判校准报告", None, ""),
     ("B12", 3, "Phase 3: 解耦生成管线与盲测探针工程", "人类基准锚点校准实验：用50组已知高赞真段子 vs 平庸改版盲测检验裁判团准确率（目标Pairwise准确率 >85%）", 45.0, "独立小批次", "pending", "裁判准确率基准表与权重调优", None, ""),
     ("B13", 3, "Phase 3: 解耦生成管线与盲测探针工程", "动态检索增强（RAG over SQLite）：按场景自动调度最匹配的3个机制与正负对照Few-Shot注入器", 45.0, "独立小批次", "pending", "tools/operator_router.py", None, ""),
@@ -835,7 +835,7 @@ BOOK_DEEP_DIVES_SEED = [
     (
         "DIVE-03", "LIT-PSYCH-01", "L01", "course/lecture_01b_inside_jokes_and_primary_texts.md",
         "A Two-Stage Model for the Appreciation of Jokes and Cartoons (Jerry M. Suls, 1972)",
-        "将听笑话建模为计算机信息处理双分支：预测未违背->平淡不笑；预测违背（失谐）但找不到规则->困惑不笑（纯胡话）；预测违背且快速找到规则完成消解->发笑。",
+        "将听笑话建模为计算机信息处理双分支：预测未违背→平淡不笑；预测违背（失谐）但找不到规则→困惑不笑（纯胡话）；预测违背且快速找到规则完成消解→发笑。",
         "信息处理流程图区分『普通陈述』『荒诞胡话』与『可消解笑话』"
     ),
     (

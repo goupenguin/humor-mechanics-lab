@@ -19,7 +19,7 @@
 | :--- | :--- | :--- | :--- |
 | **理论底座** | 泛泛要求“风趣幽默有网感” | 停留在“意料之外情理之中”表面 | **横跨 8 大学科的核实原典库**（从康德、柏格森、《Inside Jokes》、*Nature Neuroscience* 脑成像到 ACL 2024 最佳论文） |
 | **解剖方法** | 堆砌网络口水词（“家人们谁懂啊”） | 拿包浆老段子硬套概念 | **Unfunning 微创消融对照**：90% 字面相同，直观对比“好笑原版”与“多加五个字就死透的改坏版” |
-| **创作管线** | 一步生成，高频掉进陈年烂梗 | 无可执行流程 | **四步解耦**：先拉黑前 5 个顺拐俗套 → 路由具体喜剧机制 → $\Delta C / \Delta t$ 句末剃刀留白 → 十大尬点死刑拦截 |
+| **创作管线** | 一步生成，高频掉进陈年烂梗 | 无可执行流程 | **四步解耦**：先拉黑前 5 个顺拐俗套 → 路由具体喜剧机制 → ΔC ÷ Δt 句末剃刀留白 → 十大尬点死刑拦截 |
 | **人类学习** | 无系统深度 | 三分钟快餐总结（流畅度错觉） | **HUMOR-301 十二讲大学原典研讨课**：反例开场 → 旧理论死结 → 原典实验推导 → 手算演练 → 学术批判与思考题复盘 |
 | **状态持久化** | 依赖长聊天窗口，关掉即忘 | 静态死文档 | **SQLite 主库 + JSON 镜像 + CLI 管家**：任意新会话一行命令找回课程指针与下一个研发任务包 |
 
@@ -105,5 +105,5 @@ python tools/lab_cli.py export
 
 **Humor Mechanics Lab** is a zero-context-dependency research database, university-level seminar course (`HUMOR-301`), and anti-cringe AI Humor Skill grounded in primary literature across philosophy, cognitive science, fMRI neuroscience, linguistics, comedy craft, and ACL/EMNLP computational humor research.
 
-- **For AI Agents ([SKILL.md](SKILL.md) & [PROMPT.md](PROMPT.md))**: Replaces cliché-prone vanilla joke generation with a decoupled four-step pipeline—cliché blocking, cognitive mechanism routing, final-word compression trimming ($\Delta C / \Delta t$), and a 10-rule anti-cringe filter—paired with minimal-edit *Unfunning* ablation examples (Horvitz et al., ACL 2024).
+- **For AI Agents ([SKILL.md](SKILL.md) & [PROMPT.md](PROMPT.md))**: Replaces cliché-prone vanilla joke generation with a decoupled four-step pipeline—cliché blocking, cognitive mechanism routing, final-word compression trimming (ΔC ÷ Δt), and a 10-rule anti-cringe filter—paired with minimal-edit *Unfunning* ablation examples (Horvitz et al., ACL 2024).
 - **For Human Learners ([course/](course/))**: A 12-lecture primary-source seminar adopting contrast-first pedagogy, concrete bodily analogies, hand-calculated compression trade-offs, and explicit theoretical blind-spot critiques, persisted in SQLite (`data/humor_lab.db`) and JSON snapshots (`data/exports/`) for seamless cross-session continuity.

@@ -2,41 +2,41 @@
   {
     "key": "project_name",
     "value": "Humor Mechanics Lab (人类幽默原理数据库与AI喜剧训练工程)",
-    "updated_at": "2026-12-26T03:39:48Z"
+    "updated_at": "2026-12-26T03:53:40Z"
   },
   {
     "key": "current_phase",
     "value": "Phase 1: 跨学科文献与原理大一统建模（主干基石已入库，HUMOR-301研讨课进行中）",
-    "updated_at": "2026-12-26T03:39:48Z"
+    "updated_at": "2026-12-26T03:53:40Z"
   },
   {
     "key": "primary_context",
     "value": "中文互联网为主战场，跨语言底层原理全打通",
-    "updated_at": "2026-12-26T03:39:48Z"
+    "updated_at": "2026-12-26T03:53:40Z"
   },
   {
     "key": "guardrail_mode",
     "value": "PG_ALL_AGES_DEFAULT（理论研究无盲区，默认样本与生成保持全年龄友好，支持后续挂载分级围栏）",
-    "updated_at": "2026-12-26T03:39:48Z"
+    "updated_at": "2026-12-26T03:53:40Z"
   },
   {
     "key": "execution_mode",
     "value": "MODULAR_RESUMABLE_BATCHES（零上下文依赖，20个模块化断点任务包）",
-    "updated_at": "2026-12-26T03:39:48Z"
+    "updated_at": "2026-12-26T03:53:40Z"
   },
   {
     "key": "current_lesson_id",
     "value": "L02",
-    "updated_at": "2026-12-26T03:39:48Z"
+    "updated_at": "2026-12-26T03:53:40Z"
   },
   {
     "key": "next_batch_id",
     "value": "B02",
-    "updated_at": "2026-12-26T03:39:48Z"
+    "updated_at": "2026-12-26T03:53:40Z"
   },
   {
     "key": "skill_version",
     "value": "v0.1.0-phase1-foundation",
-    "updated_at": "2026-12-26T03:39:48Z"
+    "updated_at": "2026-12-26T03:53:40Z"
   }
 ]

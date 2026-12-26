@@ -8,7 +8,7 @@
     "sub_friendly_size": "单次会话可完成",
     "status": "done",
     "deliverable": "data/humor_lab.db, SKILL.md, PROMPT.md",
-    "completed_at": "2026-12-26T03:39:48Z",
+    "completed_at": "2026-12-26T03:53:40Z",
     "notes": "已完成首批8大学科主干文献与核心机制闭环验证"
   },
   {
@@ -111,7 +111,7 @@
     "batch_id": "B10",
     "phase": 3,
     "phase_name": "Phase 3: 解耦生成管线与盲测探针工程",
-    "title": "开发四步解耦生成管线脚本（痛点挖掘 -> Top-10陈词滥调拉黑 -> 多机制并发寻桥 -> 句末剃刀修剪）",
+    "title": "开发四步解耦生成管线脚本（痛点挖掘 → Top-10陈词滥调拉黑 → 多机制并发寻桥 → 句末剃刀修剪）",
     "est_budget_usd": 40.0,
     "sub_friendly_size": "独立小批次",
     "status": "pending",

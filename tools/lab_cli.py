@@ -73,12 +73,12 @@ def cmd_status(conn: sqlite3.Connection) -> None:
     if next_batch:
         print(
             f"下一待跑批次 : [{next_batch['batch_id']}] (Phase {next_batch['phase']}, {next_batch['est_budget_usd']:.0f} pts, "
-            f"{next_batch['sub_friendly_size']}) -> {next_batch['title']}"
+            f"{next_batch['sub_friendly_size']}) → {next_batch['title']}"
         )
     print("--------------------------------------------------")
     print(f"微课教学进度 : 已开启/完成 {counts['lessons_taught_or_active']}/{counts['lessons_total']} 课")
     for row in cur_lesson:
-        print(f"  -> [{row['lesson_id']}] ({row['status']}) {row['title']}")
+        print(f"  → [{row['lesson_id']}] ({row['status']}) {row['title']}")
 
 
 def cmd_lesson(conn: sqlite3.Connection, action: str, lesson_id: str | None) -> None:
