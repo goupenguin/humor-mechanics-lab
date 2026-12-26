@@ -1,8 +1,8 @@
 # Humor Mechanics Lab（人类幽默原理数据库、大学研讨课与去 AI 腔喜剧 Skill）
 
-> 把跨学科人类幽默原理（哲学、实验心理学、脑成像、形式语言学、中西喜剧手艺与 ACL/EMNLP 计算幽默前沿）整理为**可检索的 SQLite 数据库**，一方面提供 **12 讲原典级大学研讨课（HUMOR-301）** 带人类把文献学深学透，另一方面蒸馏为**去 AI 腔的幽默创作与改稿 Agent Skill / 提示词**。
+> 把跨学科人类幽默原理（演化神经生物学、临床脑损伤奇案、哲学、实验心理学、形式语言学、长剧作升级、权力社会学与计算幽默前沿）整理为**可检索的 SQLite 数据库（38 部一手原典 + 10 组人类喜剧真迹骨架）**，一方面提供 **16 讲完整一学期大学研讨课（HUMOR-301）** 带人类把文献学深学透，另一方面蒸馏为**严守实证胜率边界的幽默改稿与锐评 Agent Skill（v0.3）**。
 
-[为什么大模型默认讲笑话会尬](#为什么大模型默认讲笑话会尬这套工程怎么破局) · [直接复制提示词](PROMPT.md) · [Agent Skill 规范](SKILL.md) · [单文件总讲义合订本](course/HUMOR-301_COMPLETE_COURSEBOOK.md) · [第一讲](course/lecture_01_epistemic_debugging.md) · [《Inside Jokes》专章](course/lecture_01b_inside_jokes_and_primary_texts.md) · [第二讲](course/lecture_02_compression_and_timing.md) · [开源致谢](CREDITS.md)
+[完整 16 讲课表](docs/SYLLABUS.md) · [Agent Skill 规范](SKILL.md) · [直接复制提示词](PROMPT.md) · [单文件总讲义合订本](course/HUMOR-301_COMPLETE_COURSEBOOK.md) · [第一讲](course/lecture_01_epistemic_debugging.md) · [《Inside Jokes》专章](course/lecture_01b_inside_jokes_and_primary_texts.md) · [开源致谢](CREDITS.md)
 
 ---
 
@@ -17,10 +17,10 @@
 
 | 维度 | 常规 AI 搞笑提示词 | 通俗幽默科普文章 | **Humor Mechanics Lab** |
 | :--- | :--- | :--- | :--- |
-| **理论底座** | 泛泛要求“风趣幽默有网感” | 停留在“意料之外情理之中”表面 | **横跨 8 大学科的核实原典库**（从康德、柏格森、《Inside Jokes》、*Nature Neuroscience* 脑成像到 ACL 2024 最佳论文） |
-| **解剖方法** | 堆砌网络口水词（“家人们谁懂啊”） | 拿包浆老段子硬套概念 | **Unfunning 微创消融对照**：90% 字面相同，直观对比“好笑原版”与“多加五个字就死透的改坏版” |
-| **创作管线** | 一步生成，高频掉进陈年烂梗 | 无可执行流程 | **四步解耦**：先拉黑前 5 个顺拐俗套 → 路由具体喜剧机制 → ΔC ÷ Δt 句末剃刀留白 → 十大尬点死刑拦截 |
-| **人类学习** | 无系统深度 | 三分钟快餐总结（流畅度错觉） | **HUMOR-301 十二讲大学原典研讨课**：反例开场 → 旧理论死结 → 原典实验推导 → 手算演练 → 学术批判与思考题复盘 |
+| **理论宽度与深度** | 泛泛要求“风趣幽默有网感” | 停留在“意料之外情理之中”表面 | **38 部核实一手原典**（Panksepp 大鼠 50-kHz 超声波笑声、右额叶 Witzelsucht 病理性讲烂梗症、《Inside Jokes》、*Nature Neuroscience*、巴赫金狂欢节、《史记·滑稽列传》到 PLOS ONE / ACL 2024） |
+| **正面案例铁律** | AI 现编假第一人称塑料故事 | 拿陈年网梗硬套概念 | **正面标本零 AI 伪造**：教学拆解一律用《围城》、《是，大臣》、《洋葱新闻》、马克·吐温、王尔德与弱智吧原生真迹 + **1:1 微创去幽默（Unfunning）对照** |
+| **AI 实战边界** | 盲目让无肉身 AI 编生活段子 | 无可执行流程 | **锁定南加大双盲实验（Gorenz 2024）胜出三赛道**：寄生式顺竿爬锐评、《洋葱/是大臣》冷面制度反讽、`human_masterworks` 真迹逻辑骨架 RAG 迁移 |
+| **人类深度学习** | 无系统深度 | 三分钟快餐总结（流畅度错觉） | **HUMOR-301 十六讲全学期大学研讨课**（[完整课表](docs/SYLLABUS.md)）：四个单元从哺乳动物脑回路、剧作人物执念升级、权力微政治一直打通到计算盲审 |
 | **状态持久化** | 依赖长聊天窗口，关掉即忘 | 静态死文档 | **SQLite 主库 + JSON 镜像 + CLI 管家**：任意新会话一行命令找回课程指针与下一个研发任务包 |
 
 ---
@@ -89,7 +89,8 @@ python tools/lab_cli.py export
 
 ## 仓库目录
 
-- [SKILL.md](SKILL.md)：从数据库自动蒸馏编译的标准 Agent Skill（根目录开箱即用）
+- [docs/SYLLABUS.md](docs/SYLLABUS.md)：HUMOR-301 完整 16 讲跨学科深水区课表（4 单元 × 4 讲）
+- [SKILL.md](SKILL.md)：从数据库自动蒸馏编译的标准 Agent Skill v0.3（含真迹骨架库与三大实证高胜率赛道）
 - [PROMPT.md](PROMPT.md)：可直接复制的双模式提示词（创作改稿引擎 + 大学研讨课导师）
 - [AGENTS.md](AGENTS.md)：面向 AI Agent 的零上下文断点续跑与研讨课教学协议
 - [course/](course/)：HUMOR-301 大学研讨课各讲完整讲义、原典专章及自动归并的 [单文件总讲义合订本](course/HUMOR-301_COMPLETE_COURSEBOOK.md)

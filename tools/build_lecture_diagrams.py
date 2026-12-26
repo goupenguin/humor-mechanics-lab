@@ -114,8 +114,8 @@ L01_HTML = f"""<!DOCTYPE html>
 
     <div class="card card-teal">
       <span class="badge b-teal">分支 C · 心智排错奖赏（Ha-ha!）</span>
-      <div class="node-title">😂 卧推多加两组 → 大哥等凳子</div>
-      <div class="node-desc">1. 毫无防备<b>自己暗中塞入默认假设 H₀</b>（他在观摩佩服我）<br>2. 一起身他如释重负坐上去 + 零危险<br>→ <span class="teal">反应：发放排错奖金，扑哧发笑</span></div>
+      <div class="node-title">😂 马克·吐温：戒烟戒过上千次</div>
+      <div class="node-desc">1. 前半句“戒烟最容易”诱使<b>暗中塞入默认假设 H₀</b>（一次彻底断根）<br>2. “上千次”自证复吸 999 次 + 零危险<br>→ <span class="teal">反应：发放排错奖金，扑哧发笑</span></div>
     </div>
   </div>
 </div>
@@ -628,17 +628,91 @@ html, body, .canvas {{ width: 1456px; }}
 """
 
 
+SYLLABUS_MAP_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+html, body, .canvas {{ width: 1456px; }}
+.rule-banner {{
+  margin-bottom: 22px; padding: 16px 22px; border-radius: 16px;
+  background: linear-gradient(145deg, rgba(255,212,59,0.14), rgba(46,215,189,0.11));
+  border: 1.5px solid rgba(255,212,59,0.65);
+  display: grid; grid-template-columns: 1fr 1fr; gap: 22px;
+  font-size: 15.2px; color: #eef4ff; line-height: 1.55;
+}}
+.u-grid {{ display: grid; grid-template-columns: 1fr 1fr; gap: 20px; width: 100%; }}
+.u-head {{ font-size: 20px; font-weight: 700; margin-bottom: 12px; line-height: 1.35; }}
+.lec-list {{ display: flex; flex-direction: column; gap: 9px; }}
+.lec-row {{
+  padding: 10px 14px; border-radius: 12px;
+  background: rgba(255,255,255,0.048); border: 1px solid rgba(186,208,255,0.15);
+  font-size: 14.5px; color: #dbe6f7; line-height: 1.48;
+}}
+.lec-id {{ font-weight: 800; color: #63f5df; margin-right: 6px; }}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">🗺️ HUMOR-301 全学期 16 讲跨学科深水区课表（4 单元 × 4 讲 · 38 部一手原典）</div>
+<div class="subtitle">从动物超声波笑声、临床脑损伤奇案、长剧作人物死磕、宫廷弄臣史到南加大 AI 双盲实证</div>
+
+<div class="rule-banner">
+  <div>📚 <strong>教材铁律（正面标本零 AI 伪造）：</strong>100% 采用《围城》、《是，大臣》、《洋葱新闻》、马克·吐温、王尔德、弗洛伊德原著与弱智吧原生真迹 + 1:1 微创去幽默对照。</div>
+  <div style="border-left:1.5px solid rgba(255,212,59,0.4);padding-left:20px">🤖 <strong>AI 实战边界（Gorenz 2024 双盲胜出区）：</strong>禁编假第一人称故事；锁定<strong>① 寄生式顺竿爬锐评</strong>、<strong>② 冷面制度公文反讽</strong>、<strong>③ 真迹逻辑骨架 RAG 迁移</strong>。</div>
+</div>
+
+<div class="u-grid">
+  <div class="card card-blue">
+    <span class="badge b-blue">第一单元 · 演化、脑损伤与认知机制</span>
+    <div class="u-head">🧠 笑是怎么在哺乳动物和人脑里长出来的？</div>
+    <div class="lec-list">
+      <div class="lec-row"><span class="lec-id">L01</span>失谐与 MIT《Inside Jokes》暗中假设排错（✅ 已结课）</div>
+      <div class="lec-row"><span class="lec-id">L02</span>Panksepp 50-kHz 会笑的老鼠、右额叶“讲烂梗癖 Witzelsucht”与 fMRI 阀门</div>
+      <div class="lec-row"><span class="lec-id">L03</span>0.8 秒倒 U 曲线、1.5 秒脑内小剧场与 Schmidhuber 压缩率导数</div>
+      <div class="lec-row"><span class="lec-id">L04</span>霍布斯、弗洛伊德、McGraw 良性冒犯与集中营/急诊室绞刑架幽默</div>
+    </div>
+  </div>
+
+  <div class="card card-gold">
+    <span class="badge b-gold">第二单元 · 从单句机关到长剧作手艺</span>
+    <div class="u-head">🎭 喜剧大师是怎么搭暗桥、立人物、推高潮的？</div>
+    <div class="lec-list">
+      <div class="lec-row"><span class="lec-id">L05</span>Raskin 双脚本重叠与 Attardo 六层语言拆解手术刀（GTVH）</div>
+      <div class="lec-row"><span class="lec-id">L06</span>超越单句小机灵：柏格森机械论、人物执念盲区与荒谬升级（《围城》）</div>
+      <div class="lec-row"><span class="lec-id">L07</span>回声提及反讽（Echoic Mention）、Grice 违背与汉语“弱智吧”字面短路</div>
+      <div class="lec-row"><span class="lec-id">L08</span>中西舞台节奏：英美单口、传统相声“三翻四抖”与日式漫才捧逗分工</div>
+    </div>
+  </div>
+
+  <div class="card card-orange">
+    <span class="badge b-orange">第三单元 · 权力、社交、择偶与心理暗面</span>
+    <div class="u-head">👑 走出段子，笑在真实人类社会里干什么活？</div>
+    <div class="lec-list">
+      <div class="lec-row"><span class="lec-id">L09</span>街头窃听 1200 次发笑（80% 无关笑话）、真假笑双神经通路与地位微政治</div>
+      <div class="lec-row"><span class="lec-id">L10</span>择偶中的智力昂贵信号 × Martin 四种幽默风格（为何讨好型自嘲反致郁）</div>
+      <div class="lec-row"><span class="lec-id">L11</span>巴赫金狂欢节去冕、《史记·滑稽列传》宫廷弄臣史与“讽刺消解行动悖论”</div>
+      <div class="lec-row"><span class="lec-id">L12</span>Zillmann 情感处置理论（好恶乘算笑声）、圈层暗号与中西幽默水土不服</div>
+    </div>
+  </div>
+
+  <div class="card card-teal">
+    <span class="badge b-teal">第四单元 · 计算幽默学与 AI 实战封顶</span>
+    <div class="u-head">🤖 为什么 AI 默认不好笑，怎么榨出它的真本事？</div>
+    <div class="lec-list">
+      <div class="lec-row"><span class="lec-id">L13</span>大模型的“右额叶失抑症”、25 老梗坍缩与无肉身编个人故事的塑料感</div>
+      <div class="lec-row"><span class="lec-id">L14</span>南加大双盲实验（Gorenz 2024）：寄生锐评、《洋葱》公文体与真迹 RAG</div>
+      <div class="lec-row"><span class="lec-id">L15</span>ACL 2024 计算不对称性：Unfunning 微创去幽默、遮尾猜词探针与盲测场</div>
+      <div class="lec-row"><span class="lec-id">L16</span>全学期总合龙：可插拔尺度围栏（童趣 / 职场反讽 / 制度锐评）生产级封装</div>
+    </div>
+  </div>
+</div>
+</div></body></html>
+"""
+
+
 def main() -> None:
     with sync_playwright() as p:
         browser = launch_browser(p)
         try:
             render_card(browser, L01_HTML, ASSETS_DIR / "L01_suls_vs_inside_jokes.png")
-            render_card(browser, L02_HTML, ASSETS_DIR / "L02_brain_and_inverted_u.png")
-            render_card(browser, L02_CARD1_HTML, ASSETS_DIR / "L02_card1_brain_pathways.png", width=1456)
-            render_card(browser, L02_CARD2_HTML, ASSETS_DIR / "L02_card2_inverted_u_and_elaboration.png", width=1456)
-            render_card(browser, L03_HTML, ASSETS_DIR / "L03_benign_violation_and_distance.png")
-            render_card(browser, L03_CARD1_HTML, ASSETS_DIR / "L03_card1_hobbes_vs_freud.png", width=1456)
-            render_card(browser, L03_CARD2_HTML, ASSETS_DIR / "L03_card2_unit1_engine.png", width=1456)
+            render_card(browser, SYLLABUS_MAP_HTML, ASSETS_DIR / "HUMOR301_16_lecture_syllabus_map.png", width=1456)
         finally:
             browser.close()
 

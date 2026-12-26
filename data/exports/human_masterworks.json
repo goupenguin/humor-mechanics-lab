@@ -1,0 +1,102 @@
+[
+  {
+    "mw_id": "MW-01",
+    "source_work": "《是，首相》（Yes, Prime Minister）官僚标准危机四阶段",
+    "author_or_origin": "Jonathan Lynn & Antony Jay",
+    "year_or_era": "1986",
+    "comedy_mode": "制度公文冷面自洽（Institutional Deadpan）",
+    "original_excerpt": "外交部危机应对标准四阶段——第一阶段：我们宣称什么事都没发生；第二阶段：也许有事发生，但我们什么也不该做；第三阶段：也许我们该做点什么，但很遗憾我们什么也做不了；第四阶段：也许当初本来能做点什么，但现在已经太晚了。",
+    "structural_skeleton": "用 [第1步..第4步标准流程SOP] 的庄严外壳，包裹『从否认→拒绝行动→推说无能为力→宣布为时已晚』的完整甩锅闭环，中间跳过‘真正干活’那一步。",
+    "transfer_rule_for_ai": "写职场/机构甩锅或个人拖延时，禁写第一人称抱怨；直接列出一份看似严谨的『四阶段标准响应指南』，让第1阶段（为时尚早）无缝跳接第4阶段（为时已晚）。"
+  },
+  {
+    "mw_id": "MW-02",
+    "source_work": "《是，首相》汉弗莱爵士的『双向诱导民调术』",
+    "author_or_origin": "Jonathan Lynn & Antony Jay",
+    "year_or_era": "1986",
+    "comedy_mode": "暗中假设操控与框架劫持（Frame Manipulation）",
+    "original_excerpt": "同一位受访者——问卷A前四题连问『年轻人游手好闲、犯罪率上升、学校缺乏纪律、青少年需要权威引导』，第5题问『是否赞成恢复义务兵役』→ 答赞成；问卷B前四题连问『战争危险、军备竞赛、违背意愿强迫拿枪』，第5题问『是否赞成恢复征兵』→ 答坚决反对。",
+    "structural_skeleton": "利用连续 4 个无可反驳的定向前提激活单一心智框架 H0，使同一个人在 30 秒内对同一事实做出 180 度相反的道德表态。",
+    "transfer_rule_for_ai": "拆解话术操控或设计反讽问答时，先连摆 3 条对方必点头的常识台阶，第 4 步顺势推导出荒谬结论。"
+  },
+  {
+    "mw_id": "MW-03",
+    "source_work": "《围城》方鸿渐买克莱登大学假博士文凭讨价还价",
+    "author_or_origin": "钱钟书",
+    "year_or_era": "1947",
+    "comedy_mode": "荒谬前提下的严肃道德死磕（Game of the Scene）",
+    "original_excerpt": "爱尔兰骗子开价五百美金卖假博士文凭，方鸿渐回信只肯出三十美金，还要求对方先寄证书验看纸张印刷再付款；骗子竟回信义正词严痛骂他：『你是个骗子，休想骗我！』最后三十美金成交，方鸿渐还感慨此人讲信用，真是盗亦有道。",
+    "structural_skeleton": "在一个 100% 虚假荒唐的底座上（买卖假文凭），让双方都拿出 100% 较真的商业契约精神与道德优越感互相指责。",
+    "transfer_rule_for_ai": "把荒谬行为写好笑的关键不是人物自己嬉皮笑脸，而是让人物在干荒唐事时比任何人都讲究规矩、信用与仪式感。"
+  },
+  {
+    "mw_id": "MW-04",
+    "source_work": "《诙谐及其与无意识的关系》原著案例：三文鱼配蛋黄酱",
+    "author_or_origin": "Sigmund Freud 收录传统犹太笑话",
+    "year_or_era": "1905",
+    "comedy_mode": "排中律无耻诡辩（Shameless Syllogism）",
+    "original_excerpt": "穷人管朋友借了一笔救急钱，转头在高档餐厅吃三文鱼配蛋黄酱被债主撞见质问；欠债人委屈反问：『我没钱的时候吃不起三文鱼配蛋黄酱；现在我有钱了你又不许我吃——那请问我这辈子到底什么时候才能吃上三文鱼配蛋黄酱？』",
+    "structural_skeleton": "用形式逻辑上无懈可击的穷举排中律（非A不能做 + A也不能做 = 永远不能做），暗中把『借来救急的别人的钱』偷换概念为『我有钱』。",
+    "transfer_rule_for_ai": "回应别人指责某件放纵小事（如熬夜/乱买东西）时，构造『状态A做不了 + 状态B你不让做 = 人生永远没机会做』的严密委屈反问。"
+  },
+  {
+    "mw_id": "MW-05",
+    "source_work": "《洋葱新闻》（The Onion）经典悼词体标题",
+    "author_or_origin": "The Onion Editors",
+    "year_or_era": "2010s",
+    "comedy_mode": "时间跨度一刀切坍缩（Extreme Temporal Compression）",
+    "original_excerpt": "本地男子决定等手头这阵子忙完了就开始规律健身，享年七十八岁。",
+    "structural_skeleton": "前半句采用『普通人立下日常Flag』的新闻导语，逗号后省去中间五十年全部过程，直接并置讣告固定尾缀『享年XX岁』。",
+    "transfer_rule_for_ai": "按 Gorenz & Schwarz (2024) 实证高分模式：用冷面新闻简讯体写人类拖延症，把『等X结束就做Y』与极远时间终局直接贴在同一个逗号两边。"
+  },
+  {
+    "mw_id": "MW-06",
+    "source_work": "马克·吐温谈戒烟",
+    "author_or_origin": "Mark Twain",
+    "year_or_era": "1890s",
+    "comedy_mode": "频次数字自爆（Quantified Self-Contradiction）",
+    "original_excerpt": "戒烟是世界上最容易的事了，我这辈子起码戒过上千次。",
+    "structural_skeleton": "前半句给出极端自信的『某自律行为极容易』断言（诱导 H0=一次永逸），后半句用『成功执行过 N 千次』的精确数字自证每次都复发。",
+    "transfer_rule_for_ai": "写自律/立志类吐槽时，不写『我总是失败』，改写『我在这件事上经验极其丰富，今年已经成功启动过四十多次了』。"
+  },
+  {
+    "mw_id": "MW-07",
+    "source_work": "王尔德式社交告别双关",
+    "author_or_origin": "Oscar Wilde / 19世纪英式讽刺传统",
+    "year_or_era": "1890s",
+    "comedy_mode": "最小词素翻转冷面毒舌（Minimal-Edit Gricean Barbs）",
+    "original_excerpt": "有些人无论走到哪里都能给大家带来快乐，而有些人只要一走就能给大家带来快乐。",
+    "structural_skeleton": "前后两分句复用 90% 完全相同的褒义礼貌词汇，仅将『走到哪里（arrival）』微创替换为『只要一走（departure）』。",
+    "transfer_rule_for_ai": "执行冷面锐评时，先借用正面夸奖的完整句壳，只在后半句改动一个动作方向词完成零脏字暴击。"
+  },
+  {
+    "mw_id": "MW-08",
+    "source_work": "百度贴吧『弱智吧』原生神帖（ACL Chumor 基准收录类型）",
+    "author_or_origin": "弱智吧真实高赞原帖",
+    "year_or_era": "2019–2024",
+    "comedy_mode": "冻结礼貌隐喻·强执字面契约（Literal Contract Hijack）",
+    "original_excerpt": "客服总对我说『请您耐心等待』，那如果我确实没有耐心，是不是就可以不用等了？",
+    "structural_skeleton": "把日常早已被磨平为纯礼貌噪音的套话（含隐含修饰语『耐心』），强行按法律合同的充分必要条件做字面逆否推导。",
+    "transfer_rule_for_ai": "专用于拆解职场黑话、客服套话与广告免责声明：挑出套话里的修饰词，按纯字面物理/合同条件反问一句。"
+  },
+  {
+    "mw_id": "MW-09",
+    "source_work": "全屋智能停电事件真实四字最高赞神评",
+    "author_or_origin": "中文互联网真实评论区高赞原帖",
+    "year_or_era": "2023",
+    "comedy_mode": "寄生式四字跨界定性（Parasitic 4-Char Compression）",
+    "original_excerpt": "【原帖：屋主三百字哭诉花重金装全屋智能，停电断网后智能锁打不开、窗帘拉不动、马桶冲不了水】→ 最高赞评论：『赛博坐牢。』",
+    "structural_skeleton": "不编任何新故事，直接寄生在他人冗长荒谬的真实材料上，抽取 [高科技修饰词] × [最原始狼狈处境词] 压成 4 字判词。",
+    "transfer_rule_for_ai": "AI 最强实战模式（寄生式锐评）：面对用户发来的长段槽点，禁止复述剧情，直接提炼一对最高反差的『高大上定语 + 原始惨状名词』4~8 字定性。"
+  },
+  {
+    "mw_id": "MW-10",
+    "source_work": "《吃面条》舞台行动升级结构",
+    "author_or_origin": "陈佩斯 · 朱时茂",
+    "year_or_era": "1984",
+    "comedy_mode": "体面承诺锁死与痛苦升级（Escalation under Commitment）",
+    "original_excerpt": "龙套演员为了向导演证明自己『真馋这碗面』，第一桶吃完撑得直翻白眼；导演每喊一次『没拍上再来一条』，他都得一边打饱嗝一边演得比上一条更狼吞虎咽。",
+    "structural_skeleton": "角色早期为了面子撒了一个小谎（我很爱吃），随后外部压力连跳三级，角色被自己的初版人设锁死无法认怂，只能硬演到底。",
+    "transfer_rule_for_ai": "写多轮对话或长段喜剧时，先让角色立一个死要面子的人设，然后连续三次加大物理代价，绝对不准角色中途认怂退场。"
+  }
+]

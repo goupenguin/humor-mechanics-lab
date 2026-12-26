@@ -918,6 +918,9 @@ def export_snapshots(conn: sqlite3.Connection) -> None:
         "curriculum_lessons",
         "book_deep_dives",
     ]
+    has_mw = conn.execute("SELECT name FROM sqlite_master WHERE type='table' AND name='human_masterworks'").fetchone()
+    if has_mw:
+        tables.append("human_masterworks")
     for tbl in tables:
         rows = [dict(r) for r in conn.execute(f"SELECT * FROM {tbl}").fetchall()]
         out_file = EXPORT_DIR / f"{tbl}.json"
@@ -932,11 +935,11 @@ def export_snapshots(conn: sqlite3.Connection) -> None:
     batches = [dict(r) for r in conn.execute("SELECT * FROM roadmap_batches ORDER BY batch_id").fetchall()]
 
     md = [
-        "# 第一阶段总览图谱：人类幽默 8 大学科文献、可计算算子与消融标本库",
+        "# 人类幽默跨学科文献、人类真迹骨架与微创去幽默标本总览图谱",
         "",
         "> 本文件由 `data/humor_lab.db` 自动导出生成，严禁手工单改此文件而不更新数据库。",
         "",
-        "## 一、8 大学科 24 座里程碑文献与实证研究总表",
+        f"## 一、跨学科 {len(lits)} 部一手原典与实证研究总表",
         "",
     ]
     current_disc = None
@@ -986,7 +989,7 @@ def export_snapshots(conn: sqlite3.Connection) -> None:
         md.append(f"- **死因解剖**：{p['why_unfunned_died']}")
         md.append("")
 
-    md.append("## 五、HUMOR-301 大学研讨课 12 讲教学大纲")
+    md.append(f"## 五、HUMOR-301 大学研讨课 {len(lessons)} 讲教学大纲")
     md.append("")
     md.append("| 讲次 | 状态 | 单元 | 标题 | 存档讲义 | 核心论点 |")
     md.append("| :--- | :--- | :--- | :--- | :--- | :--- |")
