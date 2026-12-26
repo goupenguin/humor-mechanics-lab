@@ -1,0 +1,109 @@
+# Humor Mechanics Lab（人类幽默原理数据库、大学研讨课与去 AI 腔喜剧 Skill）
+
+> 把跨学科人类幽默原理（哲学、实验心理学、脑成像、形式语言学、中西喜剧手艺与 ACL/EMNLP 计算幽默前沿）整理为**可检索的 SQLite 数据库**，一方面提供 **12 讲原典级大学研讨课（HUMOR-301）** 带人类把文献学深学透，另一方面蒸馏为**去 AI 腔的幽默创作与改稿 Agent Skill / 提示词**。
+
+[为什么大模型默认讲笑话会尬](#为什么大模型默认讲笑话会尬这套工程怎么破局) · [直接复制提示词](PROMPT.md) · [Agent Skill 规范](SKILL.md) · [公开样章：第一讲](course/lecture_01_epistemic_debugging.md) · [原典深读：《Inside Jokes》](course/lecture_01b_inside_jokes_and_primary_texts.md) · [公开样章：第二讲](course/lecture_02_compression_and_timing.md) · [8 大学科文献总谱](docs/PHASE1_ATLAS.md)
+
+---
+
+## 为什么大模型默认讲笑话会尬？这套工程怎么破局？
+
+直接让大语言模型“讲个笑话”或“写段幽默文案”，通常会撞上三个有顶会论文实证的死穴：
+1. **模式坍缩（Mode Collapse）**：Jentzsch & Kersting (ACL-WASSA 2023) 对大模型采样上千次后发现，超过 90% 的输出翻来覆去只是完全相同的 25 个陈年旧梗。
+2. **RLHF 对齐天然反幽默**：常规训练教模型“把话说满、逻辑顺滑、没有歧义、温和劝导”，而真实发笑恰恰依赖**平实留白、诱导读者自己暗中脑补默认假设，并在句号前最后一刻翻转**。多解释五个字，或者结尾补一句“玩笑归玩笑，大家还是要注意身体哦”，笑意当场归零。
+3. **懂理论口号不等于会写**：只往提示词里塞“三大幽默理论摘要”，模型只会像做阅读理解一样背书。
+
+本项目把“理解幽默”与“生成幽默”拆成了一套可验证、零上下文断点续跑的双轨架构：
+
+| 维度 | 常规 AI 搞笑提示词 | 通俗幽默科普文章 | **Humor Mechanics Lab** |
+| :--- | :--- | :--- | :--- |
+| **理论底座** | 泛泛要求“风趣幽默有网感” | 停留在“意料之外情理之中”表面 | **横跨 8 大学科的核实原典库**（从康德、柏格森、《Inside Jokes》、*Nature Neuroscience* 脑成像到 ACL 2024 最佳论文） |
+| **解剖方法** | 堆砌网络口水词（“家人们谁懂啊”） | 拿包浆老段子硬套概念 | **Unfunning 微创消融对照**：90% 字面相同，直观对比“好笑原版”与“多加五个字就死透的改坏版” |
+| **创作管线** | 一步生成，高频掉进陈年烂梗 | 无可执行流程 | **四步解耦**：先拉黑前 5 个顺拐俗套 → 路由具体喜剧机制 → $\Delta C / \Delta t$ 句末剃刀留白 → 十大尬点死刑拦截 |
+| **人类学习** | 无系统深度 | 三分钟快餐总结（流畅度错觉） | **HUMOR-301 十二讲大学原典研讨课**：反例开场 → 旧理论死结 → 原典实验推导 → 手算演练 → 学术批判与思考题复盘 |
+| **状态持久化** | 依赖长聊天窗口，关掉即忘 | 静态死文档 | **SQLite 主库 + JSON 镜像 + CLI 管家**：任意新会话一行命令找回课程指针与下一个研发任务包 |
+
+---
+
+## 整体架构工作流
+
+```mermaid
+flowchart LR
+    A["8 大学科核实文献库<br/>(SQLite: literature_sources)"] --> B["10 大可执行喜剧机制 + 10 条反尬禁令<br/>(humor_mechanisms / anti_patterns)"]
+    A --> C["Unfunning 1:1 微创消融对照标本<br/>(ablation_pairs)"]
+    B --> D["自动蒸馏编译<br/>(SKILL.md & PROMPT.md)"]
+    C --> D
+    A --> E["HUMOR-301 十二讲大学研讨课<br/>(course/lecture_*.md + 思考题复盘)"]
+    C --> E
+```
+
+---
+
+## 怎么使用
+
+### 方式一：作为 Agent Skill 安装（推荐，适用于 Codex / Claude Code / Antigravity / T3 Code 等）
+
+1. 将本仓库根目录的 [SKILL.md](SKILL.md) 复制到你的 Agent Skills 目录（例如 `~/.codex/skills/humor-mechanics/SKILL.md`、`~/.claude/skills/humor-mechanics/SKILL.md` 或 `~/.gemini/config/skills/humor-mechanics/SKILL.md`）。
+2. 在需要写幽默文案、改掉死板初稿或拆解笑点时直接调用 `humor-mechanics` 技能。
+
+### 方式二：直接复制提示词（适用于 ChatGPT / Claude / Gemini 网页或客户端）
+
+无需克隆代码，直接打开 [PROMPT.md](PROMPT.md) 复制对应提示词即可：
+- **提示词 1**：去 AI 腔幽默创作与微创改稿引擎（日常写文案、改段子、接梗）
+- **提示词 2**：HUMOR-301 幽默原理大学研讨课导师（让 AI 带你把所有核心文献一篇篇学深学透）
+
+### 方式三：先读公开研讨课讲义样章，或本地运行零上下文实验室
+
+可以直接在线阅读已发布的研讨课讲义：
+- [第一讲｜为什么“回家看见空调漏水”不好笑？——从康德、Suls 两阶段模型到 MIT 心智排错论](course/lecture_01_epistemic_debugging.md)
+- [第一讲原典专章｜《Inside Jokes》五大支柱及康德、Suls、ACL 2024 最佳论文深度拆读](course/lecture_01b_inside_jokes_and_primary_texts.md)
+- [第二讲｜多写五个字，笑点为什么就凉了？——脑成像双通路、理解难度倒 U 曲线与信息压缩进度理论](course/lecture_02_compression_and_timing.md)
+
+如需在本地跟进完整 12 讲课程或继续扩充数据库与对抗训练批次（仅依赖 Python 3 标准库自带的 `sqlite3`）：
+
+```bash
+# 查看全局状态面板、当前讲次与下一个待跑研发批次
+python tools/lab_cli.py status
+
+# 查看研讨课大纲或当前讲次详情
+python tools/lab_cli.py lesson list
+python tools/lab_cli.py lesson next
+
+# 检索跨学科文献库
+python tools/lab_cli.py lit list
+python tools/lab_cli.py lit search 弱智吧
+
+# 从 SQLite 数据库重新编译 SKILL.md 并导出 JSON/Markdown 快照
+python tools/compile_skill.py
+python tools/lab_cli.py export
+```
+
+---
+
+## 内置的两条硬红线
+
+1. **良性破格安全基线（All-Ages Benign Violation Baseline）**：学术文献层完整客观拆解包括“良性冒犯（Benign Violation）”在内的所有底层原理；但默认生成与演练标本严格锁定**全年龄安全友好**——把锋芒对准自己的狼狈、人类的共同惰性与死板规则，绝不向下攻击具体弱者或他人真实缺陷。
+2. **彻底去 AI 腔红线**：严格遵守 [docs/PEDAGOGY_STANDARD.md](docs/PEDAGOGY_STANDARD.md)，禁用“赋能、颗粒度、算子、唯一真传、终极密码、封神、多巴胺爆鸣、家人们谁懂啊”等黑话与口水词；类比必须落回具体身体经验，绝不用一个抽象词解释另一个抽象词。
+
+---
+
+## 仓库目录
+
+- [SKILL.md](SKILL.md)：从数据库自动蒸馏编译的标准 Agent Skill（根目录开箱即用）
+- [PROMPT.md](PROMPT.md)：可直接复制的双模式提示词（创作改稿引擎 + 大学研讨课导师）
+- [AGENTS.md](AGENTS.md)：面向 AI Agent 的零上下文断点续跑与研讨课教学协议
+- [course/](course/)：HUMOR-301 大学研讨课各讲完整讲义与原典拆读专章
+- [docs/PHASE1_ATLAS.md](docs/PHASE1_ATLAS.md)：自动导出的 8 大学科文献、10 大喜剧机制与消融标本总览
+- [docs/PEDAGOGY_STANDARD.md](docs/PEDAGOGY_STANDARD.md)：融合开源深度学习教学法的研讨课写作与去 AI 腔准则
+- [data/](data/)：SQLite 核心数据库（`humor_lab.db`）及便于 Git Diff 审阅的 JSON 镜像（`data/exports/`）
+- [tools/](tools/)：数据库初始化、零上下文 CLI 管家与 Skill 编译器
+- [LICENSE](LICENSE)：MIT License
+
+---
+
+## English Overview
+
+**Humor Mechanics Lab** is a zero-context-dependency research database, university-level seminar course (`HUMOR-301`), and anti-cringe AI Humor Skill grounded in primary literature across philosophy, cognitive science, fMRI neuroscience, linguistics, comedy craft, and ACL/EMNLP computational humor research.
+
+- **For AI Agents ([SKILL.md](SKILL.md) & [PROMPT.md](PROMPT.md))**: Replaces cliché-prone vanilla joke generation with a decoupled four-step pipeline—cliché blocking, cognitive mechanism routing, final-word compression trimming ($\Delta C / \Delta t$), and a 10-rule anti-cringe filter—paired with minimal-edit *Unfunning* ablation examples (Horvitz et al., ACL 2024).
+- **For Human Learners ([course/](course/))**: A 12-lecture primary-source seminar adopting contrast-first pedagogy, concrete bodily analogies, hand-calculated compression trade-offs, and explicit theoretical blind-spot critiques, persisted in SQLite (`data/humor_lab.db`) and JSON snapshots (`data/exports/`) for seamless cross-session continuity.

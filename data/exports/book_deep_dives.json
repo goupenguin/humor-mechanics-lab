@@ -1,0 +1,72 @@
+[
+  {
+    "dive_id": "DIVE-01",
+    "lit_id": "LIT-COG-02",
+    "lesson_id": "L01",
+    "lecture_md_path": "course/lecture_01b_inside_jokes_and_primary_texts.md",
+    "book_or_paper_title": "Inside Jokes: Using Humor to Reverse-Engineer the Mind (Hurley, Dennett & Adams, 2011)",
+    "key_pillars_summary": "五大支柱：1. 用JITSA（即时扩散激活）与心智空间解决AI框架问题；2. 解释笑话必死的『系统不可言说性』（暗中潜入Covert变明牌Overt）与圈层『知识相对性』；3. 愉悦感作为清理工作记忆错误信念的内部计算工资；4. Dennett『芝士蛋糕/超常刺激』类比（喜剧是人工提纯的心智糖果）；5. 快系统不可穿透性与针对老观众的二阶反套路幽默。",
+    "canonical_examples_in_text": "金鱼缸/坦克双关、米勒-莱尔视觉错觉类比、芝士蛋糕超常刺激类比",
+    "created_at": "2026-12-26T03:39:48Z"
+  },
+  {
+    "dive_id": "DIVE-02",
+    "lit_id": "LIT-PHIL-02",
+    "lesson_id": "L01",
+    "lecture_md_path": "course/lecture_01b_inside_jokes_and_primary_texts.md",
+    "book_or_paper_title": "Kritik der Urteilskraft §54 (Immanuel Kant, 1790)",
+    "key_pillars_summary": "区分纯粹审美判断与身体快感游戏：紧绷的因果期待瞬间扑空化为乌有，引发精神松弛并传导为内脏与横膈膜的往复震荡体操。",
+    "canonical_examples_in_text": "1. 苏拉特的印度人看英国人开麦芽啤酒惊讶『怎么把这么多泡沫塞进瓶子里』；2. 富豪继承人苦恼『给雇来的哭丧人工钱加得越多，他们看起来越喜气洋洋』。",
+    "created_at": "2026-12-26T03:39:48Z"
+  },
+  {
+    "dive_id": "DIVE-03",
+    "lit_id": "LIT-PSYCH-01",
+    "lesson_id": "L01",
+    "lecture_md_path": "course/lecture_01b_inside_jokes_and_primary_texts.md",
+    "book_or_paper_title": "A Two-Stage Model for the Appreciation of Jokes and Cartoons (Jerry M. Suls, 1972)",
+    "key_pillars_summary": "将听笑话建模为计算机信息处理双分支：预测未违背->平淡不笑；预测违背（失谐）但找不到规则->困惑不笑（纯胡话）；预测违背且快速找到规则完成消解->发笑。",
+    "canonical_examples_in_text": "信息处理流程图区分『普通陈述』『荒诞胡话』与『可消解笑话』",
+    "created_at": "2026-12-26T03:39:48Z"
+  },
+  {
+    "dive_id": "DIVE-04",
+    "lit_id": "LIT-COMP-03",
+    "lesson_id": "L01",
+    "lecture_md_path": "course/lecture_01b_inside_jokes_and_primary_texts.md",
+    "book_or_paper_title": "Getting Serious about Humor: Crafting Humor Datasets with Unfunny LLMs (Horvitz et al., ACL 2024 Outstanding Paper)",
+    "key_pillars_summary": "发现幽默生成的计算不对称性：大模型从零写笑话极易平庸，但做逆运算『微创摘除笑点（Unfunning）』在人工盲评中甚至优于人类编辑，由此可批量构造词面90%重合的最小编辑正负对照集，杜绝分类器靠表面话题特征作弊。",
+    "canonical_examples_in_text": "Unfun.me 游戏与《洋葱新闻（The Onion）》标题最小改动去幽默对比实验",
+    "created_at": "2026-12-26T03:39:48Z"
+  },
+  {
+    "dive_id": "DIVE-05",
+    "lit_id": "LIT-NEURO-01",
+    "lesson_id": "L02",
+    "lecture_md_path": "course/lecture_02_compression_and_timing.md",
+    "book_or_paper_title": "The Functional Anatomy of Humor: Segregating Cognitive and Affective Components (Goel & Dolan, Nature Neuroscience 2001)",
+    "key_pillars_summary": "利用fMRI与受试者逐条好笑度按键做2×2相减剥离：(1)认知解谜走模态特异的额颞叶通路——语音双关激活左后颞下回与左额下回(布洛卡区附近表层语音加工)，深层语义笑话激活双侧后颞中回(高级概念整合)；(2)听懂冷笑话同样激活解谜区但无愉悦感，真正觉得好笑时统一汇聚激活腹内侧前额叶(VmPFC)奖赏总阀门，且依赖瞬时高脉冲点火。",
+    "canonical_examples_in_text": "fMRI 扫描下的语音双关组 vs 语义反转组 vs 平淡对照组相减实验",
+    "created_at": "2026-12-26T03:39:48Z"
+  },
+  {
+    "dive_id": "DIVE-06",
+    "lit_id": "LIT-PSYCH-02",
+    "lesson_id": "L02",
+    "lecture_md_path": "course/lecture_02_compression_and_timing.md",
+    "book_or_paper_title": "A Theory of Humor Elicitation / Comprehension-Elaboration Theory (Wyer & Collins, Psychological Review 1992)",
+    "key_pillars_summary": "两大定量规律：(1)理解消解难度与好笑度呈严格倒U型曲线——0.1秒直给零挑战无奖赏，3~5秒冷门推理引发认知疲劳，0.5~1.2秒跨半步小沟处于波峰；(2)接通后的1~2秒大脑自动开启『认知详述(Elaboration/脑内小剧场衍生画面)』放大笑意，若作者在包袱后继续塞字解释，会强行打断并挤占读者脑内延展带宽导致笑点瞬间泄气。",
+    "canonical_examples_in_text": "银行理财与中央空调四版本(直给版/句中拖尾版/R410A压力表谜语版/句末一刀切版)难度与留白对照",
+    "created_at": "2026-12-26T03:39:48Z"
+  },
+  {
+    "dive_id": "DIVE-07",
+    "lit_id": "LIT-NEURO-02",
+    "lesson_id": "L02",
+    "lecture_md_path": "course/lecture_02_compression_and_timing.md",
+    "book_or_paper_title": "Driven by Compression Progress (Jürgen Schmidhuber, 2009 / 2010)",
+    "key_pillars_summary": "将人脑建模为实时数据流压缩器：完全可预测数据与完全随机白噪声的压缩进步均为零；当包袱引入看似冲突的碎片并在极短时间 dt 内通过一个新隐含标签将前文所有零散信息一键打包大幅缩短编码比特长度(Delta C)时，主观趣味与发笑脉冲强度正比于压缩效率的一阶时间导数 I ≈ Delta_C / Delta_t。",
+    "canonical_examples_in_text": "整理塞爆行李箱身体经验类比、四版本比特节省率手算演算、『赛博坐牢』四字压缩三百字崩溃帖分析",
+    "created_at": "2026-12-26T03:39:48Z"
+  }
+]
