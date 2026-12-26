@@ -2,7 +2,7 @@
 
 > 把跨学科人类幽默原理（哲学、实验心理学、脑成像、形式语言学、中西喜剧手艺与 ACL/EMNLP 计算幽默前沿）整理为**可检索的 SQLite 数据库**，一方面提供 **12 讲原典级大学研讨课（HUMOR-301）** 带人类把文献学深学透，另一方面蒸馏为**去 AI 腔的幽默创作与改稿 Agent Skill / 提示词**。
 
-[为什么大模型默认讲笑话会尬](#为什么大模型默认讲笑话会尬这套工程怎么破局) · [直接复制提示词](PROMPT.md) · [Agent Skill 规范](SKILL.md) · [公开样章：第一讲](course/lecture_01_epistemic_debugging.md) · [原典深读：《Inside Jokes》](course/lecture_01b_inside_jokes_and_primary_texts.md) · [公开样章：第二讲](course/lecture_02_compression_and_timing.md) · [8 大学科文献总谱](docs/PHASE1_ATLAS.md)
+[为什么大模型默认讲笑话会尬](#为什么大模型默认讲笑话会尬这套工程怎么破局) · [直接复制提示词](PROMPT.md) · [Agent Skill 规范](SKILL.md) · [单文件总讲义合订本](course/HUMOR-301_COMPLETE_COURSEBOOK.md) · [第一讲](course/lecture_01_epistemic_debugging.md) · [《Inside Jokes》专章](course/lecture_01b_inside_jokes_and_primary_texts.md) · [第二讲](course/lecture_02_compression_and_timing.md) · [开源致谢](CREDITS.md)
 
 ---
 
@@ -92,7 +92,8 @@ python tools/lab_cli.py export
 - [SKILL.md](SKILL.md)：从数据库自动蒸馏编译的标准 Agent Skill（根目录开箱即用）
 - [PROMPT.md](PROMPT.md)：可直接复制的双模式提示词（创作改稿引擎 + 大学研讨课导师）
 - [AGENTS.md](AGENTS.md)：面向 AI Agent 的零上下文断点续跑与研讨课教学协议
-- [course/](course/)：HUMOR-301 大学研讨课各讲完整讲义与原典拆读专章
+- [course/](course/)：HUMOR-301 大学研讨课各讲完整讲义、原典专章及自动归并的 [单文件总讲义合订本](course/HUMOR-301_COMPLETE_COURSEBOOK.md)
+- [CREDITS.md](CREDITS.md)：开源教学与可视化项目署名致谢及学术文献溯源
 - [docs/PHASE1_ATLAS.md](docs/PHASE1_ATLAS.md)：自动导出的 8 大学科文献、10 大喜剧机制与消融标本总览
 - [docs/PEDAGOGY_STANDARD.md](docs/PEDAGOGY_STANDARD.md)：融合开源深度学习教学法的研讨课写作与去 AI 腔准则
 - [data/](data/)：SQLite 核心数据库（`humor_lab.db`）及便于 Git Diff 审阅的 JSON 镜像（`data/exports/`）

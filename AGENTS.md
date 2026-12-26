@@ -31,9 +31,10 @@ python tools/lab_cli.py status
    - 箭头与常用符号一律直接输出标准 Unicode 真符号（如 `→`、`∩`、`ΔC ÷ Δt`、`H₀`），严禁用 `->`、`-->`、`───►` 拼凑假箭头或为单个符号套用 `$\rightarrow$` 行内 LaTeX。
    - 结构上多使用贴切的 Emoji 搭配 `1. 2. 3. 4.` 数字序号或 Bullet Points 作视觉分隔，避免密集纯文字墙。
    - 讲义内嵌高清配图（`course/assets/*.png`），在 T3 Code 授课或讲解对比/趋势/流程时，主动配合 `html_preview` → `html_render` 或插图直观呈现。
-4. **讲义落盘与 `???` 批注衔接**：
+4. **讲义落盘、`???` 批注衔接与每轮自动升级闭环（强制自动执行）**：
    - 每一讲的完整深度讲义同步写入 `course/lecture_XX_<slug>.md` 并登记到数据库，讲义内文件引用统一使用仓库相对路径，绝不写入本机绝对路径。
    - 讲新课前，若用户回答了上一讲末尾的研讨思考题或在文档/对话中留下了 `???[疑问]`，**必须先做具体复盘与纠偏**，确认吃透后运行 `python tools/lab_cli.py lesson complete <LESSON_ID>` 推进课程指针。
+   - **每轮对话自动沉淀与一键升级铁律**：每当用户提出新想法、完成思考题互动、新增原典精读或推进新讲次后，**无需等待用户额外提醒**，自动运行 `python tools/sync_all.py`（一键更新 JSON 快照、`SKILL.md`、仓库内 `course/HUMOR-301_COMPLETE_COURSEBOOK.md` 及上级工作区单文件总讲义合订本），并自动提交推送到 GitHub 远端仓库。
 
 ## 3. 模块化研发批次推进模式
 
