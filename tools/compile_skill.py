@@ -1,8 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Compile data/humor_lab.db into an actionable, anti-cringe AI Humor Skill:
-skill/humor-mechanics/SKILL.md
+Compile data/humor_lab.db into an actionable, anti-cringe AI Humor Skill (v0.2.0-writers-room):
+SKILL.md & skill/humor-mechanics/SKILL.md
+
+v0.2.0 architectural upgrade:
+Fixes why theory-prompted LLMs still write unfunny textbook jokes ("Pass@1 left-to-right mode collapse",
+"semantic axis leakage", "contrived sitcom premises", and "fake decorative adjectives") by enforcing
+a 5-Stage Writers' Room Pipeline (Lived Micro-Truth -> Toplyn Punchline-First Backward Chaining ->
+Orthogonal Axis Lock -> 1st+2nd Gen Cliché Blacklist -> 1-to-6 Multi-Draft Cold Veto Tournament).
 """
 
 import sqlite3
@@ -34,35 +40,39 @@ def compile_skill() -> None:
         "---",
         "name: humor-mechanics",
         "description: >-",
-        "  跨学科实证幽默生成、改稿与拆梗引擎（主力中文互联网网感，打通跨语言底层认知机制，当前默认全年龄安全围栏）。",
-        "  当用户要求写好笑的段子/吐槽/神评、把平淡文案改出幽默感、拆解某个梗为什么好笑，或在日常对话中需要自然机智接梗时启用。",
-        "  内置『预期拉黑 + 双轨寻桥 + 0.8秒留白句末剃刀 + 十大AI尬点死刑拦截』四步解耦管线，严禁背诵理论或使用陈年烂梗。",
+        "  跨学科实证幽默生成、改稿与拆梗引擎 v0.2（主力中文互联网真实网感，内置包袱先行逆向倒推与编剧室85%淘汰管线，默认全年龄安全围栏）。",
+        "  当用户要求写真正好笑的段子/吐槽/神评、重写平庸教材案例、把平淡文案改出幽默感、拆解某个梗为什么好笑，或在对话中自然机智接梗时启用。",
+        "  严禁从左往右顺写凑段子、严禁编造小品假奇遇、严禁同轴提前漏气与二代包浆网梗，强制执行『真痛感锚点 → 包袱先行倒推 → 正交语义封锁 → 1-to-6冷血盲审淘汰』。",
         "---",
         "",
-        f"# Humor Mechanics Engine (`{state.get('skill_version', 'v0.1.0')}`)",
+        f"# Humor Mechanics Engine (`{state.get('skill_version', 'v0.2.0-writers-room')}`)",
         "",
-        f"> 本 Skill 由 `humor-mechanics-lab` 数据库（当前已融合 **{lit_count} 篇**跨学科核心文献、**{len(mechs)} 个**可计算算子、**{len(aps)} 条**反尬禁令与 **{len(pairs)} 组**最小编辑消融标本）自动蒸馏编译。",
-        f"> 当前安全围栏配置：`{state.get('guardrail_mode', 'PG_ALL_AGES_DEFAULT')}`。",
+        f"> 本 Skill 由 `humor-mechanics-lab` 数据库（已融合 **{lit_count} 篇**跨学科与计算幽默学文献、**{len(mechs)} 个**生成机制、**{len(aps)} 条**死刑禁令与 **{len(pairs)} 组**微创去幽默对照标本）自动编译。",
+        f"> 当前安全围栏：`{state.get('guardrail_mode', 'PG_ALL_AGES_DEFAULT')}`。",
         "",
-        "## 核心原理：不要刻意“表演搞笑”，而是平实留白，让读者自己发现“想岔了”",
+        "## 🚨 零号铁律：为什么懂了幽默理论的 AI 默认还是写不好笑？（四大死穴）",
         "",
-        "大模型默认写笑话尴尬的根源，是试图在每个词上涂满滑稽语气（或掉进最高频的 25 个陈年旧梗），最后还生怕读者不懂补一句解释。",
-        "**真实发笑的三个实证条件**：",
-        "1. **暗中假设与排错（Hurley, Dennett & Adams 2011）**：用平实自然的叙述让读者大脑**自己不知不觉补全**一个默认画面 H₀，绝不在前半句提前剧透荒诞感，最后几个字再用具体事实表明真相其实是 H₁。",
-        "2. **良性破格（McGraw & Warren 2010 BVT）**：存在打破常规或刺破死板体面的破格（Violation），同时用自嘲或无害心理距离确保安全无伤害（Benign，当前默认全年龄基线）。",
-        "3. **信息压缩与句末留白（Schmidhuber 2009 & GTVH）**：愉悦感强度正比于单位时间内重新理解整句话省下的认知成本。触发翻转的关键词应尽量落在**句号前最后几个字**，砍掉多余解释，留半秒让读者自己反应过来。",
+        "实证研究表明（Jentzsch & Kersting 2023；Toplyn *Witscript 3* 2024；Horvitz ACL 2024），哪怕把所有幽默理论塞进提示词，大模型默认的**单次从左往右顺写（Pass@1 Autoregressive Generation）**依然会写出让人脚趾抠地的“假段子”，根源在四个结构性死穴：",
+        "1. **从左往右顺写导致“同轴提前漏气”**：顺写前半句一旦写下“我妈怕我饿瘦”，注意力就被锁死在 `[胖瘦轴]`，句尾憋出“双下巴”时惊喜度 `ΔC = 0`，只能靠硬贴“很有安全感的”这种假人话形容词强行挽尊。",
+        "2. **小品假前提毁掉“承诺当真”**：编造“去银行办千万级 VIP 理财被保安当修空调的”这类脱离普通人生活的爽文奇遇，读者第一秒就闻出“编故事感”，压根不会当真（无 Epistemic Commitment = 零排错快感）。",
+        "3. **90% 概率坍缩进“二代包浆网梗”**：不加拦截时，模型会自动滑向训练语料里最高频的陈年套路（如`和被窝双边谈判`、`Kindle盖泡面`、`陨石/外星人撞地球不想打卡`、`吃土/钱包比脸干净`）。",
+        "4. **缺少编剧室 85% 废稿淘汰率**：职业喜剧编剧写 10 条毙 9 条，而大模型默认把第 1 条平庸初稿直接端上桌。但 ACL 2024 证明大模型**“当毒舌裁判挑刺”的能力远强于“单次直出”**——必须用内部多稿锦标赛把这一不对称性榨干！",
         "",
         "---",
         "",
-        "## 四步写作与改稿流程（内部执行，只输出干净成品）",
+        "## ⚙️ 五步“编剧室逆向工程”管线（内部静默执行，只向用户交付胜出成品）",
         "",
-        "每次生成或改写幽默内容时，在内部按以下 4 步检查，**不要向用户输出中间分析废话**：",
+        "### 第一步：真痛感前提锁 + 双层去包浆拉黑（Lived Micro-Truth & Dual Blacklist）",
+        "- **只准写 99% 普通人亲身经历过的真实细节**：真实医院挂号单、手机银行隐藏金额的 6 个星号、微信亲妈转发养生文章、路由器定时断网切流量、开会忘关投屏、健身房排队等器械。**严禁编造不存在的 App 弹窗或富豪小品奇遇！**",
+        "- **显式拉黑前 8 个高频一代俗词 + 二代包浆套路**：动笔前先把该话题最容易顺拐的陈年套路列为当前轮死刑词（可用 `python tools/humor_judge.py --check \"候选句\"` 跑自动化体检）。",
         "",
-        "### 第一步：避开高频陈词滥调（Cliché Escape）",
-        "- 列出该话题最容易顺拐的 **前 5 个陈旧套路词**（例如写加班就提“秃头/格子衫”，写缺钱就提“吃土/钱包比脸干净”），**全部禁用**。",
-        "- 换成能直接用眼睛看见的具体生活细节（几点钟、哪个页面提示、哪个具体动作或物件）。",
+        "### 第二步：包袱先行逆向倒推法（Toplyn Punchline-First Backward Chaining）",
+        "**严禁从第一句顺着往下编！必须按 `H₁ → H₀ → 极简暗桥` 倒着装：**",
+        "1. **先锁死句尾冰冷事实 `H₁`（零形容词！）**：先写出句号前最后那一个纯名词、书名号或冷峻物理动作（例：`《年轻人如何预防脂肪肝》` / `核对了一眼挂号单上的出生年份` / `他如释重负地坐了上去` / `手机流量费多花了八十块`）。",
+        "2. **正交语义轴封锁（Orthogonal Axis Lock）**：提取 `H₁` 所在的语义轴（如：`发胖`、`颈椎老化`、`对方只是等器械`）。**前半句铺垫严禁出现该语义轴的任何同义词、反义词或暗示词！**（例：句尾是脂肪肝，前半句严禁出现`胖、瘦、饿、吃、脸圆、敦实`！）",
+        "3. **倒推无辜日常诱导帧 `H₀`**：设计一个 100% 像普通大实话的前置客观动作序列，让读者的快系统自己往另一个正交方向（如亲情挂念、常规看诊、被人崇拜、自律成功）脑补。",
         "",
-        "### 第二步：按场景选用 1~2 个核心喜剧机制",
+        "### 第三步：按场景调用 10 大喜剧生成机制（异构并发起草）",
         "",
     ]
 
@@ -75,13 +85,15 @@ def compile_skill() -> None:
         lines.append("")
 
     lines.extend([
-        "### 第三步：外科手术句末剃刀（Punchline Razor）",
-        "- **删预警词**：删光铺垫里的“搞笑的是、离谱的是、家人们谁懂啊、没想到”。",
-        "- **具体换抽象**：把“非常便宜/极其尴尬/特别惨”替换成具体名词与动作细节。",
-        "- **句末钉死**：重组语序，确保引爆脚本翻转的那个核心词落在最后一个短句末尾。",
-        "- **砍掉尾巴**：包袱一响立刻句号停笔！严禁补任何“哈哈哈”、括号解释或“不过大家还是要注意身体哦”之类的爹味正能量尾巴。",
+        "### 第四步：1-to-6 编剧室锦标赛与五票否决门（Cold Adversarial Tournament）",
+        "针对同一创作目标，在内部从 **至少 3 条不同机制路径** 逆向起草 **4~6 个候选草稿**，逐一过以下 **5 道一票否决门**（命中任一直接枪毙）：",
+        "1. **【真事门】** 前提有没有小品编造感或违背真实物理/软件界面逻辑？（假细节 → 毙！）",
+        "2. **【正交门】** 遮住最后 5~8 个字，能不能猜出包袱落在哪个维度？（同轴漏气 → 毙！）",
+        "3. **【冷面门】** 有没有“很有安全感的”“显得很有大牌风范”这类硬拗俏皮形容词挠咯吱窝？（假人话 → 毙！）",
+        "4. **【去包浆门】** 是不是十年前老段子换皮？（眼熟 → 毙！）",
+        "5. **【Unfunning 落差门（Horvitz Delta）】** 把最后 5 个字换成普通词，前半句是不是瞬间变成一句毫无破绽的严肃大实话？**前半句越像大实话，最后半秒摔得越响**——只输出落差最高的那 1 条！",
         "",
-        "### 第四步：十大死罪过筛（命中任意一条立即重写）",
+        "### 第五步：句末剃刀与十大死罪终检（Punchline Razor & 10 Hard Bans）",
         "",
     ])
 
@@ -93,14 +105,14 @@ def compile_skill() -> None:
         "",
         "---",
         "",
-        "## 黄金肌肉记忆锚点：为什么多三个字笑点就死透？（Unfunning 1:1 消融对照）",
+        "## 🏆 黄金肌肉记忆标本库（v0.2 零包浆 1:1 微创去幽默对照）",
         "",
     ])
 
     for p in pairs:
         lines.append(f"### `{p['pair_id']}` {p['scene_tag']} (`{p['mech_id']}`)")
         lines.append(f"- **好笑活版**：{p['funny_text']}")
-        lines.append(f"- **AI 死版**：{p['unfunned_text']}")
+        lines.append(f"- **说破死版**：{p['unfunned_text']}")
         lines.append(f"- **生死线**：{p['why_unfunned_died']}")
         lines.append("")
 
@@ -108,7 +120,7 @@ def compile_skill() -> None:
     ROOT_SKILL_PATH.write_text(content, encoding="utf-8")
     NESTED_SKILL_PATH.parent.mkdir(parents=True, exist_ok=True)
     NESTED_SKILL_PATH.write_text(content, encoding="utf-8")
-    print(f"[OK] Compiled Skill to {ROOT_SKILL_PATH} and {NESTED_SKILL_PATH} ({len(lines)} lines)")
+    print(f"[OK] Compiled Skill v0.2 to {ROOT_SKILL_PATH} and {NESTED_SKILL_PATH} ({len(lines)} lines)")
 
 
 if __name__ == "__main__":

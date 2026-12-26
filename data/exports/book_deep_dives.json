@@ -46,7 +46,7 @@
     "lecture_md_path": "course/lecture_02_compression_and_timing.md",
     "book_or_paper_title": "The Functional Anatomy of Humor: Segregating Cognitive and Affective Components (Goel & Dolan, Nature Neuroscience 2001)",
     "key_pillars_summary": "利用fMRI与受试者逐条好笑度按键做2×2相减剥离：(1)认知解谜走模态特异的额颞叶通路——语音双关激活左后颞下回与左额下回(布洛卡区附近表层语音加工)，深层语义笑话激活双侧后颞中回(高级概念整合)；(2)听懂冷笑话同样激活解谜区但无愉悦感，真正觉得好笑时统一汇聚激活腹内侧前额叶(VmPFC)奖赏总阀门，且依赖瞬时高脉冲点火。",
-    "canonical_examples_in_text": "fMRI 扫描下的语音双关组 vs 语义反转组 vs 平淡对照组相减实验",
+    "canonical_examples_in_text": "1. 谐音双关 vs 语义动机反转的fMRI核磁减法；2. 听懂但不好笑的冷笑话（额颞叶亮但VmPFC不亮）；3. 二十六岁拍颈椎片医生转头核对出生年份的瞬时点火。",
     "created_at": "2026-12-26T11:10:11Z"
   },
   {
@@ -56,7 +56,7 @@
     "lecture_md_path": "course/lecture_02_compression_and_timing.md",
     "book_or_paper_title": "A Theory of Humor Elicitation / Comprehension-Elaboration Theory (Wyer & Collins, Psychological Review 1992)",
     "key_pillars_summary": "两大定量规律：(1)理解消解难度与好笑度呈严格倒U型曲线——0.1秒直给零挑战无奖赏，3~5秒冷门推理引发认知疲劳，0.5~1.2秒跨半步小沟处于波峰；(2)接通后的1~2秒大脑自动开启『认知详述(Elaboration/脑内小剧场衍生画面)』放大笑意，若作者在包袱后继续塞字解释，会强行打断并挤占读者脑内延展带宽导致笑点瞬间泄气。",
-    "canonical_examples_in_text": "银行理财与中央空调四版本(直给版/句中拖尾版/R410A压力表谜语版/句末一刀切版)难度与留白对照",
+    "canonical_examples_in_text": "1. 二十六岁拍颈椎片四版本对比（直给版过易、C4-C6钩椎关节骨赘版过难、拖尾版打断延展、句末剃刀版正中波峰）；2. 句尾自加“哈哈哈”抢占脑内小剧场带宽。",
     "created_at": "2026-12-26T11:10:11Z"
   },
   {
@@ -66,7 +66,7 @@
     "lecture_md_path": "course/lecture_02_compression_and_timing.md",
     "book_or_paper_title": "Driven by Compression Progress (Jürgen Schmidhuber, 2009 / 2010)",
     "key_pillars_summary": "将人脑建模为实时数据流压缩器：完全可预测数据与完全随机白噪声的压缩进步均为零；当包袱引入看似冲突的碎片并在极短时间 dt 内通过一个新隐含标签将前文所有零散信息一键打包大幅缩短编码比特长度(Delta C)时，主观趣味与发笑脉冲强度正比于压缩效率的一阶时间导数 I ≈ Delta_C / Delta_t。",
-    "canonical_examples_in_text": "整理塞爆行李箱身体经验类比、四版本比特节省率手算演算、『赛博坐牢』四字压缩三百字崩溃帖分析",
+    "canonical_examples_in_text": "1. 收拾塞爆行李箱的瞬时折叠直觉；2. 颈椎片四版本手工比特导数试算（30.0 vs 7.0 vs 6.0 vs 4.0 bits/s）；3. 三百字智能家居断电崩溃浓缩为四字神评“赛博坐牢”。",
     "created_at": "2026-12-26T11:10:11Z"
   },
   {

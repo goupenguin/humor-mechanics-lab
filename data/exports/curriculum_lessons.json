@@ -10,7 +10,7 @@
     "linked_pair_id": "PAIR-01",
     "lecture_file": "course/lecture_01_epistemic_debugging.md | course/lecture_01b_inside_jokes_and_primary_texts.md",
     "core_thesis_plain": "Hurley, Dennett & Adams (2011) 证明：笑不是单纯的『意外+解谜』，而是人脑启发式快系统在毫无防备时『暗中塞进工作记忆的默认假设（Covertly Entered Belief）』当场穿帮、且现实安全无损时，大脑发放的认知纠错奖赏。",
-    "seminar_questions": "1. 用『暗中潜入的默认假设』四步条件诊断为什么硬拗错别字的烂谐音梗不好笑；2. 把『本来以为买跑步机能减肥，结果拿来挂衣服』这句说破嘴的平淡话，按第一讲机制重构成不提前剧透的活句子。",
+    "seminar_questions": "1. 用Covertly Entered Belief诊断硬拗谐音梗断在哪一步；2. 跑步机晾衣架微创去解释改写（PAIR-07）。",
     "status": "taught",
     "taught_at": "2026-12-26T11:10:11Z"
   },
@@ -20,14 +20,14 @@
     "module_name": "第一单元：幽默认知科学基础（大脑为什么会笑）",
     "title": "第二讲：多写五个字笑点为什么就凉了？——脑成像双通路、认知倒U曲线与信息压缩率导数",
     "core_question": "第一讲定性解释了『抓出暗中脑补的Bug』会好笑，但定量来看，为什么包袱词放句中就不响？为什么想0.1秒和想5秒都不好笑，偏偏卡顿0.8秒最好笑？",
-    "linked_lit_ids": "LIT-NEURO-01,LIT-NEURO-02,LIT-PSYCH-02",
+    "linked_lit_ids": "LIT-NEURO-01,LIT-PSYCH-02,LIT-COMP-01,LIT-COMP-06",
     "linked_mech_ids": "MECH-07",
     "linked_pair_id": "PAIR-02",
     "lecture_file": "course/lecture_02_compression_and_timing.md",
     "core_thesis_plain": "综合 Goel & Dolan (2001) fMRI 脑成像、Wyer & Collins (1992) 理解难度倒U曲线与 Schmidhuber (2009) 压缩进度理论：愉悦感强度取决于『重新编码省下的信息量 ÷ 消解耗时 dt』的一阶变化率。",
-    "seminar_questions": "对三组真实中文网评做字数与语序消融手算实验，定位包袱失灵的临界点。",
-    "status": "taught",
-    "taught_at": "2026-12-26T11:10:11Z"
+    "seminar_questions": "1. 用认知详述(Elaboration)与ΔC÷Δt诊断句尾自配“哈哈哈”与罐头笑声为何踩灭笑意；2. 对“投三十份简历已读不回→购物软件猜你喜欢推加厚外卖保温箱”92字啰嗦初稿执行句末剃刀手术。",
+    "status": "in_progress",
+    "taught_at": null
   },
   {
     "lesson_id": "L03",
@@ -41,8 +41,8 @@
     "lecture_file": "course/lecture_03_benign_violation.md | course/unit_01_review_dialogue.md",
     "core_thesis_plain": "McGraw & Warren (2010, 2012) 统合古典优越论与释压论：好笑需同时触发『破格（Violation）』与『安全（Benign）』；大惨事需拉远心理距离降威胁，小狼狈需拉近心理距离提痛感，全年龄喜剧靠自嘲与怼死板规矩实现高锋芒零伤害。",
     "seminar_questions": "1. 用 2012 双向心理距离定律对比为什么撞玻璃门小糗事写『刚才在后台』远比『五年前路人』好笑；2. 将刻薄抱怨实习生做表报错的话，用调转枪口自嘲法改写为全年龄安全好梗。",
-    "status": "in_progress",
-    "taught_at": "2026-12-26T11:10:11Z"
+    "status": "next",
+    "taught_at": null
   },
   {
     "lesson_id": "L04",
@@ -56,7 +56,7 @@
     "lecture_file": "course/lecture_04_ssth_and_gtvh.md",
     "core_thesis_plain": "一段文本形成笑话需同时合法兼容两个对立脚本（Script Overlap & Opposition），并通过 GTVH 六层参数（SO/LM/SI/TA/NS/LA）协同排布，结合 Greg Dean 连接器逆向工程法即可系统构造。",
     "seminar_questions": "任选一段真实脱口秀段子，完整填写它的 GTVH 六层参数解剖卡。",
-    "status": "next",
+    "status": "queued",
     "taught_at": null
   },
   {

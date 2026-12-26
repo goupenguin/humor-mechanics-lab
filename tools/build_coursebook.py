@@ -25,21 +25,20 @@ WORKSPACE_BOOK_PATH = ROOT.parent / "HUMOR-301_幽默原理大学研讨课总讲
 STATE_JSON_PATH = ROOT / "STATE.json"
 
 LECTURE_ORDER = [
-    ("L01 · 正篇", COURSE_DIR / "lecture_01_epistemic_debugging.md"),
-    ("L01 · 原典精读专章", COURSE_DIR / "lecture_01b_inside_jokes_and_primary_texts.md"),
-    ("L02 · 正篇", COURSE_DIR / "lecture_02_compression_and_timing.md"),
-    ("L03 · 正篇", COURSE_DIR / "lecture_03_benign_violation.md"),
-    ("第一单元 · 8分钟散步复盘对话稿", COURSE_DIR / "unit_01_review_dialogue.md"),
+    ("L01", "L01 · 正篇", COURSE_DIR / "lecture_01_epistemic_debugging.md"),
+    ("L01", "L01 · 原典精读专章", COURSE_DIR / "lecture_01b_inside_jokes_and_primary_texts.md"),
+    ("L02", "L02 · 正篇", COURSE_DIR / "lecture_02_compression_and_timing.md"),
+    ("L03", "L03 · 正篇", COURSE_DIR / "lecture_03_benign_violation.md"),
+    ("L03_DONE", "第一单元 · 8分钟散步复盘对话稿", COURSE_DIR / "unit_01_review_dialogue.md"),
 ]
 
 
-def discover_extra_lectures() -> list[tuple[str, Path]]:
-    known = {p.name for _, p in LECTURE_ORDER}
-    extras = []
-    for p in sorted(COURSE_DIR.glob("lecture_*.md")):
-        if p.name not in known:
-            extras.append((p.stem, p))
-    return LECTURE_ORDER + extras
+def discover_active_lectures(active_ids: set[str], taught_ids: set[str]) -> list[tuple[str, Path]]:
+    selected = []
+    for req_id, label, path in LECTURE_ORDER:
+        if req_id in active_ids or (req_id == "L03_DONE" and "L03" in taught_ids):
+            selected.append((label, path))
+    return selected
 
 
 def build_master_markdown(asset_prefix: str) -> str:
@@ -84,7 +83,11 @@ def build_master_markdown(asset_prefix: str) -> str:
         "## 📚 二、已精读原典文献档案卡（Primary Texts Deep-Dive Index）",
         "",
     ])
-    for idx, d in enumerate(dives, 1):
+    active_ids = {r["lesson_id"] for r in lessons if r["status"] in ("taught", "in_progress")}
+    taught_ids = {r["lesson_id"] for r in lessons if r["status"] == "taught"}
+    active_dives = [d for d in dives if d["lesson_id"] in active_ids]
+
+    for idx, d in enumerate(active_dives, 1):
         out.append(f"{idx}. **`[{d['dive_id']}]` {d['book_or_paper_title']}**（所属讲次：`{d['lesson_id']}`）")
         out.append(f"   - **核心理论支柱**：{d['key_pillars_summary']}")
         out.append(f"   - **原著经典案例**：{d['canonical_examples_in_text']}")
@@ -110,7 +113,7 @@ def build_master_markdown(asset_prefix: str) -> str:
         "",
     ])
 
-    for label, path in discover_extra_lectures():
+    for label, path in discover_active_lectures(active_ids, taught_ids):
         if not path.exists():
             continue
         raw = path.read_text(encoding="utf-8").strip()
@@ -138,13 +141,17 @@ def sync_seminar_state_json() -> None:
         conn.close()
     completed = [r["lesson_id"] for r in lessons if r["status"] == "taught"]
     active = next((r["lesson_id"] for r in lessons if r["status"] in ("in_progress", "next")), "L12")
+    unit_reviews = ["course/unit_01_review_dialogue.md"] if "L03" in completed else []
     state_obj = {
         "course_title": "HUMOR-301：人类幽默原理、跨学科原典与喜剧工程大学研讨课",
-        "pedagogy_standard": "deep-seminar-skill (v1.0 coordinated)",
+        "pedagogy_standard": "deep-seminar-skill (v1.1 3-layer progressive + Scheme C) + humor-mechanics (v0.2.0-writers-room)",
         "current_lecture_id": active,
         "branch_stack": [],
         "completed_lectures": completed,
-        "unit_reviews_generated": ["course/unit_01_review_dialogue.md"],
+        "review_queue": [
+            {"lesson_id": "L01", "concept": "Covertly Entered Belief (暗中潜入假设 H0 vs 公开解谜 Aha)", "status": "active_spaced_review"}
+        ],
+        "unit_reviews_generated": unit_reviews,
         "master_coursebook_path": "course/HUMOR-301_COMPLETE_COURSEBOOK.md",
         "auto_sync_after_every_turn": True,
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),

@@ -36,7 +36,12 @@
   },
   {
     "key": "skill_version",
-    "value": "v0.1.0-phase1-foundation",
-    "updated_at": "2026-12-26T11:10:11Z"
+    "value": "v0.2.0-writers-room",
+    "updated_at": "2026-12-26T11:44:09Z"
+  },
+  {
+    "key": "current_lecture",
+    "value": "L02",
+    "updated_at": "2026-12-26T11:44:09Z"
   }
 ]

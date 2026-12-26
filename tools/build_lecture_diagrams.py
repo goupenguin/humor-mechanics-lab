@@ -114,8 +114,8 @@ L01_HTML = f"""<!DOCTYPE html>
 
     <div class="card card-teal">
       <span class="badge b-teal">分支 C · 心智排错奖赏（Ha-ha!）</span>
-      <div class="node-title">😂 吸肚子两小时 → Wi-Fi 码</div>
-      <div class="node-desc">1. 毫无防备<b>自己暗中塞入默认假设 H₀</b>（她在偷拍我）<br>2. 当场穿帮抓自己现行 + 零危险<br>→ <span class="teal">反应：发放排错奖金，扑哧发笑</span></div>
+      <div class="node-title">😂 卧推多加两组 → 大哥等凳子</div>
+      <div class="node-desc">1. 毫无防备<b>自己暗中塞入默认假设 H₀</b>（他在观摩佩服我）<br>2. 一起身他如释重负坐上去 + 零危险<br>→ <span class="teal">反应：发放排错奖金，扑哧发笑</span></div>
     </div>
   </div>
 </div>
@@ -199,7 +199,7 @@ L02_HTML = f"""<!DOCTYPE html>
       <rect x="398" y="212" width="144" height="26" rx="6" fill="#071018" fill-opacity="0.9"/>
       <text x="404" y="230" fill="#d0bfff" font-size="13.5" font-weight="700">版本 C (4.0s 谜语)</text>
       <circle cx="496" cy="250" r="6.5" fill="#a66bff"/>
-      <text x="418" y="290" fill="#9fb0cc" font-size="12.5">R410A 压力表 · 疲劳</text>
+      <text x="412" y="290" fill="#9fb0cc" font-size="12.5">C4–C6 骨赘术语 · 疲劳</text>
 
       <!-- X Axis title cleanly at bottom center -->
       <text x="295" y="320" text-anchor="middle" fill="#c8d4e8" font-size="13.5" font-weight="600">理解消解难度 / 耗时 Δt →</text>
@@ -336,7 +336,7 @@ L03_HTML = f"""<!DOCTYPE html>
   </div>
   <div class="card card-gold" style="padding:16px 20px">
     <div style="font-size:17px;font-weight:700;margin-bottom:6px">2. 🚀 重度题材加“夸张假想垫”</div>
-    <div style="font-size:14.5px;color:#c8d4e8;line-height:1.5">写危机用“外星人八点前炸地球别让我白打卡” → 假想距离拉满安全感</div>
+    <div style="font-size:14.5px;color:#c8d4e8;line-height:1.5">写危机用“AI统治人类别在周五五点半开周会” → 假想距离拉满安全感</div>
   </div>
   <div class="card card-blue" style="padding:16px 20px">
     <div style="font-size:17px;font-weight:700;margin-bottom:6px">3. 🤖 怼死板规矩与物件，不伤弱者</div>
@@ -382,7 +382,7 @@ html, body, .canvas {{ width: 1456px; }}
       <strong>核心机制：</strong>看到他人体面破功，或回望“两小时前犯傻的自己” → 瞬间产生比较优势，引爆笑声。
     </div>
     <div class="row-box">
-      <strong>解释成功处：</strong>说清了为何精妙几何辅助线不笑（三角形不会出丑），而“千万客户被指去修空调”会笑。
+      <strong>解释成功处：</strong>说清了为何精妙几何辅助线不笑（三角形不会出丑），而“26岁拍颈椎片医生核对出生年份”会笑。
     </div>
     <div class="deadlock">
       <strong>❌ 致命死结（缺安全锁）：</strong>街上看见老人真摔断腿，身体优越感更强，但正常人只会心疼救援，绝不会笑。
@@ -491,12 +491,151 @@ def render_card(browser, html_str: str, out_path: Path, width: int = 1280) -> No
     print(f"[OK] Rendered {out_path} ({width}x{height} @2x)")
 
 
+L02_CARD1_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+html, body, .canvas {{ width: 1456px; }}
+.path-grid {{ display: grid; grid-template-columns: 1fr 1fr; gap: 26px; width: 100%; }}
+.p-title {{ font-size: 22px; font-weight: 700; margin-bottom: 12px; line-height: 1.4; }}
+.p-box {{
+  margin-top: 10px; padding: 14px 18px; border-radius: 14px;
+  background: rgba(255,255,255,0.045); border: 1px solid rgba(186,208,255,0.16);
+  font-size: 16px; color: #dbe5f5; line-height: 1.58;
+}}
+.arrow-merge {{
+  text-align: center; font-size: 22px; font-weight: 700; color: #63f5df;
+  margin: 18px 0 14px 0; letter-spacing: 0.5px;
+}}
+.vmpfc-gate {{
+  padding: 22px 28px; border-radius: 20px;
+  background: linear-gradient(145deg, rgba(46,215,189,0.17), rgba(91,140,255,0.13));
+  border: 1.8px solid rgba(46,215,189,0.78);
+  display: grid; grid-template-columns: 1.15fr 1fr; gap: 26px; align-items: center;
+}}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">🧠 活体大脑幽默硬件图：解谜电路与“好笑总阀门”是两套独立装置</div>
+<div class="subtitle">Goel &amp; Dolan (2001, Nature Neuroscience) 事件相关 fMRI 核磁相减剥离实验</div>
+
+<div class="path-grid">
+  <div class="card card-blue">
+    <span class="badge b-blue">认知解谜支路 A · 表层语音通道</span>
+    <div class="p-title">🔤 语音双关（谐音梗）</div>
+    <div class="p-box"><strong>激活脑区：</strong>左脑后颞下回 + 左额下回（紧邻负责发音与拼写外壳的<strong>布洛卡区</strong>）。</div>
+    <div class="p-box"><strong>硬件真相：</strong>只在语言的声音表皮打了个转，未调动深层生活常识库 → 所以硬拗谐音梗天然显得单薄廉价。</div>
+  </div>
+
+  <div class="card card-gold">
+    <span class="badge b-gold">认知解谜支路 B · 深层语义通道</span>
+    <div class="p-title">🌐 概念与动机反转（真幽默主力）</div>
+    <div class="p-box"><strong>激活脑区：</strong>双侧后颞中回（<strong>Bilateral Posterior MTG</strong>，跨界调取世界常识的核心枢纽）。</div>
+    <div class="p-box"><strong>硬件真相：</strong>如“26岁拍颈椎片 → 医生转头核对挂号单出生年份”，迫使左右脑同步重整年龄与体检常识，信息落差极高。</div>
+  </div>
+</div>
+
+<div class="arrow-merge">↓ 两条解谜支路汇流冲击唯一的情绪奖赏总阀门 ↓</div>
+
+<div class="vmpfc-gate">
+  <div>
+    <div style="font-size:22px;font-weight:700;color:#63f5df;margin-bottom:8px">🔥 腹内侧前额叶（VmPFC · 多巴胺价值总阀门）</div>
+    <div style="font-size:16px;color:#e6efff;line-height:1.62">核磁减法铁证：受试者<strong>“听懂了梗但觉得不好笑（冷笑话）”</strong>时，上面两条额颞叶解谜区照样亮，唯独 <strong>VmPFC 不亮</strong>！</div>
+  </div>
+  <div style="border-left:1.5px solid rgba(99,245,223,0.35);padding-left:24px;font-size:15.8px;color:#dbe5f5;line-height:1.6">
+    ⚡ <strong>瞬时脉冲点火定律：</strong><br>VmPFC 像打火石，只对<strong>短时间集中猛敲的瞬时脉冲</strong>点火；多写半句解释把信号摊平到 2 秒，永远擦不出笑声火花。
+  </div>
+</div>
+</div></body></html>
+"""
+
+L02_CARD2_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+html, body, .canvas {{ width: 1456px; }}
+.u-grid {{ display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 26px; align-items: stretch; width: 100%; }}
+.sec-title {{ font-size: 21px; font-weight: 700; margin-bottom: 12px; }}
+.t-step {{
+  padding: 14px 18px; border-radius: 14px; margin-bottom: 12px;
+  background: rgba(255,255,255,0.045); border: 1px solid rgba(186,208,255,0.16);
+  font-size: 15.5px; color: #dbe5f5; line-height: 1.58;
+}}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">📈 理解难度倒 U 型曲线 × 1.5 秒脑内小剧场黄金留白</div>
+<div class="subtitle">Wyer &amp; Collins (1992, Psychological Review) 理解-详述双阶段模型 · 26岁拍颈椎片四版本落点</div>
+
+<div class="u-grid">
+  <div class="card" style="padding:22px 24px">
+    <div class="sec-title">🎯 第一阶段：太直白不笑，太烧脑也不笑</div>
+    <svg viewBox="0 0 640 325" width="100%" height="310" style="display:block">
+      <defs>
+        <linearGradient id="uGrad2" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#ff9b52"/>
+          <stop offset="46%" stop-color="#2ed7bd"/>
+          <stop offset="100%" stop-color="#a66bff"/>
+        </linearGradient>
+        <linearGradient id="uArea2" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#2ed7bd" stop-opacity="0.26"/>
+          <stop offset="100%" stop-color="#2ed7bd" stop-opacity="0.0"/>
+        </linearGradient>
+      </defs>
+      <text x="18" y="22" fill="#c8d4e8" font-size="14" font-weight="600">▲ 好笑强度 (VmPFC 脉冲)</text>
+      <line x1="44" y1="266" x2="612" y2="266" stroke="#5c7099" stroke-width="2"/>
+      <line x1="44" y1="266" x2="44" y2="36" stroke="#5c7099" stroke-width="2"/>
+
+      <line x1="44" y1="162" x2="608" y2="162" stroke="#ffd43b" stroke-width="1.5" stroke-dasharray="6,6" opacity="0.75"/>
+      <rect x="468" y="138" width="134" height="22" rx="5" fill="#071018" fill-opacity="0.9"/>
+      <text x="475" y="154" fill="#ffd43b" font-size="13" font-weight="600">VmPFC 点火阈值线</text>
+
+      <path d="M 68 250 C 155 242, 215 84, 292 84 C 368 84, 455 238, 574 250 L 574 266 L 68 266 Z" fill="url(#uArea2)"/>
+      <path d="M 68 250 C 155 242, 215 84, 292 84 C 368 84, 455 238, 574 250" fill="none" stroke="url(#uGrad2)" stroke-width="4.5" stroke-linecap="round"/>
+
+      <rect x="152" y="38" width="284" height="32" rx="8" fill="#091a22" stroke="#2ed7bd" stroke-opacity="0.6" stroke-width="1.3"/>
+      <text x="294" y="59" text-anchor="middle" fill="#63f5df" font-size="14" font-weight="700">★ 版本 D：0.8s 核对出生年份（句末剃刀）</text>
+      <circle cx="292" cy="84" r="8.5" fill="#2ed7bd" stroke="#ffffff" stroke-width="2.5"/>
+
+      <rect x="54" y="202" width="146" height="26" rx="6" fill="#071018" fill-opacity="0.9"/>
+      <text x="60" y="220" fill="#ffc18a" font-size="13.5" font-weight="700">版本 A (0.1s 全说破)</text>
+      <circle cx="84" cy="248" r="6.5" fill="#ff9b52"/>
+      <text x="54" y="289" fill="#9fb0cc" font-size="12.5">直接写“像60岁老人”</text>
+
+      <circle cx="380" cy="176" r="6.5" fill="#ffd43b"/>
+      <rect x="394" y="166" width="192" height="26" rx="6" fill="#071018" fill-opacity="0.9"/>
+      <text x="400" y="184" fill="#ffe066" font-size="13" font-weight="700">版本 B (后拖18字解释尾巴)</text>
+
+      <rect x="438" y="212" width="166" height="26" rx="6" fill="#071018" fill-opacity="0.9"/>
+      <text x="444" y="230" fill="#d0bfff" font-size="13.5" font-weight="700">版本 C (4.0s 医学谜语)</text>
+      <circle cx="548" cy="248" r="6.5" fill="#a66bff"/>
+      <text x="448" y="289" fill="#9fb0cc" font-size="12.5">C4–C6 钩椎关节骨赘</text>
+
+      <text x="325" y="318" text-anchor="middle" fill="#c8d4e8" font-size="14" font-weight="600">读者跨过推理鸿沟所需耗时 Δt →</text>
+    </svg>
+  </div>
+
+  <div class="card card-teal" style="padding:22px 24px">
+    <div class="sec-title">🎬 第二阶段：句号后 1.5 秒“脑内小剧场”</div>
+    <div class="t-step">
+      <strong>⏱️ 0.0s → 0.8s（瞬时接通）：</strong><br>读完最后四个字<strong>“出生年份”</strong>，读者自己拼出潜台词：“完了，26岁的脖子拍出了退休老大爷的包浆感！”
+    </div>
+    <div class="t-step" style="border-color:rgba(46,215,189,0.55)">
+      <strong>✨ 0.8s → 2.3s（黄金延展期 Elaboration）：</strong><br>句号停笔后，读者大脑自动刷出衍生画面（医生推眼镜怀疑人生的眼神、自己工位上乌龟伸脖的坐姿），<strong>笑意在此刻达到最高峰</strong>。
+    </div>
+    <div class="t-step" style="background:rgba(255,107,107,0.12);border-color:rgba(255,125,125,0.45);color:#ffd8d8;margin-bottom:0">
+      <strong>🚫 致命打断（版本 B / 自配“哈哈哈”）：</strong><br>句尾多补一句<em>“因为他怀疑拿错老大爷片子了”</em>或<em>“哈哈哈笑死”</em>，直接抢占工作记忆带宽，把读者刚启动的脑内小剧场一脚踩灭！
+    </div>
+  </div>
+</div>
+</div></body></html>
+"""
+
+
 def main() -> None:
     with sync_playwright() as p:
         browser = launch_browser(p)
         try:
             render_card(browser, L01_HTML, ASSETS_DIR / "L01_suls_vs_inside_jokes.png")
             render_card(browser, L02_HTML, ASSETS_DIR / "L02_brain_and_inverted_u.png")
+            render_card(browser, L02_CARD1_HTML, ASSETS_DIR / "L02_card1_brain_pathways.png", width=1456)
+            render_card(browser, L02_CARD2_HTML, ASSETS_DIR / "L02_card2_inverted_u_and_elaboration.png", width=1456)
             render_card(browser, L03_HTML, ASSETS_DIR / "L03_benign_violation_and_distance.png")
             render_card(browser, L03_CARD1_HTML, ASSETS_DIR / "L03_card1_hobbes_vs_freud.png", width=1456)
             render_card(browser, L03_CARD2_HTML, ASSETS_DIR / "L03_card2_unit1_engine.png", width=1456)
