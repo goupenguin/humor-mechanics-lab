@@ -921,6 +921,9 @@ def export_snapshots(conn: sqlite3.Connection) -> None:
     has_mw = conn.execute("SELECT name FROM sqlite_master WHERE type='table' AND name='human_masterworks'").fetchone()
     if has_mw:
         tables.append("human_masterworks")
+    has_tax = conn.execute("SELECT name FROM sqlite_master WHERE type='table' AND name='humor_types_taxonomy'").fetchone()
+    if has_tax:
+        tables.append("humor_types_taxonomy")
     for tbl in tables:
         rows = [dict(r) for r in conn.execute(f"SELECT * FROM {tbl}").fetchall()]
         out_file = EXPORT_DIR / f"{tbl}.json"

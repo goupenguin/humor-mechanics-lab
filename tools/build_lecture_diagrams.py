@@ -707,12 +707,216 @@ html, body, .canvas {{ width: 1456px; }}
 """
 
 
+TYPES_ENGINE_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+html, body, .canvas {{ width: 1456px; }}
+.core-engine {{
+  padding: 20px 26px; border-radius: 18px; margin-bottom: 22px;
+  background: linear-gradient(145deg, rgba(46,215,189,0.16), rgba(91,140,255,0.13));
+  border: 1.8px solid rgba(46,215,189,0.72);
+}}
+.core-steps {{
+  display: grid; grid-template-columns: 1fr 34px 1fr 34px 1.08fr;
+  align-items: center; gap: 10px; margin-top: 12px;
+}}
+.c-step {{
+  padding: 12px 16px; border-radius: 13px; background: rgba(7,16,24,0.72);
+  border: 1px solid rgba(186,208,255,0.22); font-size: 15px; line-height: 1.5; color: #e8f0ff;
+}}
+.c-arr {{ text-align: center; font-size: 22px; font-weight: 800; color: #63f5df; }}
+.t-grid {{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; width: 100%; }}
+.t-card {{
+  padding: 16px 18px; border-radius: 16px;
+  background: rgba(255,255,255,0.052); border: 1.3px solid rgba(186,208,255,0.2);
+  display: flex; flex-direction: column; gap: 8px;
+}}
+.t-head {{ font-size: 17.5px; font-weight: 700; color: #ffffff; line-height: 1.35; }}
+.t-layer {{ font-size: 13.8px; color: #9ec0ff; font-weight: 600; line-height: 1.45; }}
+.t-desc {{ font-size: 13.8px; color: #d5e1f5; line-height: 1.5; }}
+.t-ai {{
+  margin-top: auto; padding-top: 8px; border-top: 1px solid rgba(186,208,255,0.14);
+  font-size: 13px; color: #ffe082; line-height: 1.45;
+}}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">🧩 幽默的统一底层与八大分型：同一台总发动机，插在 8 个不同插座上</div>
+<div class="subtitle">整合 Friston 大脑预测编码 × Willibald Ruch 3WD 实证分类 × Buijzen 41 种喜剧技法 × AI 工程路由策略</div>
+
+<div class="core-engine">
+  <div style="font-size:20px;font-weight:700;color:#63f5df">⚙️ 所有好笑的事共用的「底层总发动机」（三步同时踩中才通电发笑）</div>
+  <div class="core-steps">
+    <div class="c-step"><strong>1. 先让你当真（建预测）</strong><br>大脑顺着平时经验，自动预测“接下来肯定按常规走”。</div>
+    <div class="c-arr">→</div>
+    <div class="c-step"><strong>2. 突然塌方但没人真受伤</strong><br>常规瞬间塌了，同时安全信号亮绿灯：“没事，这是在玩”。</div>
+    <div class="c-arr">→</div>
+    <div class="c-step"><strong>3. 半秒内省力松一口气</strong><br>桂枝雀“紧绷突然松开”（0.8 秒内误差清零，撞开 VmPFC 阀门）。</div>
+  </div>
+</div>
+
+<div class="t-grid">
+  <div class="t-card" style="border-color:rgba(91,140,255,0.55)">
+    <div class="t-head">1. 🔤 字面较真与双关</div>
+    <div class="t-layer">拆：词句套话的习惯意思</div>
+    <div class="t-desc">冻住客套话比喻，只按字面较真算账（弱智吧“没耐心是不是不用等” / 大喜利）。</div>
+    <div class="t-ai">🤖 AI 工程：禁硬凑烂谐音；专挑公文客服套话做字面条件反问。</div>
+  </div>
+
+  <div class="t-card" style="border-color:rgba(91,140,255,0.55)">
+    <div class="t-head">2. 🪤 误导反转包袱</div>
+    <div class="t-layer">拆：你自己脑补的故事情节</div>
+    <div class="t-desc">前半句故意留白哄你脑补画面 A，最后四字翻出真相 B（马克·吐温戒烟上千次）。</div>
+    <div class="t-ai">🤖 AI 工程：禁顺写；必须包袱先行倒推 + 前半句封锁同维词。</div>
+  </div>
+
+  <div class="t-card" style="border-color:rgba(255,212,59,0.6)">
+    <div class="t-head">3. ⚖️ 高低地位跷跷板</div>
+    <div class="t-layer">拆：谁高贵谁卑微的身份架子</div>
+    <div class="t-desc">Keith Johnstone 核心法则：高地位者端架子突然露怯，或小人物一句话反将一军。</div>
+    <div class="t-ai">🤖 AI 工程：先标双方地位分(1~10)，专拿实在细节戳破高地位排场。</div>
+  </div>
+
+  <div class="t-card" style="border-color:rgba(255,212,59,0.6)">
+    <div class="t-head">4. 🎭 人物盲区死磕升级</div>
+    <div class="t-layer">拆：正常人早该认怂的底线</div>
+    <div class="t-desc">角色拿 100% 严肃道德感死磕荒唐事，绝不认怂一路加码（《围城》买假文凭讲信用）。</div>
+    <div class="t-ai">🤖 AI 工程：加装“绝不认怂执念锁”，分三阶把荒谬一步步推高。</div>
+  </div>
+
+  <div class="t-card" style="border-color:rgba(46,215,189,0.75)">
+    <div class="t-head">5. 📜 冷面官腔反讽恶搞</div>
+    <div class="t-layer">拆：权威公文口号的庄严感</div>
+    <div class="t-desc">零脏字，用庄严通报/悼词装自私烂事，或原话复读打脸（《洋葱新闻》《是，首相》）。</div>
+    <div class="t-ai">🤖 AI 最强王牌：南加大双盲实测此赛道直接打平人类职业作家。</div>
+  </div>
+
+  <div class="t-card" style="border-color:rgba(255,155,82,0.65)">
+    <div class="t-head">6. 🤪 无厘头超现实</div>
+    <div class="t-layer">直接拔掉：现实因果律插座</div>
+    <div class="t-desc">Ruch 3WD 证实无需讲通逻辑！生死关头一脸凝重掏出吹风机谈发型（周星驰/蒙提派森）。</div>
+    <div class="t-ai">🤖 AI 工程：禁随机吐乱码；锁死“100% 严肃表情 + 置换单一跨界道具”。</div>
+  </div>
+
+  <div class="t-card" style="border-color:rgba(255,155,82,0.65)">
+    <div class="t-head">7. 🩹 真痛点自嘲与黑幽默</div>
+    <div class="t-layer">拆：体面禁忌与恐惧压迫</div>
+    <div class="t-desc">Vorhaus“喜剧=真相+痛苦”；轻伤拉近自嘲，绝境拉远当心理防弹衣（急诊室/集中营）。</div>
+    <div class="t-ai">🤖 AI 工程：禁无肉身编假惨事；必须吃用户真痛点 + 守健康自嘲线。</div>
+  </div>
+
+  <div class="t-card" style="border-color:rgba(46,215,189,0.75)">
+    <div class="t-head">8. 🌐 肢体小丑与网络模因</div>
+    <div class="t-layer">拆：动作控制与社交距离墙</div>
+    <div class="t-desc">勒考克小丑坦白搞砸的笨拙（The Flop）；网上留出填空槽位触发全网接龙二创。</div>
+    <div class="t-ai">🤖 AI 高胜率：主攻寄生式 4~8 字神评（如“赛博坐牢”）与填空热梗。</div>
+  </div>
+</div>
+</div></body></html>
+"""
+
+SYLLABUS_20_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+html, body, .canvas {{ width: 1456px; }}
+.mod-stack {{ display: flex; flex-direction: column; gap: 15px; width: 100%; }}
+.mod-card {{
+  padding: 16px 22px; border-radius: 18px;
+  background: rgba(255,255,255,0.05); border: 1.5px solid rgba(186,208,255,0.22);
+}}
+.mod-top {{ display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }}
+.mod-title {{ font-size: 19.5px; font-weight: 700; color: #ffffff; }}
+.mod-gear {{
+  font-size: 13.5px; font-weight: 700; padding: 4px 12px; border-radius: 999px;
+  background: rgba(46,215,189,0.18); color: #63f5df; border: 1px solid rgba(46,215,189,0.45);
+}}
+.lec-4 {{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }}
+.l-box {{
+  padding: 11px 13px; border-radius: 12px;
+  background: rgba(7,16,24,0.68); border: 1px solid rgba(186,208,255,0.15);
+  font-size: 13.6px; color: #dce7f7; line-height: 1.48;
+}}
+.l-num {{ font-weight: 800; color: #ffd43b; margin-right: 5px; }}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">🏗️ HUMOR-301 人与 AI 共学 20 讲全景工程课表（51 部文献与全球实战教材）</div>
+<div class="subtitle">人每学透一块脑科学、喜剧培训手艺与传播学，AI 同步往引擎里装齐一块工程零件</div>
+
+<div class="mod-stack">
+  <div class="mod-card" style="border-color:rgba(91,140,255,0.65)">
+    <div class="mod-top">
+      <div class="mod-title">🧬 第一模块（L01–L04）｜大脑硬件与统一总引擎：笑这台机器是怎么长出来的？</div>
+      <div class="mod-gear">🤖 AI 装入：预测留白锁 + 烂梗刹车片 + 0.8s 句末剃刀 + 距离调音器</div>
+    </div>
+    <div class="lec-4">
+      <div class="l-box"><span class="l-num">L01</span>康德、Suls 与 MIT《Inside Jokes》暗中假设排错（✅ 已结课）</div>
+      <div class="l-box"><span class="l-num">L02</span>50-kHz 会笑的老鼠、Dunbar 内啡肽止痛与右额叶“讲烂梗病”三大奇案</div>
+      <div class="l-box"><span class="l-num">L03</span>日本落语《紧张与缓和》、倒 U 曲线、1.5 秒脑内小剧场与压缩率公式</div>
+      <div class="l-box"><span class="l-num">L04</span>霍布斯、弗洛伊德、“真相+痛苦”、良性冒犯与生死线上的黑色幽默</div>
+    </div>
+  </div>
+
+  <div class="mod-card" style="border-color:rgba(255,212,59,0.68)">
+    <div class="mod-top">
+      <div class="mod-title">🗂️ 第二模块（L05–L08）｜八大幽默类型全解剖：不同路数各自拆哪层规矩？</div>
+      <div class="mod-gear">🤖 AI 装入：八大幽默类型全谱系路由器 + 地位标尺 + 死磕升级锁</div>
+    </div>
+    <div class="lec-4">
+      <div class="l-box"><span class="l-num">L05</span>GTVH 六层语言零件表、汉语“弱智吧”套话字面短路与日本“大喜利”</div>
+      <div class="l-box"><span class="l-num">L06</span>Keith Johnstone 高低地位跷跷板与《围城》式人物盲区死磕升级</div>
+      <div class="l-box"><span class="l-num">L07</span>回声提及反讽（原话复读打脸）vs 周星驰/蒙提派森“无厘头不消解幽默”</div>
+      <div class="l-box"><span class="l-num">L08</span>卓别林视觉喜剧、勒考克红鼻子小丑“搞砸坦诚学”与视听喜剧 41 招</div>
+    </div>
+  </div>
+
+  <div class="mod-card" style="border-color:rgba(255,155,82,0.68)">
+    <div class="mod-top">
+      <div class="mod-title">🎤 第三模块（L09–L12）｜人类喜剧演员怎么练？全球脱口秀与曲艺培训手册拆解</div>
+      <div class="mod-gear">🤖 AI 装入：态度演出来(Act-Out) + 中文读稿会追打 + 11滤镜 + 即兴接梗</div>
+    </div>
+    <div class="lec-4">
+      <div class="l-box"><span class="l-num">L09</span>英美单口三大圣经：Judy Carter 怪/怕/难/蠢四态度与 Greg Dean 连接器</div>
+      <div class="l-box"><span class="l-num">L10</span>《李诞工作手册》、单立人讲义口语逐字稿与传统相声“铺平垫稳三翻四抖”</div>
+      <div class="l-box"><span class="l-num">L11</span>晚间秀量产流水线：Toplyn 双把手倒推算法与《洋葱新闻》11 道滤镜</div>
+      <div class="l-box"><span class="l-num">L12</span>无剧本 1 秒接梗：Second City“Yes, And”、日式漫才捧逗与现场现挂</div>
+    </div>
+  </div>
+
+  <div class="mod-card" style="border-color:rgba(182,128,255,0.65)">
+    <div class="mod-top">
+      <div class="mod-title">📡 第四模块（L13–L16）｜传播学、网络热梗（Meme）与权力：笑声怎么疯传与翻车？</div>
+      <div class="mod-gear">🤖 AI 装入：健康自嘲网 + 观点说服尾钩 + 模因填空槽 + 公关防雷矩阵</div>
+    </div>
+    <div class="lec-4">
+      <div class="l-box"><span class="l-num">L13</span>街头 1200 次发笑实证、择偶智力信号与 Martin 四风格（讨好自嘲致郁）</div>
+      <div class="l-box"><span class="l-num">L14</span>《史记·滑稽列传》弄臣顺竿爬谏言 × Nabi 传播学“幽默说服双刃剑”</div>
+      <div class="l-box"><span class="l-num">L15</span>MIT 模因学（Shifman）与《疯传》高唤醒实证：4 字神评怎么裂变全网</div>
+      <div class="l-box"><span class="l-num">L16</span>Zillmann 情感处置理论（好恶乘算笑声）、高低语境与品牌玩梗翻车尸检</div>
+    </div>
+  </div>
+
+  <div class="mod-card" style="border-color:rgba(46,215,189,0.8)">
+    <div class="mod-top">
+      <div class="mod-title">🤖 第五模块（L17–L20）｜把幽默彻底拆成大模型工程：从真迹 RAG 到 DPO 微调封顶</div>
+      <div class="mod-gear">🤖 AI 终极合龙：真迹 RAG + 多智能体虚拟读稿室 + DPO 训练集 + 分级围栏</div>
+    </div>
+    <div class="lec-4">
+      <div class="l-box"><span class="l-num">L17</span>大模型幽默残障诊断书：25 老梗坍缩、RLHF 讨好税与无肉身编故事塑料味</div>
+      <div class="l-box"><span class="l-num">L18</span>南加大双盲胜出三赛道（寄生锐评/制度冷讽）与人类真迹骨架库 RAG</div>
+      <div class="l-box"><span class="l-num">L19</span>多智能体虚拟读稿室：多流派并发起草 + 遮尾猜词探针 + 去幽默落差淘汰</div>
+      <div class="l-box"><span class="l-num">L20</span>构造高纯度正负消融 DPO 偏好对齐数据集 + 三档可插拔尺度围栏毕业联调</div>
+    </div>
+  </div>
+</div>
+</div></body></html>
+"""
+
+
 def main() -> None:
     with sync_playwright() as p:
         browser = launch_browser(p)
         try:
-            render_card(browser, L01_HTML, ASSETS_DIR / "L01_suls_vs_inside_jokes.png")
-            render_card(browser, SYLLABUS_MAP_HTML, ASSETS_DIR / "HUMOR301_16_lecture_syllabus_map.png", width=1456)
+            render_card(browser, TYPES_ENGINE_HTML, ASSETS_DIR / "HUMOR_8_types_unified_engine.png", width=1456)
+            render_card(browser, SYLLABUS_20_HTML, ASSETS_DIR / "HUMOR301_20_lecture_engineering_map.png", width=1456)
         finally:
             browser.close()
 

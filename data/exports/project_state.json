@@ -36,17 +36,17 @@
   },
   {
     "key": "skill_version",
-    "value": "v0.3.0-masterwork-rag",
-    "updated_at": "2026-12-26T16:59:43Z"
+    "value": "v0.4.0-full-taxonomy-engineering",
+    "updated_at": "2026-12-26T17:53:06Z"
   },
   {
     "key": "current_lecture",
     "value": "L02",
-    "updated_at": "2026-12-26T16:59:43Z"
+    "updated_at": "2026-12-26T17:53:06Z"
   },
   {
     "key": "syllabus_version",
-    "value": "HUMOR-301 Full-Semester 16 Lectures (4x4 Deep Interdisciplinary)",
-    "updated_at": "2026-12-26T16:59:43Z"
+    "value": "HUMOR-301 Human+AI Co-Learning 20-Lecture Engineering Syllabus (52 works, 8 humor types)",
+    "updated_at": "2026-12-26T17:53:06Z"
   }
 ]
