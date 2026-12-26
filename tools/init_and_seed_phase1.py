@@ -248,6 +248,17 @@ LITERATURE_SEED = [
         "全年龄良性冒犯典范：小孩一本正经用大人的客套话怼大人、宠物拆家后装无辜、打工人对闹钟的深仇大恨——既有『破格（Violation）』，又绝对安全无害（Benign）。",
         "verified_primary"
     ),
+    (
+        "LIT-PSYCH-04", "PSYCH", "3. 实验心理学",
+        "Too Close for Comfort, or Too Far to Care? Finding Humor in Distant Tragedies and Close Mishaps",
+        "A. Peter McGraw, Caleb Warren, Lawrence E. Williams & Bridget Leonard", 2012, "Psychological Science, 23(10), 1215-1223",
+        "发现了心理距离（时间、空间、社会关系、假想度）调节好笑程度的『双向交叉定律』：大惨事/重度破格必须拉远距离才好笑（离太近是真痛苦 Too soon）；而小磕绊/轻度狼狈恰恰相反，心理距离越近越好笑（发生在刚刚、自己或熟人身上最可乐，离太远则无聊 Too far to care）。",
+        "Severe_Violation × Far_Distance → Funny; Mild_Mishap × Close_Distance → Funny",
+        "心理距离甜点位置仍受个体对具体道德规范承诺强度的影响。",
+        "写全年龄生活喜剧时，日常小糗事必须用第一人称『我刚刚…』把距离拉到最近以放大破格感；若涉及宏大危机则用『如果明天陨石撞地球…』把假想距离拉到最远以保障安全感。",
+        "脱口秀与日常网帖铁律：讲小糗事永远说『今天早上我在地铁上…』（零距离），绝不说『五年前我远房表叔的一个同事在地铁上…』（距离太远直接冷场）。",
+        "verified_primary"
+    ),
 
     # 4. 认知科学与心智进化 (COG)
     (
@@ -647,6 +658,15 @@ ABLATION_PAIRS_SEED = [
         "去幽默版开头用『本来以为能督促减肥』过度解释了无需明说的默认前提，中间用『结果没跑过几次』把留白全填死了，彻底打断了节奏。",
         "ALL_AGES"
     ),
+    (
+        "PAIR-08", "MECH-07", "中文亲情吐槽·视频通话双下巴（句末剃刀示范）",
+        "我妈以前总怕我在外地吃不好饭，昨天打视频她盯着屏幕看了半天，欣慰地夸我看着越来越敦实了——尤其是双下巴。",
+        "我妈一直特别担心我一个人在外地不好好吃饭会饿瘦，所以每次视频通话看到我脸变圆了她都很欣慰，昨天她甚至看着屏幕里我的双下巴感叹说我现在看起来生活很有安全感，其实她的潜台词就是觉得我已经胖得像个发面馒头一样敦实了。",
+        "『妈怕我在外地吃不好饿瘦 + 盯着屏幕欣慰地夸我』建立温情母爱安慰预期。",
+        "破折号后最后六个字『尤其是双下巴』——把亲妈的欣慰与发胖暴击瞬间压缩到最后一个词上。",
+        "89字初稿把『双下巴』埋在句子中间，结尾还多嘴解释『其实她的潜台词就是觉得我胖得像发面馒头』，既稀释了 ΔC 又拖长了 Δt，还踩灭了读者的脑内画面延展。",
+        "ALL_AGES"
+    ),
 ]
 
 
@@ -669,17 +689,17 @@ CURRICULUM_SEED = [
         "course/lecture_02_compression_and_timing.md",
         "综合 Goel & Dolan (2001) fMRI 脑成像、Wyer & Collins (1992) 理解难度倒U曲线与 Schmidhuber (2009) 压缩进度理论：愉悦感强度取决于『重新编码省下的信息量 ÷ 消解耗时 dt』的一阶变化率。",
         "对三组真实中文网评做字数与语序消融手算实验，定位包袱失灵的临界点。",
-        "in_progress", now_iso()
+        "taught", now_iso()
     ),
     (
         "L03", 3, "第一单元：幽默认知科学基础（大脑为什么会笑）",
         "第三讲：冒犯与安全的钢丝——霍布斯优越论、弗洛伊德释压论与 McGraw 良性冒犯理论（BVT）",
         "没有半点破格的话只是礼貌套话，破格过头又变成真冒犯或惊吓；心理学实验是怎么用『心理距离』精确控制这条边界的？全年龄喜剧靠什么制造锋芒？",
-        "LIT-PHIL-01,LIT-PHIL-04,LIT-PSYCH-03", "MECH-05", None,
-        "course/lecture_03_benign_violation.md",
-        "McGraw & Warren (2010) 统合古典优越论与释压论：好笑必须同时触发『规范/预期被打破（Violation）』与『当下安全无实质伤害（Benign）』，全年龄幽默通过自嘲与针对死板规则实现高破格、零伤害。",
-        "拆解同一件事在不同心理距离下如何从『事故』变成『笑谈』，并设计全年龄安全破格案例。",
-        "queued", None
+        "LIT-PHIL-01,LIT-PHIL-04,LIT-PSYCH-03,LIT-PSYCH-04", "MECH-05", "PAIR-08",
+        "course/lecture_03_benign_violation.md | course/unit_01_review_dialogue.md",
+        "McGraw & Warren (2010, 2012) 统合古典优越论与释压论：好笑需同时触发『破格（Violation）』与『安全（Benign）』；大惨事需拉远心理距离降威胁，小狼狈需拉近心理距离提痛感，全年龄喜剧靠自嘲与怼死板规矩实现高锋芒零伤害。",
+        "1. 用 2012 双向心理距离定律对比为什么撞玻璃门小糗事写『刚才在后台』远比『五年前路人』好笑；2. 将刻薄抱怨实习生做表报错的话，用调转枪口自嘲法改写为全年龄安全好梗。",
+        "in_progress", now_iso()
     ),
     (
         "L04", 4, "第二单元：形式语言学与语义结构（双轨暗桥怎么搭）",
@@ -689,7 +709,7 @@ CURRICULUM_SEED = [
         "course/lecture_04_ssth_and_gtvh.md",
         "一段文本形成笑话需同时合法兼容两个对立脚本（Script Overlap & Opposition），并通过 GTVH 六层参数（SO/LM/SI/TA/NS/LA）协同排布，结合 Greg Dean 连接器逆向工程法即可系统构造。",
         "任选一段真实脱口秀段子，完整填写它的 GTVH 六层参数解剖卡。",
-        "queued", None
+        "next", None
     ),
     (
         "L05", 5, "第二单元：形式语言学与语义结构（双轨暗桥怎么搭）",
@@ -813,7 +833,7 @@ PROJECT_STATE_SEED = [
     ("primary_context", "中文互联网为主战场，跨语言底层原理全打通"),
     ("guardrail_mode", "PG_ALL_AGES_DEFAULT（理论研究无盲区，默认样本与生成保持全年龄友好，支持后续挂载分级围栏）"),
     ("execution_mode", "MODULAR_RESUMABLE_BATCHES（零上下文依赖，20个模块化断点任务包）"),
-    ("current_lesson_id", "L02"),
+    ("current_lesson_id", "L03"),
     ("next_batch_id", "B02"),
     ("skill_version", "v0.1.0-phase1-foundation"),
 ]
@@ -861,6 +881,24 @@ BOOK_DEEP_DIVES_SEED = [
         "Driven by Compression Progress (Jürgen Schmidhuber, 2009 / 2010)",
         "将人脑建模为实时数据流压缩器：完全可预测数据与完全随机白噪声的压缩进步均为零；当包袱引入看似冲突的碎片并在极短时间 dt 内通过一个新隐含标签将前文所有零散信息一键打包大幅缩短编码比特长度(Delta C)时，主观趣味与发笑脉冲强度正比于压缩效率的一阶时间导数 I ≈ Delta_C / Delta_t。",
         "整理塞爆行李箱身体经验类比、四版本比特节省率手算演算、『赛博坐牢』四字压缩三百字崩溃帖分析"
+    ),
+    (
+        "DIVE-08", "LIT-PHIL-01", "L03", "course/lecture_03_benign_violation.md",
+        "Human Nature & Leviathan Ch. 6: Sudden Glory (Thomas Hobbes, 1650 / 1651)",
+        "古典优越论里程碑：笑源于『突然的荣耀感（Sudden Glory）』——通过与他人当下的缺陷或自己昔日的荒唐作比较，突然意识到自身优胜之处；解释了为何纯几何题不笑而有人体面破功会笑，但因缺乏安全边界无法区分喜剧与残忍嘲弄。",
+        "自嘲作为『对一秒前犯傻的自己产生零伤害优越感』的安全变形"
+    ),
+    (
+        "DIVE-09", "LIT-PHIL-04", "L03", "course/lecture_03_benign_violation.md",
+        "Jokes and Their Relation to the Unconscious (Sigmund Freud, 1905)",
+        "区分无害诙谐（Innocent）与倾向性诙谐（Tendentious：攻击虚伪或触碰禁忌）；提出『节省压抑能量』心理账本——日常维持体面与道德审查极耗能，诡辩逻辑外壳暂时麻痹内部审查官，使原本用于压抑的能量瞬间转化为笑声释放。",
+        "1. 穷汉借救命钱吃『三文鱼配蛋黄酱（Salmon Mayonnaise）』排中律诡辩；2. 犹太媒人（Schadchen）护短漏底『凭他们家名声谁肯借给他们纯银餐具』。"
+    ),
+    (
+        "DIVE-10", "LIT-PSYCH-03", "L03", "course/lecture_03_benign_violation.md",
+        "Benign Violations (McGraw & Warren 2010) & Too Close for Comfort, or Too Far to Care? (McGraw et al. 2012)",
+        "统合公式：好笑 = 破格（Violation）∩ 安全（Benign）同时激活；并由 2012 姊妹篇确立『心理距离双向交叉定律』——重度惨事需拉远心理距离降低威胁才好笑，轻度小狼狈则需拉近心理距离（刚刚/我自己）放大刺痛感才好笑。",
+        "挠痒痒三态悖论（自挠不笑/陌生人挠惊恐/熟人挠大笑）、教堂抽悍马越野车实验、撞玻璃门近距离 vs 大灾难远距离交叉曲线"
     ),
 ]
 

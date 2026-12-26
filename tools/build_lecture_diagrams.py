@@ -253,6 +253,100 @@ L02_HTML = f"""<!DOCTYPE html>
 """
 
 
+L03_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+.two-col {{ display: grid; grid-template-columns: 1fr 1.05fr; gap: 24px; align-items: stretch; width: 100%; }}
+.sec-title {{ font-size: 21px; font-weight: 700; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }}
+.tickle-list {{ display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }}
+.t-item {{
+  padding: 12px 16px; border-radius: 14px; font-size: 15px; line-height: 1.5;
+  background: rgba(255,255,255,0.045); border: 1px solid rgba(186,208,255,0.15);
+}}
+.bottom-grid {{ display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; margin-top: 20px; width: 100%; }}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">🛡️ 第三讲核心机制图：良性冒犯交集（BVT）与心理距离双向交叉定律</div>
+<div class="subtitle">Hobbes (1651) 优越论 × Freud (1905) 释压论 → McGraw &amp; Warren (2010, 2012) 破格 ∩ 安全统合模型</div>
+
+<div class="two-col">
+  <div class="card" style="padding:22px 24px">
+    <div class="sec-title">⭕ 良性冒犯韦恩交集（红绿双灯同时亮起）</div>
+    <svg viewBox="0 0 520 215" width="100%" height="205" style="display:block">
+      <circle cx="202" cy="108" r="92" fill="#ff9b52" fill-opacity="0.18" stroke="#ff9b52" stroke-width="2.5"/>
+      <circle cx="318" cy="108" r="92" fill="#5b8cff" fill-opacity="0.18" stroke="#5b8cff" stroke-width="2.5"/>
+
+      <text x="142" y="95" text-anchor="middle" fill="#ffc18a" font-size="14.5" font-weight="700">纯冒犯 / 威胁</text>
+      <text x="142" y="117" text-anchor="middle" fill="#e2e8f0" font-size="12">(Violation Only)</text>
+      <text x="142" y="138" text-anchor="middle" fill="#ffc18a" font-size="12">恐惧 · 愤怒 · 厌恶</text>
+
+      <text x="378" y="95" text-anchor="middle" fill="#9ec0ff" font-size="14.5" font-weight="700">纯安全 / 常规</text>
+      <text x="378" y="117" text-anchor="middle" fill="#e2e8f0" font-size="12">(Benign Only)</text>
+      <text x="378" y="138" text-anchor="middle" fill="#9ec0ff" font-size="12">礼貌平淡 · 几何题</text>
+
+      <rect x="223" y="80" width="74" height="54" rx="10" fill="#092228" fill-opacity="0.88" stroke="#63f5df" stroke-width="1.5"/>
+      <text x="260" y="102" text-anchor="middle" fill="#ffffff" font-size="14.5" font-weight="700">良性冒犯</text>
+      <text x="260" y="123" text-anchor="middle" fill="#63f5df" font-size="13" font-weight="700">😂 发笑</text>
+    </svg>
+
+    <div class="tickle-list">
+      <div class="t-item">🖐️ <b>自己挠自己</b>：100% 安全，但零破格威胁 → <b>不笑</b>（右圆）</div>
+      <div class="t-item">😱 <b>黑巷陌生人挠你</b>：强侵犯，但零安全感 → <b>惊恐报警</b>（左圆）</div>
+      <div class="t-item" style="border-color:rgba(46,215,189,0.6)">😂 <b>熟人嬉闹挠你</b>：身体边界被破格 ∩ 绝对安全 → <b>笑到喘不上气</b>（交集）</div>
+    </div>
+  </div>
+
+  <div class="card" style="padding:22px 24px">
+    <div class="sec-title">🔀 McGraw (2012) 心理距离双向交叉定律</div>
+    <svg viewBox="0 0 560 325" width="100%" height="315" style="display:block">
+      <text x="18" y="20" fill="#c8d4e8" font-size="13.5" font-weight="600">▲ 好笑程度 (Humor Intensity)</text>
+      <line x1="44" y1="262" x2="538" y2="262" stroke="#5c7099" stroke-width="2"/>
+      <line x1="44" y1="262" x2="44" y2="36" stroke="#5c7099" stroke-width="2"/>
+
+      <!-- Curve 1: Mild Mishap (Close = Funny, Far = Boring) -->
+      <path d="M 72 82 C 190 98, 340 202, 512 244" fill="none" stroke="#2ed7bd" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="72" cy="82" r="7" fill="#2ed7bd" stroke="#fff" stroke-width="2"/>
+      <rect x="58" y="42" width="212" height="28" rx="7" fill="#091a22" stroke="#2ed7bd" stroke-opacity="0.55"/>
+      <text x="164" y="61" text-anchor="middle" fill="#63f5df" font-size="13.5" font-weight="700">轻度小狼狈：越近越好笑</text>
+
+      <rect x="342" y="218" width="184" height="26" rx="6" fill="#071018" fill-opacity="0.9"/>
+      <text x="348" y="236" fill="#9fb0cc" font-size="12.5">太远无聊：“十年前陌生人打嗝”</text>
+
+      <!-- Curve 2: Severe Tragedy (Close = Too Soon, Far = Funny) -->
+      <path d="M 72 244 C 215 220, 355 112, 512 82" fill="none" stroke="#ffd43b" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="512" cy="82" r="7" fill="#ffd43b" stroke="#fff" stroke-width="2"/>
+      <rect x="304" y="42" width="218" height="28" rx="7" fill="#1d1a09" stroke="#ffd43b" stroke-opacity="0.55"/>
+      <text x="413" y="61" text-anchor="middle" fill="#ffe066" font-size="13.5" font-weight="700">重度大麻烦：拉远才变笑谈</text>
+
+      <rect x="56" y="212" width="176" height="26" rx="6" fill="#071018" fill-opacity="0.9"/>
+      <text x="62" y="230" fill="#ffc18a" font-size="12.5">太近刺痛 (Too soon · 真惨剧)</text>
+
+      <!-- Axis labels -->
+      <text x="76" y="286" text-anchor="middle" fill="#9fb0cc" font-size="12.5">近（刚刚 / 我自己 / 真实）</text>
+      <text x="485" y="286" text-anchor="middle" fill="#9fb0cc" font-size="12.5">远（多年后 / 他人 / 夸张假想）</text>
+      <text x="292" y="314" text-anchor="middle" fill="#c8d4e8" font-size="13.5" font-weight="600">心理距离（时间 · 空间 · 关系 · 假想度） →</text>
+    </svg>
+  </div>
+</div>
+
+<div class="bottom-grid">
+  <div class="card card-teal" style="padding:16px 20px">
+    <div style="font-size:17px;font-weight:700;margin-bottom:6px">1. 🛡️ 全年龄通杀第一招：自嘲</div>
+    <div style="font-size:14.5px;color:#c8d4e8;line-height:1.5">拿“一秒前犯傻的自己”开刀 → 天然 100% 安全（Benign），且零距离放大轻度破格</div>
+  </div>
+  <div class="card card-gold" style="padding:16px 20px">
+    <div style="font-size:17px;font-weight:700;margin-bottom:6px">2. 🚀 重度题材加“夸张假想垫”</div>
+    <div style="font-size:14.5px;color:#c8d4e8;line-height:1.5">写危机用“外星人八点前炸地球别让我白打卡” → 假想距离拉满安全感</div>
+  </div>
+  <div class="card card-blue" style="padding:16px 20px">
+    <div style="font-size:17px;font-weight:700;margin-bottom:6px">3. 🤖 怼死板规矩与物件，不伤弱者</div>
+    <div style="font-size:14.5px;color:#c8d4e8;line-height:1.5">吐槽闹钟、智能锁断网“赛博坐牢”、职场黑话 → 破格锋利且零真实伤害</div>
+  </div>
+</div>
+</div></body></html>
+"""
+
+
 def launch_browser(p):
     for ch in ("msedge", "chrome", None):
         try:
@@ -281,6 +375,7 @@ def main() -> None:
         try:
             render_card(browser, L01_HTML, ASSETS_DIR / "L01_suls_vs_inside_jokes.png")
             render_card(browser, L02_HTML, ASSETS_DIR / "L02_brain_and_inverted_u.png")
+            render_card(browser, L03_HTML, ASSETS_DIR / "L03_benign_violation_and_distance.png")
         finally:
             browser.close()
 

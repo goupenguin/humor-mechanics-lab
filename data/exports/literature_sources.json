@@ -150,6 +150,21 @@
     "verification_tag": "verified_primary"
   },
   {
+    "lit_id": "LIT-PSYCH-04",
+    "discipline_code": "PSYCH",
+    "discipline_name": "3. 实验心理学",
+    "title": "Too Close for Comfort, or Too Far to Care? Finding Humor in Distant Tragedies and Close Mishaps",
+    "authors": "A. Peter McGraw, Caleb Warren, Lawrence E. Williams & Bridget Leonard",
+    "year": 2012,
+    "venue_or_book": "Psychological Science, 23(10), 1215-1223",
+    "core_thesis": "发现了心理距离（时间、空间、社会关系、假想度）调节好笑程度的『双向交叉定律』：大惨事/重度破格必须拉远距离才好笑（离太近是真痛苦 Too soon）；而小磕绊/轻度狼狈恰恰相反，心理距离越近越好笑（发生在刚刚、自己或熟人身上最可乐，离太远则无聊 Too far to care）。",
+    "causal_formula": "Severe_Violation × Far_Distance → Funny; Mild_Mishap × Close_Distance → Funny",
+    "blind_spot": "心理距离甜点位置仍受个体对具体道德规范承诺强度的影响。",
+    "ai_actionable_insight": "写全年龄生活喜剧时，日常小糗事必须用第一人称『我刚刚…』把距离拉到最近以放大破格感；若涉及宏大危机则用『如果明天陨石撞地球…』把假想距离拉到最远以保障安全感。",
+    "cn_internet_mapping": "脱口秀与日常网帖铁律：讲小糗事永远说『今天早上我在地铁上…』（零距离），绝不说『五年前我远房表叔的一个同事在地铁上…』（距离太远直接冷场）。",
+    "verification_tag": "verified_primary"
+  },
+  {
     "lit_id": "LIT-COG-01",
     "discipline_code": "COG",
     "discipline_name": "4. 认知科学与心智进化",

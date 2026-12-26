@@ -8,6 +8,7 @@ lecture manuscripts into a single unified master coursebook:
    ../HUMOR-301_幽默原理大学研讨课总讲义.md
 """
 
+import json
 import sqlite3
 import sys
 from datetime import datetime, timezone
@@ -21,11 +22,14 @@ DB_PATH = ROOT / "data" / "humor_lab.db"
 COURSE_DIR = ROOT / "course"
 REPO_BOOK_PATH = COURSE_DIR / "HUMOR-301_COMPLETE_COURSEBOOK.md"
 WORKSPACE_BOOK_PATH = ROOT.parent / "HUMOR-301_幽默原理大学研讨课总讲义.md"
+STATE_JSON_PATH = ROOT / "STATE.json"
 
 LECTURE_ORDER = [
     ("L01 · 正篇", COURSE_DIR / "lecture_01_epistemic_debugging.md"),
     ("L01 · 原典精读专章", COURSE_DIR / "lecture_01b_inside_jokes_and_primary_texts.md"),
     ("L02 · 正篇", COURSE_DIR / "lecture_02_compression_and_timing.md"),
+    ("L03 · 正篇", COURSE_DIR / "lecture_03_benign_violation.md"),
+    ("第一单元 · 8分钟散步复盘对话稿", COURSE_DIR / "unit_01_review_dialogue.md"),
 ]
 
 
@@ -124,7 +128,33 @@ def build_master_markdown(asset_prefix: str) -> str:
     return "\n".join(out).rstrip() + "\n"
 
 
+def sync_seminar_state_json() -> None:
+    """Keep root STATE.json 100% coordinated with deep-seminar-skill specification."""
+    conn = sqlite3.connect(DB_PATH)
+    conn.row_factory = sqlite3.Row
+    try:
+        lessons = conn.execute("SELECT lesson_id, status FROM curriculum_lessons ORDER BY seq_order").fetchall()
+    finally:
+        conn.close()
+    completed = [r["lesson_id"] for r in lessons if r["status"] == "taught"]
+    active = next((r["lesson_id"] for r in lessons if r["status"] in ("in_progress", "next")), "L12")
+    state_obj = {
+        "course_title": "HUMOR-301：人类幽默原理、跨学科原典与喜剧工程大学研讨课",
+        "pedagogy_standard": "deep-seminar-skill (v1.0 coordinated)",
+        "current_lecture_id": active,
+        "branch_stack": [],
+        "completed_lectures": completed,
+        "unit_reviews_generated": ["course/unit_01_review_dialogue.md"],
+        "master_coursebook_path": "course/HUMOR-301_COMPLETE_COURSEBOOK.md",
+        "auto_sync_after_every_turn": True,
+        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+    }
+    STATE_JSON_PATH.write_text(json.dumps(state_obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"[OK] Coordinated STATE.json updated: current={active}, completed={completed}")
+
+
 def main() -> None:
+    sync_seminar_state_json()
     repo_md = build_master_markdown(asset_prefix="assets/")
     REPO_BOOK_PATH.write_text(repo_md, encoding="utf-8")
     print(f"[OK] Built repo master coursebook: {REPO_BOOK_PATH}")

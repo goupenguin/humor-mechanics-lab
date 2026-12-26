@@ -212,6 +212,14 @@
 - **AI 工程转化**：这就是你提出的『全年龄阶段 vs 后续围栏（Guardrail）』的精确数学旋钮！在全年龄模式下，我们把 Violation 锁定在『打破常识习惯、打破语言惯性、温和打破成年人的体面假装』，确保 Benign=100%，照样爆笑且零伤害！
 - **中文互联网映射**：全年龄良性冒犯典范：小孩一本正经用大人的客套话怼大人、宠物拆家后装无辜、打工人对闹钟的深仇大恨——既有『破格（Violation）』，又绝对安全无害（Benign）。
 
+#### `[LIT-PSYCH-04]` Too Close for Comfort, or Too Far to Care? Finding Humor in Distant Tragedies and Close Mishaps (A. Peter McGraw, Caleb Warren, Lawrence E. Williams & Bridget Leonard, 2012)
+- **出处**：*Psychological Science, 23(10), 1215-1223* (`verified_primary`)
+- **核心原理**：发现了心理距离（时间、空间、社会关系、假想度）调节好笑程度的『双向交叉定律』：大惨事/重度破格必须拉远距离才好笑（离太近是真痛苦 Too soon）；而小磕绊/轻度狼狈恰恰相反，心理距离越近越好笑（发生在刚刚、自己或熟人身上最可乐，离太远则无聊 Too far to care）。
+- **因果公式**：`Severe_Violation × Far_Distance → Funny; Mild_Mishap × Close_Distance → Funny`
+- **理论盲区**：心理距离甜点位置仍受个体对具体道德规范承诺强度的影响。
+- **AI 工程转化**：写全年龄生活喜剧时，日常小糗事必须用第一人称『我刚刚…』把距离拉到最近以放大破格感；若涉及宏大危机则用『如果明天陨石撞地球…』把假想距离拉到最远以保障安全感。
+- **中文互联网映射**：脱口秀与日常网帖铁律：讲小糗事永远说『今天早上我在地铁上…』（零距离），绝不说『五年前我远房表叔的一个同事在地铁上…』（距离太远直接冷场）。
+
 ## 二、10 大可计算幽默算子（Generative Operators）
 
 ### `[MECH-01]` 暗中假设诱导与纠错翻转 (Covert Assumption & Debugging Flip)
@@ -388,14 +396,21 @@
 - **翻转暗桥**：句末最后五个字『往上挂衣服』——瞬间推翻健身假设，且连『平时根本没开机跑过』都无需写出，读者半秒内自动补完。
 - **死因解剖**：去幽默版开头用『本来以为能督促减肥』过度解释了无需明说的默认前提，中间用『结果没跑过几次』把留白全填死了，彻底打断了节奏。
 
+### `[PAIR-08]` 中文亲情吐槽·视频通话双下巴（句末剃刀示范）（关联算子：`MECH-07`）
+- **好笑原版**：我妈以前总怕我在外地吃不好饭，昨天打视频她盯着屏幕看了半天，欣慰地夸我看着越来越敦实了——尤其是双下巴。
+- **去幽默死版（Unfunned）**：我妈一直特别担心我一个人在外地不好好吃饭会饿瘦，所以每次视频通话看到我脸变圆了她都很欣慰，昨天她甚至看着屏幕里我的双下巴感叹说我现在看起来生活很有安全感，其实她的潜台词就是觉得我已经胖得像个发面馒头一样敦实了。
+- **被诱导的默认假设**：『妈怕我在外地吃不好饿瘦 + 盯着屏幕欣慰地夸我』建立温情母爱安慰预期。
+- **翻转暗桥**：破折号后最后六个字『尤其是双下巴』——把亲妈的欣慰与发胖暴击瞬间压缩到最后一个词上。
+- **死因解剖**：89字初稿把『双下巴』埋在句子中间，结尾还多嘴解释『其实她的潜台词就是觉得我胖得像发面馒头』，既稀释了 ΔC 又拖长了 Δt，还踩灭了读者的脑内画面延展。
+
 ## 五、HUMOR-301 大学研讨课 12 讲教学大纲
 
 | 讲次 | 状态 | 单元 | 标题 | 存档讲义 | 核心论点 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `L01` | `taught` | 第一单元：幽默认知科学基础（大脑为什么会笑） | 第一讲：为什么『回家看见空调漏水』不好笑？——从康德、Suls 两阶段模型到 MIT 心智排错论 | `course/lecture_01_epistemic_debugging.md | course/lecture_01b_inside_jokes_and_primary_texts.md` | Hurley, Dennett & Adams (2011) 证明：笑不是单纯的『意外+解谜』，而是人脑启发式快系统在毫无防备时『暗中塞进工作记忆的默认假设（Covertly Entered Belief）』当场穿帮、且现实安全无损时，大脑发放的认知纠错奖赏。 |
-| `L02` | `in_progress` | 第一单元：幽默认知科学基础（大脑为什么会笑） | 第二讲：多写五个字笑点为什么就凉了？——脑成像双通路、认知倒U曲线与信息压缩率导数 | `course/lecture_02_compression_and_timing.md` | 综合 Goel & Dolan (2001) fMRI 脑成像、Wyer & Collins (1992) 理解难度倒U曲线与 Schmidhuber (2009) 压缩进度理论：愉悦感强度取决于『重新编码省下的信息量 ÷ 消解耗时 dt』的一阶变化率。 |
-| `L03` | `queued` | 第一单元：幽默认知科学基础（大脑为什么会笑） | 第三讲：冒犯与安全的钢丝——霍布斯优越论、弗洛伊德释压论与 McGraw 良性冒犯理论（BVT） | `course/lecture_03_benign_violation.md` | McGraw & Warren (2010) 统合古典优越论与释压论：好笑必须同时触发『规范/预期被打破（Violation）』与『当下安全无实质伤害（Benign）』，全年龄幽默通过自嘲与针对死板规则实现高破格、零伤害。 |
-| `L04` | `queued` | 第二单元：形式语言学与语义结构（双轨暗桥怎么搭） | 第四讲：Raskin 语义脚本重叠（SSTH）与 Attardo 言语幽默六层参数模型（GTVH） | `course/lecture_04_ssth_and_gtvh.md` | 一段文本形成笑话需同时合法兼容两个对立脚本（Script Overlap & Opposition），并通过 GTVH 六层参数（SO/LM/SI/TA/NS/LA）协同排布，结合 Greg Dean 连接器逆向工程法即可系统构造。 |
+| `L02` | `taught` | 第一单元：幽默认知科学基础（大脑为什么会笑） | 第二讲：多写五个字笑点为什么就凉了？——脑成像双通路、认知倒U曲线与信息压缩率导数 | `course/lecture_02_compression_and_timing.md` | 综合 Goel & Dolan (2001) fMRI 脑成像、Wyer & Collins (1992) 理解难度倒U曲线与 Schmidhuber (2009) 压缩进度理论：愉悦感强度取决于『重新编码省下的信息量 ÷ 消解耗时 dt』的一阶变化率。 |
+| `L03` | `in_progress` | 第一单元：幽默认知科学基础（大脑为什么会笑） | 第三讲：冒犯与安全的钢丝——霍布斯优越论、弗洛伊德释压论与 McGraw 良性冒犯理论（BVT） | `course/lecture_03_benign_violation.md | course/unit_01_review_dialogue.md` | McGraw & Warren (2010, 2012) 统合古典优越论与释压论：好笑需同时触发『破格（Violation）』与『安全（Benign）』；大惨事需拉远心理距离降威胁，小狼狈需拉近心理距离提痛感，全年龄喜剧靠自嘲与怼死板规矩实现高锋芒零伤害。 |
+| `L04` | `next` | 第二单元：形式语言学与语义结构（双轨暗桥怎么搭） | 第四讲：Raskin 语义脚本重叠（SSTH）与 Attardo 言语幽默六层参数模型（GTVH） | `course/lecture_04_ssth_and_gtvh.md` | 一段文本形成笑话需同时合法兼容两个对立脚本（Script Overlap & Opposition），并通过 GTVH 六层参数（SO/LM/SI/TA/NS/LA）协同排布，结合 Greg Dean 连接器逆向工程法即可系统构造。 |
 | `L05` | `queued` | 第二单元：形式语言学与语义结构（双轨暗桥怎么搭） | 第五讲：柏格森《笑》的机械论与 Koestler 双重联结——为什么『活人犯职业病』和『跨界黑话解说』永不过时？ | `course/lecture_05_bergson_and_bisociation.md` | 柏格森指出滑稽源于『镶嵌在活人身上的机械僵硬』；Koestler (1964) 将其推广为两个独立自洽但彼此正交的认知矩阵在一点强行交叉（Bisociation）。 |
 | `L06` | `queued` | 第二单元：形式语言学与语义结构（双轨暗桥怎么搭） | 第六讲：汉字多义性、字面化劫持与 ACL『弱智吧（Chumor）』基准研究 | `course/lecture_06_chinese_literal_hijack.md` | 精读 Chumor (ACL Findings 2024/2025)：高水平中文短句冷幽默常依赖冻结熟语的隐喻义、强行按物理字面义向下严谨推一步，检验的是字面层与惯用层的双轨剥离能力。 |
 | `L07` | `queued` | 第三单元：语用学、社会信号与中西喜剧手艺 | 第七讲：Grice 会话合作原则的蓄意违背——冷面反讽、留白与高级吐槽的语用学 | `course/lecture_07_gricean_irony.md` | 精读 Grice (1975)：故意在表面上公然违背量、质、关系、方式四准则之一（如只真诚夸赞毫不相干的边角料属性），迫使听众通过会话含义（Implicature）自己推导出真实槽点。 |

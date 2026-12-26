@@ -12,7 +12,7 @@
     "core_thesis_plain": "Hurley, Dennett & Adams (2011) 证明：笑不是单纯的『意外+解谜』，而是人脑启发式快系统在毫无防备时『暗中塞进工作记忆的默认假设（Covertly Entered Belief）』当场穿帮、且现实安全无损时，大脑发放的认知纠错奖赏。",
     "seminar_questions": "1. 用『暗中潜入的默认假设』四步条件诊断为什么硬拗错别字的烂谐音梗不好笑；2. 把『本来以为买跑步机能减肥，结果拿来挂衣服』这句说破嘴的平淡话，按第一讲机制重构成不提前剧透的活句子。",
     "status": "taught",
-    "taught_at": "2026-12-26T03:53:40Z"
+    "taught_at": "2026-12-26T11:10:11Z"
   },
   {
     "lesson_id": "L02",
@@ -26,8 +26,8 @@
     "lecture_file": "course/lecture_02_compression_and_timing.md",
     "core_thesis_plain": "综合 Goel & Dolan (2001) fMRI 脑成像、Wyer & Collins (1992) 理解难度倒U曲线与 Schmidhuber (2009) 压缩进度理论：愉悦感强度取决于『重新编码省下的信息量 ÷ 消解耗时 dt』的一阶变化率。",
     "seminar_questions": "对三组真实中文网评做字数与语序消融手算实验，定位包袱失灵的临界点。",
-    "status": "in_progress",
-    "taught_at": "2026-12-26T03:53:40Z"
+    "status": "taught",
+    "taught_at": "2026-12-26T11:10:11Z"
   },
   {
     "lesson_id": "L03",
@@ -35,14 +35,14 @@
     "module_name": "第一单元：幽默认知科学基础（大脑为什么会笑）",
     "title": "第三讲：冒犯与安全的钢丝——霍布斯优越论、弗洛伊德释压论与 McGraw 良性冒犯理论（BVT）",
     "core_question": "没有半点破格的话只是礼貌套话，破格过头又变成真冒犯或惊吓；心理学实验是怎么用『心理距离』精确控制这条边界的？全年龄喜剧靠什么制造锋芒？",
-    "linked_lit_ids": "LIT-PHIL-01,LIT-PHIL-04,LIT-PSYCH-03",
+    "linked_lit_ids": "LIT-PHIL-01,LIT-PHIL-04,LIT-PSYCH-03,LIT-PSYCH-04",
     "linked_mech_ids": "MECH-05",
-    "linked_pair_id": null,
-    "lecture_file": "course/lecture_03_benign_violation.md",
-    "core_thesis_plain": "McGraw & Warren (2010) 统合古典优越论与释压论：好笑必须同时触发『规范/预期被打破（Violation）』与『当下安全无实质伤害（Benign）』，全年龄幽默通过自嘲与针对死板规则实现高破格、零伤害。",
-    "seminar_questions": "拆解同一件事在不同心理距离下如何从『事故』变成『笑谈』，并设计全年龄安全破格案例。",
-    "status": "queued",
-    "taught_at": null
+    "linked_pair_id": "PAIR-08",
+    "lecture_file": "course/lecture_03_benign_violation.md | course/unit_01_review_dialogue.md",
+    "core_thesis_plain": "McGraw & Warren (2010, 2012) 统合古典优越论与释压论：好笑需同时触发『破格（Violation）』与『安全（Benign）』；大惨事需拉远心理距离降威胁，小狼狈需拉近心理距离提痛感，全年龄喜剧靠自嘲与怼死板规矩实现高锋芒零伤害。",
+    "seminar_questions": "1. 用 2012 双向心理距离定律对比为什么撞玻璃门小糗事写『刚才在后台』远比『五年前路人』好笑；2. 将刻薄抱怨实习生做表报错的话，用调转枪口自嘲法改写为全年龄安全好梗。",
+    "status": "in_progress",
+    "taught_at": "2026-12-26T11:10:11Z"
   },
   {
     "lesson_id": "L04",
@@ -56,7 +56,7 @@
     "lecture_file": "course/lecture_04_ssth_and_gtvh.md",
     "core_thesis_plain": "一段文本形成笑话需同时合法兼容两个对立脚本（Script Overlap & Opposition），并通过 GTVH 六层参数（SO/LM/SI/TA/NS/LA）协同排布，结合 Greg Dean 连接器逆向工程法即可系统构造。",
     "seminar_questions": "任选一段真实脱口秀段子，完整填写它的 GTVH 六层参数解剖卡。",
-    "status": "queued",
+    "status": "next",
     "taught_at": null
   },
   {
