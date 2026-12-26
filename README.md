@@ -1,8 +1,10 @@
-# Humor Mechanics Lab（人类幽默原理数据库、大学研讨课与去 AI 腔喜剧 Skill）
+# 《人为什么会笑》开源书稿课程 & Humor Mechanics Lab
 
-> 把全人类对幽默的研究（脑科学、内分泌、临床脑损伤奇案、八大幽默类型学、英美单口与即兴戏剧培训教材、中国相声与本土脱口秀工作手册、日本落语与大喜利、传播学与网络模因科学、大模型对齐前沿）全部收进**可检索的 SQLite 数据库（51 部一手文献与行业教材 + 8 大类型路由器 + 10 组人类喜剧真迹骨架）**。最终目的是**把幽默彻底拆成一套工程问题，让大模型学会真幽默**；同时编成一门 **20 讲纯大白话的人与 AI 共学研讨课（HUMOR-301）**。
+> **前台是一本纯粹给人读的开源书 / 大学通识课，后台藏着一套跨学科幽默数据库与 AI 研发引擎**：
+> - **给人读的部分（[《人为什么会笑》四卷十六章大纲](docs/SYLLABUS.md) & [书稿总合订本](course/HUMOR-301_COMPLETE_COURSEBOOK.md)）**：全程用坐桌对面跟朋友聊天的大白话，把老鼠的超声波笑声、神经科病房奇案、好笑的八种路数、中外脱口秀与相声老手艺、《史记·滑稽列传》与网络热梗讲透。**只拿真人经典作品和原生神帖拆解，正文里零 AI 工程黑话**，可直接开源共读或整理成书。
+> - **隐含在幕后的 AI 部分（[SKILL.md](SKILL.md) & `data/humor_lab.db`）**：把全书 51 部脑科学、传播学与全球喜剧培训手册沉淀在后台数据库里，供以后逐步探索如何让机器真正理解并涌现出幽默感。
 
-[完整 16 讲课表](docs/SYLLABUS.md) · [Agent Skill 规范](SKILL.md) · [直接复制提示词](PROMPT.md) · [单文件总讲义合订本](course/HUMOR-301_COMPLETE_COURSEBOOK.md) · [第一讲](course/lecture_01_epistemic_debugging.md) · [《Inside Jokes》专章](course/lecture_01b_inside_jokes_and_primary_texts.md) · [开源致谢](CREDITS.md)
+[《人为什么会笑》十六章大纲](docs/SYLLABUS.md) · [单文件书稿合订本](course/HUMOR-301_COMPLETE_COURSEBOOK.md) · [第 1 章正篇](course/lecture_01_epistemic_debugging.md) · [《Inside Jokes》精读专章](course/lecture_01b_inside_jokes_and_primary_texts.md) · [幕后 Agent Skill](SKILL.md) · [开源致谢](CREDITS.md)
 
 ---
 

@@ -911,12 +911,177 @@ html, body, .canvas {{ width: 1456px; }}
 """
 
 
+BOOK_8_WAYS_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+html, body, .canvas {{ width: 1456px; }}
+.switch-bar {{
+  padding: 20px 26px; border-radius: 18px; margin-bottom: 22px;
+  background: linear-gradient(145deg, rgba(46,215,189,0.15), rgba(91,140,255,0.12));
+  border: 1.8px solid rgba(46,215,189,0.68);
+}}
+.sw-row {{
+  display: grid; grid-template-columns: 1fr 34px 1fr 34px 1.08fr;
+  align-items: center; gap: 10px; margin-top: 12px;
+}}
+.sw-step {{
+  padding: 12px 16px; border-radius: 13px; background: rgba(7,16,24,0.72);
+  border: 1px solid rgba(186,208,255,0.22); font-size: 15.2px; line-height: 1.52; color: #ebf2ff;
+}}
+.sw-arr {{ text-align: center; font-size: 22px; font-weight: 800; color: #63f5df; }}
+.w-grid {{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; width: 100%; }}
+.w-card {{
+  padding: 17px 19px; border-radius: 16px;
+  background: rgba(255,255,255,0.052); border: 1.3px solid rgba(186,208,255,0.2);
+  display: flex; flex-direction: column; gap: 9px;
+}}
+.w-head {{ font-size: 17.5px; font-weight: 700; color: #ffffff; line-height: 1.38; }}
+.w-body {{ font-size: 14.3px; color: #d8e4f7; line-height: 1.55; }}
+.w-ex {{
+  margin-top: auto; padding-top: 9px; border-top: 1px solid rgba(186,208,255,0.14);
+  font-size: 13.3px; color: #ffe082; line-height: 1.48;
+}}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">🧭 让人笑出来的八种路数：底下踩着同一个开关，下手的地方各不一样</div>
+<div class="subtitle">《人为什么会笑》开篇导览 · 从一句客套话的字面较真，到长篇小说和舞台上的不肯认怂</div>
+
+<div class="switch-bar">
+  <div style="font-size:19.5px;font-weight:700;color:#63f5df">💡 往最底下扒，所有好笑的事都在干同一件小事：</div>
+  <div class="sw-row">
+    <div class="sw-step"><strong>1. 先顺着老习惯当了真</strong><br>你脑子里默认事情肯定会按平时的规矩往东走。</div>
+    <div class="sw-arr">→</div>
+    <div class="sw-step"><strong>2. 突然拐了弯，但没人真受伤</strong><br>半秒钟不到它拐去了西边，你一瞅安全无害、是在闹着玩。</div>
+    <div class="sw-arr">→</div>
+    <div class="sw-step"><strong>3. 绷着的那口气“啪”一下松开</strong><br>前面绷得越紧、松得越干脆，笑声越响；一解释气就漏光了。</div>
+  </div>
+</div>
+
+<div class="w-grid">
+  <div class="w-card" style="border-color:rgba(91,140,255,0.55)">
+    <div class="w-head">1. 🔤 拿客套话和字面较真</div>
+    <div class="w-body">平时大家听套话都自动滑过去，有人偏死心眼按字面意思一笔笔算细账，把敷衍扒个精光。</div>
+    <div class="w-ex">代表：弱智吧“没耐心是不是就不用等了”、日本大喜利。</div>
+  </div>
+
+  <div class="w-card" style="border-color:rgba(91,140,255,0.55)">
+    <div class="w-head">2. 🪤 话留半截哄你想歪</div>
+    <div class="w-body">前半句句句属实，却故意藏起最要紧的背景哄你自己画错画，最后几个字再亮底牌。</div>
+    <div class="w-ex">代表：马克·吐温“戒烟最容易，我戒过上千次”。</div>
+  </div>
+
+  <div class="w-card" style="border-color:rgba(255,212,59,0.6)">
+    <div class="w-head">3. ⚖️ 端着的架子突然塌了</div>
+    <div class="w-body">平时威风八面的大人物突然露了怯，或者小人物老老实实顺着荒唐话算账，把上位者噎得下不来台。</div>
+    <div class="w-ex">代表：约翰斯顿即兴戏剧课、《史记·滑稽列传》优孟。</div>
+  </div>
+
+  <div class="w-card" style="border-color:rgba(255,212,59,0.6)">
+    <div class="w-head">4. 🎭 死要面子绝不认怂</div>
+    <div class="w-body">不靠句尾藏谜底，靠人物身上那股轴劲儿——拿最严肃的道德感去干最荒唐的事，越硬撑越好笑。</div>
+    <div class="w-ex">代表：钱钟书《围城》买假文凭讲武德、英美情景喜剧。</div>
+  </div>
+
+  <div class="w-card" style="border-color:rgba(46,215,189,0.72)">
+    <div class="w-head">5. 📜 一脸正经学官腔打脸</div>
+    <div class="w-body">半个脏字不带，拿庄严通报或讣告去写鸡毛蒜皮的自私事，或把对方吹过的牛原样贴在翻车现场。</div>
+    <div class="w-ex">代表：《洋葱新闻》“等忙完就健身，享年78岁”、《是，大臣》。</div>
+  </div>
+
+  <div class="w-card" style="border-color:rgba(255,155,82,0.65)">
+    <div class="w-head">6. 🤪 根本不讲道理的无厘头</div>
+    <div class="w-body">实验证实这一路压根不用按逻辑圆回来。生死关头一脸凝重掏出吹风机谈发型，越严肃越疯。</div>
+    <div class="w-ex">代表：周星驰《国产凌凌漆》、英国《蒙提·派森》傻步部。</div>
+  </div>
+
+  <div class="w-card" style="border-color:rgba(255,155,82,0.65)">
+    <div class="w-head">7. 🩹 摊开痛处拿自己开涮</div>
+    <div class="w-body">“实话加上疼”：平时干了蠢事主动拿自己开刀最招人喜欢；到了急诊室生死线上，黑玩笑用来防崩溃。</div>
+    <div class="w-ex">代表：《李诞工作手册》、弗洛伊德《三文鱼配蛋黄酱》。</div>
+  </div>
+
+  <div class="w-card" style="border-color:rgba(46,215,189,0.72)">
+    <div class="w-head">8. 🌐 手脚笨拙与大家接龙</div>
+    <div class="w-body">想耍帅却当众搞砸还老老实实看着观众发呆；放到网上就是四个字或一张图起了头，成千上万人换词接着玩。</div>
+    <div class="w-ex">代表：卓别林、勒考克红鼻子小丑课、网梗“赛博坐牢”。</div>
+  </div>
+</div>
+</div></body></html>
+"""
+
+BOOK_16_CH_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+html, body, .canvas {{ width: 1456px; }}
+.vol-grid {{ display: grid; grid-template-columns: 1fr 1fr; gap: 20px; width: 100%; }}
+.v-title {{ font-size: 20px; font-weight: 700; margin-bottom: 12px; color: #ffffff; line-height: 1.38; }}
+.ch-list {{ display: flex; flex-direction: column; gap: 9px; }}
+.ch-item {{
+  padding: 11px 14px; border-radius: 12px;
+  background: rgba(7,16,24,0.66); border: 1px solid rgba(186,208,255,0.16);
+  font-size: 14.3px; color: #dde7f7; line-height: 1.5;
+}}
+.ch-no {{ font-weight: 800; color: #63f5df; margin-right: 6px; }}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">📖 《人为什么会笑》四卷十六章全书目录</div>
+<div class="subtitle">从老鼠的超声波笑声、神经科古怪病例、职业喜剧人的内部训练册，一直聊到皇宫弄臣与今天的热梗</div>
+
+<div class="vol-grid">
+  <div class="card card-blue">
+    <span class="badge b-blue">第一卷 · 身体与大脑里的笑</span>
+    <div class="v-title">🧠 这件怪事是怎么在动物和人脑里长出来的？</div>
+    <div class="ch-list">
+      <div class="ch-item"><span class="ch-no">第 1 章</span>被自己骗到才好笑：空调漏水、侦探破案与《Inside Jokes》（✅ 已讲）</div>
+      <div class="ch-item"><span class="ch-no">第 2 章</span>怕痒的老鼠、止痛的内啡肽，与停不下来讲冷笑话的脑瘤病人</div>
+      <div class="ch-item"><span class="ch-no">第 3 章</span>紧绷与松开的那半秒钟：落语大师桂枝雀、倒 U 曲线与句后留白</div>
+      <div class="ch-item"><span class="ch-no">第 4 章</span>实话、痛处与安全线：从弗洛伊德、良性冒犯到急诊室里的黑色玩笑</div>
+    </div>
+  </div>
+
+  <div class="card card-gold">
+    <span class="badge b-gold">第二卷 · 好笑的八种路数</span>
+    <div class="v-title">🎭 喜剧大师们各自挑哪根筋下手？</div>
+    <div class="ch-list">
+      <div class="ch-item"><span class="ch-no">第 5 章</span>拿字面意思较真的人：笑话的六层零件、汉字歧义与“弱智吧”</div>
+      <div class="ch-item"><span class="ch-no">第 6 章</span>端着的架子与不肯认怂的轴劲儿：《围城》为什么能连笑半小时？</div>
+      <div class="ch-item"><span class="ch-no">第 7 章</span>不带脏字的原话复读讽刺，与周星驰、《蒙提·派森》的无厘头</div>
+      <div class="ch-item"><span class="ch-no">第 8 章</span>手脚失控的笨拙与红鼻子小丑的坦诚：不说话怎么逗乐全世界？</div>
+    </div>
+  </div>
+
+  <div class="card card-orange">
+    <span class="badge b-orange">第三卷 · 职业喜剧人的后台手艺</span>
+    <div class="v-title">🎤 幽默感是天生的，还是练出来的？</div>
+    <div class="ch-list">
+      <div class="ch-item"><span class="ch-no">第 9 章</span>把一肚子苦水拧成段子：欧美单口喜剧夜校是怎么教新手的？</div>
+      <div class="ch-item"><span class="ch-no">第 10 章</span>中文口语的气口与曲艺老手艺：从相声“三翻四抖”到脱口秀读稿会</div>
+      <div class="ch-item"><span class="ch-no">第 11 章</span>每天交出五十条新梗的编辑部：晚间秀和《洋葱新闻》怎么量产笑料？</div>
+      <div class="ch-item"><span class="ch-no">第 12 章</span>没剧本怎么一秒接住话茬：即兴剧团、日式漫才与台上现挂</div>
+    </div>
+  </div>
+
+  <div class="card card-teal">
+    <span class="badge b-teal">第四卷 · 走出剧场之后</span>
+    <div class="v-title">🌍 笑声在人情、权力与网络里干什么活？</div>
+    <div class="ch-list">
+      <div class="ch-item"><span class="ch-no">第 13 章</span>街头偷录的一千两百次笑声：真假笑怎么分，为何讨好型自嘲反致郁？</div>
+      <div class="ch-item"><span class="ch-no">第 14 章</span>伴君如伴虎时的玩笑（《史记·滑稽列传》），与搞笑演讲被当耳旁风的代价</div>
+      <div class="ch-item"><span class="ch-no">第 15 章</span>一句热梗是怎么传遍全网的，大公司玩梗为什么十次有八次翻车？</div>
+      <div class="ch-item"><span class="ch-no">第 16 章</span>【全书尾声】没有身体的机器，有一天真能懂幽默吗？</div>
+    </div>
+  </div>
+</div>
+</div></body></html>
+"""
+
+
 def main() -> None:
     with sync_playwright() as p:
         browser = launch_browser(p)
         try:
-            render_card(browser, TYPES_ENGINE_HTML, ASSETS_DIR / "HUMOR_8_types_unified_engine.png", width=1456)
-            render_card(browser, SYLLABUS_20_HTML, ASSETS_DIR / "HUMOR301_20_lecture_engineering_map.png", width=1456)
+            render_card(browser, BOOK_8_WAYS_HTML, ASSETS_DIR / "HUMOR_8_ways_we_laugh.png", width=1456)
+            render_card(browser, BOOK_16_CH_HTML, ASSETS_DIR / "HUMOR301_book_16_chapters.png", width=1456)
         finally:
             browser.close()
 

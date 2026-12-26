@@ -60,21 +60,20 @@ def build_master_markdown(asset_prefix: str) -> str:
     }
 
     out = [
-        "# 🎓 HUMOR-301：人类幽默原理、跨学科原典与喜剧工程大学研讨课（总讲义合订本）",
+        "# 📖 《人为什么会笑：从大脑本能、八种喜剧手艺到权力与日常》（总讲义 / 书稿合订本）",
         "",
-        f"> 🔄 **自动同步总册**（最近同步：`{ts}`）  ",
-        "> 本总讲义由 `tools/build_coursebook.py` 从数据库与分讲讲义自动汇编生成。每次完成新课、原典加餐或思考题复盘后均自动合并至此文档。",
+        f"> 最近更新：`{ts}`",
         "",
         "---",
         "",
-        "## 🗺️ 一、全课程 12 讲总大纲与实时进度",
+        "## 🗺️ 一、全书四卷十六章总目录与当前进度",
         "",
-        "| 讲次 | 当前进度 | 所属单元 | 课题名称 | 核心精读文献编号 |",
-        "| :--- | :--- | :--- | :--- | :--- |",
+        "| 章节 | 当前进度 | 所属分卷 | 章节标题 |",
+        "| :--- | :--- | :--- | :--- |",
     ]
     for r in lessons:
         st = status_icon.get(r["status"], r["status"])
-        out.append(f"| `{r['lesson_id']}` | {st} | {r['module_name']} | {r['title']} | `{r['linked_lit_ids']}` |")
+        out.append(f"| `{r['lesson_id']}` | {st} | {r['module_name']} | {r['title']} |")
 
     out.extend([
         "",
@@ -96,14 +95,14 @@ def build_master_markdown(asset_prefix: str) -> str:
         "",
         "---",
         "",
-        "## 🔬 三、课堂共创与 1:1 微创去幽默（Unfunning）标本速查",
+        "## 🔬 三、人类喜剧经典真迹 vs 改坏三个字死版（1:1 对照集）",
         "",
     ])
     for p in pairs:
-        out.append(f"- **`[{p['pair_id']}]` {p['scene_tag']}**（机制：`{p['mech_id']}`）")
-        out.append(f"  1. 😂 **好笑活版**：{p['funny_text']}")
-        out.append(f"  2. 😐 **说破死版**：{p['unfunned_text']}")
-        out.append(f"  3. 🩺 **生死线诊断**：{p['why_unfunned_died']}")
+        out.append(f"- **{p['scene_tag']}**")
+        out.append(f"  1. 😂 **原版真迹**：{p['funny_text']}")
+        out.append(f"  2. 😐 **改坏死版**：{p['unfunned_text']}")
+        out.append(f"  3. 🩺 **为什么笑点没了**：{p['why_unfunned_died']}")
 
     out.extend([
         "",
