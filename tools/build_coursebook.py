@@ -25,18 +25,19 @@ WORKSPACE_BOOK_PATH = ROOT.parent / "HUMOR-301_幽默原理大学研讨课总讲
 STATE_JSON_PATH = ROOT / "STATE.json"
 
 LECTURE_ORDER = [
-    ("L01", "L01 · 正篇", COURSE_DIR / "lecture_01_epistemic_debugging.md"),
-    ("L01", "L01 · 原典精读专章", COURSE_DIR / "lecture_01b_inside_jokes_and_primary_texts.md"),
-    ("L02", "L02 · 正篇", COURSE_DIR / "lecture_02_compression_and_timing.md"),
-    ("L03", "L03 · 正篇", COURSE_DIR / "lecture_03_benign_violation.md"),
-    ("L03_DONE", "第一单元 · 8分钟散步复盘对话稿", COURSE_DIR / "unit_01_review_dialogue.md"),
+    ("L01", "第 1 章 · 正篇", COURSE_DIR / "lecture_01_epistemic_debugging.md"),
+    ("L01", "第 1 章 · 原典精读专章", COURSE_DIR / "lecture_01b_inside_jokes_and_primary_texts.md"),
+    ("L02", "第 2 章 · 正篇", COURSE_DIR / "lecture_02_rats_endorphins_and_brain_lesions.md"),
+    ("L03", "第 3 章 · 正篇", COURSE_DIR / "lecture_03_tension_release_and_compression.md"),
+    ("L04", "第 4 章 · 正篇", COURSE_DIR / "lecture_04_truth_pain_and_benign_violation.md"),
+    ("L04_DONE", "第一卷 · 8分钟散步复盘对话稿", COURSE_DIR / "unit_01_review_dialogue.md"),
 ]
 
 
 def discover_active_lectures(active_ids: set[str], taught_ids: set[str]) -> list[tuple[str, Path]]:
     selected = []
     for req_id, label, path in LECTURE_ORDER:
-        if req_id in active_ids or (req_id == "L03_DONE" and "L03" in taught_ids):
+        if req_id in active_ids or (req_id == "L04_DONE" and "L04" in taught_ids):
             selected.append((label, path))
     return selected
 

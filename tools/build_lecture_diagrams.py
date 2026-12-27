@@ -1076,12 +1076,205 @@ html, body, .canvas {{ width: 1456px; }}
 """
 
 
+L02_BOOK_CARD1_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+html, body, .canvas {{ width: 1456px; }}
+.evo-grid {{ display: grid; grid-template-columns: 1fr 1.06fr; gap: 24px; width: 100%; align-items: stretch; }}
+.sec-h {{ font-size: 21.5px; font-weight: 700; margin-bottom: 14px; color: #ffffff; line-height: 1.38; }}
+.sub-box {{
+  padding: 14px 18px; border-radius: 14px; margin-bottom: 12px;
+  background: rgba(7,16,24,0.68); border: 1px solid rgba(186,208,255,0.18);
+  font-size: 15.2px; color: #e2ecfb; line-height: 1.58;
+}}
+.freq-compare {{ display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }}
+.freq-pill {{
+  padding: 13px 15px; border-radius: 14px; font-size: 14.5px; line-height: 1.52;
+}}
+.bar-group {{ margin-top: 14px; display: flex; flex-direction: column; gap: 13px; }}
+.b-item {{ background: rgba(7,16,24,0.68); border: 1px solid rgba(186,208,255,0.16); border-radius: 13px; padding: 12px 16px; }}
+.b-top {{ display: flex; justify-content: space-between; font-size: 14.8px; font-weight: 700; margin-bottom: 8px; color: #eef4ff; }}
+.b-track {{ width: 100%; height: 16px; background: rgba(255,255,255,0.08); border-radius: 999px; overflow: hidden; }}
+.b-fill {{ height: 100%; border-radius: 999px; }}
+.bottom-banner {{
+  margin-top: 20px; padding: 16px 24px; border-radius: 16px;
+  background: rgba(255,255,255,0.048); border: 1px solid rgba(186,208,255,0.2);
+  font-size: 15.5px; color: #dce7f9; line-height: 1.58;
+}}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">🐁 人类还没学会说话，笑声就已经干了两件大事</div>
+<div class="subtitle">Panksepp &amp; Burgdorf (2003) 大鼠超声波挠痒实验 × Robin Dunbar (2012) 剧场大笑内啡肽抗痛实验</div>
+
+<div class="evo-grid">
+  <div class="card card-blue">
+    <span class="badge b-blue">第一层演化 · 几千万年前的哺乳动物</span>
+    <div class="sec-h">📻 打闹摔跤时的“安全对讲机”</div>
+
+    <div class="freq-compare">
+      <div class="freq-pill" style="background:rgba(255,107,107,0.13);border:1px solid rgba(255,125,125,0.42);color:#ffdada">
+        <strong>🚨 22-kHz 长低频声</strong><br>闻到猫尿味或受惊吓时的求救警报，同伴立刻躲藏。
+      </div>
+      <div class="freq-pill" style="background:rgba(46,215,189,0.15);border:1px solid rgba(46,215,189,0.55);color:#d7fff8">
+        <strong>😂 50-kHz 短促啾鸣</strong><br>被挠后颈与肚皮时炸开（超人耳 20-kHz 上限，需超声波麦录）。
+      </div>
+    </div>
+
+    <div class="sub-box">
+      <strong>🏃 怎么证明大鼠真是开心？</strong><br>实验员一停手，大鼠非但不躲进角落，反而一路小跑追着实验员的手指蹭，主动讨着继续挠。
+    </div>
+
+    <div class="sub-box" style="margin-bottom:0">
+      <strong>🧠 老零件的新用途：</strong><br>这套发声开关长在古老的皮层下<strong>玩耍回路（PLAY）与中脑导水管周围灰质</strong>里。后来人类演化出语言反转，直接借用了这只老喇叭。
+    </div>
+  </div>
+
+  <div class="card card-teal">
+    <span class="badge b-teal">第二层演化 · 150 人的古人类熟人部落</span>
+    <div class="sec-h">🧊 隔空多人同时“抓虱子”的止痛剂</div>
+
+    <div class="sub-box">
+      <strong>😮‍💨 为什么人类大笑这么累？</strong><br>猴子靠一对一抓虱子分泌<strong>内啡肽</strong>拉近感情，但 150 人部落抓不过来。人类靠横膈膜剧烈抽动大笑，几分钟就给整桌人同时发一遍内啡肽。
+    </div>
+
+    <div style="font-size:14.6px;color:#b8cae8;font-weight:600;margin-top:4px">
+      ❄️ 牛津大学 −16°C 冰镇酒套与加压袖带实测（观看 15 分钟前后的抗痛耐受变化）：
+    </div>
+
+    <div class="bar-group">
+      <div class="b-item" style="border-color:rgba(46,215,189,0.55)">
+        <div class="b-top">
+          <span>😂 结伴看喜剧并真笑到腹肌抽动（剧场 / 喜剧片）</span>
+          <span style="color:#63f5df">抗痛时间 +10% ▲</span>
+        </div>
+        <div class="b-track"><div class="b-fill" style="width:88%;background:linear-gradient(90deg,#2ed7bd,#5b8cff)"></div></div>
+      </div>
+
+      <div class="b-item">
+        <div class="b-top">
+          <span>🙂 看暖心视频觉得心情愉快，但只有礼貌微笑没真笑</span>
+          <span style="color:#ffe066">几乎无变化 (~0%)</span>
+        </div>
+        <div class="b-track"><div class="b-fill" style="width:14%;background:#ffd43b"></div></div>
+      </div>
+
+      <div class="b-item" style="margin-bottom:0">
+        <div class="b-top">
+          <span>😐 看高尔夫教学片、自然风光或严肃话剧对照组</span>
+          <span style="color:#9fb0cc">略降或不变 (−1% ~ 0%)</span>
+        </div>
+        <div class="b-track"><div class="b-fill" style="width:8%;background:#6c7e9c"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bottom-banner">
+  💡 <strong>顺手解释了两个日常体验：</strong> ① 自己挠自己不笑，因为小脑提前算准了手指路线，毫无意外偷袭感。 ② 一个人关屋里看喜剧片发笑次数只有结伴看的约 1/30，因为笑声原本就是发给同伴听的社交广播。
+</div>
+</div></body></html>
+"""
+
+
+L02_BOOK_CARD2_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+html, body, .canvas {{ width: 1456px; }}
+.cases-3 {{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; width: 100%; }}
+.c-title {{ font-size: 19.5px; font-weight: 700; margin-bottom: 10px; color: #ffffff; line-height: 1.38; }}
+.c-line {{ font-size: 14.6px; color: #dde7f8; line-height: 1.56; margin-bottom: 9px; }}
+.c-proof {{
+  margin-top: auto; padding: 10px 13px; border-radius: 12px;
+  background: rgba(7,16,24,0.72); border: 1px solid rgba(186,208,255,0.18);
+  font-size: 13.8px; color: #ffe082; line-height: 1.5;
+}}
+.fmri-wrap {{
+  margin-top: 22px; padding: 22px 26px; border-radius: 20px;
+  background: linear-gradient(145deg, rgba(91,140,255,0.13), rgba(46,215,189,0.13));
+  border: 1.6px solid rgba(46,215,189,0.68);
+}}
+.fmri-flow {{
+  display: grid; grid-template-columns: 1fr 42px 1.08fr; gap: 14px; align-items: center; margin-top: 14px;
+}}
+.in-stack {{ display: flex; flex-direction: column; gap: 12px; }}
+.in-card {{
+  padding: 13px 17px; border-radius: 14px; background: rgba(7,16,24,0.78);
+  border: 1px solid rgba(186,208,255,0.22); font-size: 14.6px; line-height: 1.54; color: #e4edfc;
+}}
+.vmpfc-box {{
+  padding: 18px 22px; border-radius: 16px; background: rgba(7,16,24,0.84);
+  border: 1.8px solid rgba(46,215,189,0.82); font-size: 15.2px; line-height: 1.6; color: #eef6ff;
+}}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">🏥 神经科三桩奇案与核磁共振：把“笑”拆成四个独立脑区</div>
+<div class="subtitle">Wild (2003) · Shammi &amp; Stuss (1999) · Granadillo &amp; Mendez (2016) 临床病例 × Goel &amp; Dolan (2001) fMRI</div>
+
+<div class="cases-3">
+  <div class="card card-orange" style="display:flex;flex-direction:column">
+    <span class="badge b-orange">奇案 1 · 下丘脑错构瘤 (Wild 2003)</span>
+    <div class="c-title">⚙️ 痴笑性癫痫：狂笑却毫无笑意</div>
+    <div class="c-line">肿瘤或微电流碰触下丘脑—脑干通路，病人突然爆发洪亮逼真的哈哈大笑。</div>
+    <div class="c-line">神志清醒的病人事后说：<strong>“心里半点不快乐，反而很害怕，像脸和胸口被外人按了开关。”</strong></div>
+    <div class="c-proof">🔍 拆出零件 ①：<strong>发笑肌肉马达</strong>与“觉得好笑”完全分开。</div>
+  </div>
+
+  <div class="card card-blue" style="display:flex;flex-direction:column">
+    <span class="badge b-blue">奇案 2 · 右前额叶极区受损 (1999)</span>
+    <div class="c-title">🧩 幽默失认：逻辑正常却不懂包袱</div>
+    <div class="c-line">病人词汇量与字面推理题全部正常，唯独在“给笑话选结尾”测试里彻底抓瞎。</div>
+    <div class="c-line">他们总挑“付钱回家”的普通结尾，或“突然栽进鱼缸”的无关联胡闹结尾。</div>
+    <div class="c-proof">🔍 拆出零件 ②：左脑只认字面，<strong>把反转扣回前文</strong>靠右前额叶装配。</div>
+  </div>
+
+  <div class="card card-gold" style="display:flex;flex-direction:column">
+    <span class="badge b-gold">奇案 3 · 右眼眶额叶受损 (2016)</span>
+    <div class="c-title">🤪 诙谐癖 (Witzelsucht)：烂梗成瘾</div>
+    <div class="c-line">凌晨三点摇醒妻子讲小学生水平的同音冷双关，自己拍腿狂笑；严肃查房也不停插嘴抖烂谐音。</div>
+    <div class="c-line">反过来医生给他讲精妙的故事笑话，他却一脸木然没反应。</div>
+    <div class="c-proof">🔍 拆出零件 ③：眼眶额叶是<strong>“烂梗刹车片”</strong>，坏掉后五分钱同音字直冲快感区。</div>
+  </div>
+</div>
+
+<div class="fmri-wrap">
+  <div style="font-size:20px;font-weight:700;color:#63f5df">
+    🧠 Goel &amp; Dolan (2001, Nature Neuroscience) 健康人脑核磁共振两步相减结果：
+  </div>
+  <div class="fmri-flow">
+    <div class="in-stack">
+      <div class="in-card" style="border-color:rgba(91,140,255,0.55)">
+        <strong>🔤 支路 A · 表层语音双关</strong>（例：“太虾/瞎了”）<br>
+        只点亮<strong>左后颞下回 + 左额下回</strong>（发音外壳比对），没真意思就会被刹车片拦下。
+      </div>
+      <div class="in-card" style="border-color:rgba(255,212,59,0.6)">
+        <strong>💡 支路 B · 深层语义反转</strong>（例：弱智吧“没耐心不用等” / 王尔德送客）<br>
+        点亮<strong>双侧后颞中回</strong>，调动生活常识库，刺破客套话背后的真矛盾。
+      </div>
+    </div>
+
+    <div style="text-align:center;font-size:28px;font-weight:800;color:#63f5df">→</div>
+
+    <div class="vmpfc-box">
+      <div style="font-size:18px;font-weight:700;color:#63f5df;margin-bottom:8px">
+        🔥 零件 ④ · 腹内侧前额叶（VmPFC）奖赏总阀门
+      </div>
+      • <strong>光“听懂梗”绝不发笑：</strong>听懂冷笑话时左边两条解谜区照常亮灯，但 VmPFC 一片漆黑。<br>
+      • <strong>真好笑才开闸：</strong>只有过掉烂梗刹车片、半秒内翻出真反转时，两条路才汇合撞开 VmPFC 发放多巴胺快感（好笑打分越高，信号越强）。
+    </div>
+  </div>
+</div>
+</div></body></html>
+"""
+
+
 def main() -> None:
     with sync_playwright() as p:
         browser = launch_browser(p)
         try:
             render_card(browser, BOOK_8_WAYS_HTML, ASSETS_DIR / "HUMOR_8_ways_we_laugh.png", width=1456)
             render_card(browser, BOOK_16_CH_HTML, ASSETS_DIR / "HUMOR301_book_16_chapters.png", width=1456)
+            render_card(browser, L02_BOOK_CARD1_HTML, ASSETS_DIR / "L02_book_card1_rats_and_endorphins.png", width=1456)
+            render_card(browser, L02_BOOK_CARD2_HTML, ASSETS_DIR / "L02_book_card2_brain_lesions_and_fmri.png", width=1456)
         finally:
             browser.close()
 
