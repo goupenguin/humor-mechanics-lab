@@ -1267,6 +1267,194 @@ html, body, .canvas {{ width: 1456px; }}
 """
 
 
+L03_BOOK_CARD1_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+html, body, .canvas {{ width: 1456px; }}
+.u-two {{ display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 24px; width: 100%; align-items: stretch; }}
+.sec-t {{ font-size: 21px; font-weight: 700; margin-bottom: 12px; color: #ffffff; line-height: 1.38; }}
+.film-step {{
+  padding: 13px 16px; border-radius: 14px; margin-bottom: 12px;
+  background: rgba(7,16,24,0.72); border: 1px solid rgba(186,208,255,0.18);
+  font-size: 14.8px; color: #e3edfc; line-height: 1.56;
+}}
+.rubber-bar {{
+  margin-top: 20px; padding: 16px 24px; border-radius: 16px;
+  background: rgba(255,255,255,0.048); border: 1px solid rgba(186,208,255,0.2);
+  font-size: 15.2px; color: #dde7f8; line-height: 1.56;
+}}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">⏱️ 紧绷松开的那半秒，与句号后面最金贵的 1.5 秒</div>
+<div class="subtitle">二代目桂枝雀《紧张与缓和》 × Wyer &amp; Collins (1992, Psychological Review) 理解与脑补双阶段实验</div>
+
+<div class="u-two">
+  <div class="card card-blue" style="padding:22px 24px">
+    <span class="badge b-blue">第一阶段 · 想通要花多少力气</span>
+    <div class="sec-t">📈 理解耗时“倒 U 型山峰”（《洋葱新闻》三版本对比）</div>
+    <svg viewBox="0 0 640 320" width="100%" height="306" style="display:block">
+      <defs>
+        <linearGradient id="u3Grad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#ff9b52"/>
+          <stop offset="46%" stop-color="#2ed7bd"/>
+          <stop offset="100%" stop-color="#a66bff"/>
+        </linearGradient>
+        <linearGradient id="u3Area" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#2ed7bd" stop-opacity="0.26"/>
+          <stop offset="100%" stop-color="#2ed7bd" stop-opacity="0.0"/>
+        </linearGradient>
+      </defs>
+      <text x="18" y="22" fill="#c8d4e8" font-size="14" font-weight="600">▲ 发笑强度</text>
+      <line x1="42" y1="262" x2="614" y2="262" stroke="#5c7099" stroke-width="2"/>
+      <line x1="42" y1="262" x2="42" y2="36" stroke="#5c7099" stroke-width="2"/>
+
+      <line x1="42" y1="158" x2="608" y2="158" stroke="#ffd43b" stroke-width="1.5" stroke-dasharray="6,6" opacity="0.75"/>
+      <rect x="472" y="134" width="132" height="22" rx="5" fill="#071018" fill-opacity="0.9"/>
+      <text x="480" y="150" fill="#ffd43b" font-size="13" font-weight="600">发笑起跳门槛线</text>
+
+      <path d="M 68 246 C 155 238, 215 82, 294 82 C 370 82, 455 236, 574 246 L 574 262 L 68 262 Z" fill="url(#u3Area)"/>
+      <path d="M 68 246 C 155 238, 215 82, 294 82 C 370 82, 455 236, 574 246" fill="none" stroke="url(#u3Grad)" stroke-width="4.5" stroke-linecap="round"/>
+
+      <rect x="142" y="34" width="306" height="34" rx="8" fill="#091a22" stroke="#2ed7bd" stroke-opacity="0.68" stroke-width="1.4"/>
+      <text x="295" y="56" text-anchor="middle" fill="#63f5df" font-size="14" font-weight="700">★ 0.7s 跨半步原版：“等忙完就健身，享年78岁”</text>
+      <circle cx="294" cy="82" r="8.5" fill="#2ed7bd" stroke="#ffffff" stroke-width="2.5"/>
+
+      <rect x="52" y="198" width="166" height="26" rx="6" fill="#071018" fill-opacity="0.92"/>
+      <text x="58" y="216" fill="#ffc18a" font-size="13.2" font-weight="700">0.1s 太直白（没拉紧）</text>
+      <circle cx="84" cy="244" r="6.5" fill="#ff9b52"/>
+      <text x="52" y="286" fill="#9fb0cc" font-size="12.5">“一辈子拖延到去世也没运动”</text>
+
+      <rect x="424" y="198" width="184" height="26" rx="6" fill="#071018" fill-opacity="0.92"/>
+      <text x="430" y="216" fill="#d0bfff" font-size="13.2" font-weight="700">4.0s 绕成谜语（想累了）</text>
+      <circle cx="552" cy="244" r="6.5" fill="#a66bff"/>
+      <text x="432" y="286" fill="#9fb0cc" font-size="12.5">“主线程终止后的异步回调”</text>
+
+      <text x="326" y="313" text-anchor="middle" fill="#c8d4e8" font-size="13.8" font-weight="600">听众反应过来所需的思考时间 →</text>
+    </svg>
+  </div>
+
+  <div class="card card-teal" style="padding:22px 24px">
+    <span class="badge b-teal">第二阶段 · 为什么多解释五个字必死</span>
+    <div class="sec-t">🎬 句号后面那 1.5 秒“脑内小电影”</div>
+
+    <div class="film-step">
+      <strong>⚡ 0.0s → 0.7s（啪地松手接通）：</strong><br>
+      听见最后几个字（<strong>“往上挂衣服”</strong> / <strong>“给犯人剪头的那个？”</strong>），听众自己跨出半步把反转拼上了。
+    </div>
+
+    <div class="film-step" style="border-color:rgba(46,215,189,0.62);background:rgba(46,215,189,0.1)">
+      <strong>✨ 0.7s → 2.2s（1.5 秒黄金留白期 ★）：</strong><br>
+      说话的人已经闭嘴，听众大脑自动放起无声小电影（跑步机扶手挂满秋裤毛巾 / 围着理发布顶着青皮寸头盯镜子），<strong>笑意在这 1.5 秒冲上最高峰</strong>。
+    </div>
+
+    <div class="film-step" style="border-color:rgba(255,125,125,0.48);background:rgba(255,107,107,0.11);color:#ffdede;margin-bottom:0">
+      <strong>🚫 三种当场掐黑银幕的操作：</strong><br>
+      ① 句尾多补五个字解释（“因为剪太丑”）<br>
+      ② 讲的人自己紧跟一串“哈哈哈哈笑死”<br>
+      ③ 刚落地 0.1 秒就炸开刺耳的综艺罐头假笑声<br>
+      → 强占听众注意力，刚开演的脑内画面当场碎掉。
+    </div>
+  </div>
+</div>
+
+<div class="rubber-bar">
+  🪃 <strong>桂枝雀的“橡皮筋松手”手艺：</strong> 一上来先喊“我讲个特搞笑的事”等于皮筋没拉紧就撒手；讲完包袱不闭嘴、追在后面解释，等于捏着拉紧的皮筋一毫米一毫米往回慢放，弹力全在半路磨光了。
+</div>
+</div></body></html>
+"""
+
+
+L03_BOOK_CARD2_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+html, body, .canvas {{ width: 1456px; }}
+.comp-two {{ display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 24px; width: 100%; align-items: stretch; }}
+.sec-t {{ font-size: 21px; font-weight: 700; margin-bottom: 12px; color: #ffffff; line-height: 1.38; }}
+.case-blk {{
+  padding: 15px 18px; border-radius: 15px; margin-bottom: 14px;
+  background: rgba(7,16,24,0.72); border: 1px solid rgba(186,208,255,0.18);
+}}
+.case-head {{ font-size: 15.5px; font-weight: 700; color: #ffe082; margin-bottom: 10px; }}
+.meter-row {{ margin-bottom: 10px; }}
+.meter-top {{ display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 5px; color: #eaf2ff; }}
+.meter-bg {{ width: 100%; height: 14px; background: rgba(255,255,255,0.08); border-radius: 999px; overflow: hidden; }}
+.meter-fg {{ height: 100%; border-radius: 999px; }}
+.knife-item {{
+  padding: 14px 17px; border-radius: 14px; margin-bottom: 12px;
+  background: rgba(7,16,24,0.72); border: 1px solid rgba(186,208,255,0.18);
+  font-size: 14.8px; color: #e4edfc; line-height: 1.56;
+}}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">📦 像按平塞爆的行李箱：信息折叠速度与改稿三刀</div>
+<div class="subtitle">Jürgen Schmidhuber (2009) 信息压缩进步理论 · 冲击力 ≈ 替听众省掉的啰嗦字 ÷ 想通花的秒数</div>
+
+<div class="comp-two">
+  <div class="card card-blue">
+    <span class="badge b-blue">折叠速度算账 · 为什么短标签比长抱怨响十倍</span>
+    <div class="sec-t">🧳 两组真实标本的“折箱子速度”对比</div>
+
+    <div class="case-blk">
+      <div class="case-head">🏠 标本 1：屋主 300 字哭诉重金装全屋智能，停电后门打不开困在屋内</div>
+      <div class="meter-row">
+        <div class="meter-top">
+          <span>😂 <strong>原版四字热评：“赛博坐牢。”</strong>（4 字折 300 字 · 0.5 秒懂）</span>
+          <span style="color:#63f5df;font-weight:700">折叠极快 ▲</span>
+        </div>
+        <div class="meter-bg"><div class="meter-fg" style="width:94%;background:linear-gradient(90deg,#2ed7bd,#5b8cff)"></div></div>
+      </div>
+      <div class="meter-row" style="margin-bottom:0">
+        <div class="meter-top">
+          <span>😐 <strong>40 字直白版：</strong>“搞高科技智能家居结果停电像坐牢一样”（2.5 秒）</span>
+          <span style="color:#9fb0cc">慢十倍 · 变普通感叹</span>
+        </div>
+        <div class="meter-bg"><div class="meter-fg" style="width:14%;background:#6c7e9c"></div></div>
+      </div>
+    </div>
+
+    <div class="case-blk" style="margin-bottom:0">
+      <div class="case-head">💈 标本 2：吐槽理发师推得又秃又糙、毫无审美、坐在椅子上还不敢吭声</div>
+      <div class="meter-row">
+        <div class="meter-top">
+          <span>😂 <strong>19 字原版：</strong>“你是不是以前在监狱里负责给犯人剪头的那个？”（0.8 秒）</span>
+          <span style="color:#63f5df;font-weight:700">一次折三层 ▲</span>
+        </div>
+        <div class="meter-bg"><div class="meter-fg" style="width:84%;background:linear-gradient(90deg,#ffd43b,#2ed7bd)"></div></div>
+      </div>
+      <div class="meter-row" style="margin-bottom:0">
+        <div class="meter-top">
+          <span>😐 <strong>39 字多嘴版：</strong>句尾追补“因为你推得又秃又难看我都不敢说话”</span>
+          <span style="color:#ffc18a">拉开箱子重摊一地</span>
+        </div>
+        <div class="meter-bg"><div class="meter-fg" style="width:10%;background:#ff9b52"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card card-gold">
+    <span class="badge b-gold">随手能用的改稿手艺</span>
+    <div class="sec-t">✂️ 把啰嗦苦水削成响包袱的“三刀剪裁法”</div>
+
+    <div class="knife-item">
+      <strong>第一刀 · 砍掉提前漏气的铺垫</strong><br>
+      删掉“我讲个特搞笑的事”、“我本来以为买来能减肥”，一上来直接摆正经动作，先把橡皮筋悄悄绷紧。
+    </div>
+
+    <div class="knife-item">
+      <strong>第二刀 · 借现成标签替你骂人</strong><br>
+      别写“丑、烂、拖延”这些直白形容词，换成一个自带画面的身份或固定格式（如讣告“享年七十八岁”、“监狱剪头”、“赛博坐牢”）。
+    </div>
+
+    <div class="knife-item" style="border-color:rgba(255,212,59,0.55);margin-bottom:0">
+      <strong>第三刀 · 反转词钉在最后四到六个字即停</strong><br>
+      把挑明真相的那个词挪到全句最末尾，落字立刻打句号闭嘴，把句号后面那 <strong>1.5 秒</strong>干干净净留给听众自己放小电影。
+    </div>
+  </div>
+</div>
+</div></body></html>
+"""
+
+
 def main() -> None:
     with sync_playwright() as p:
         browser = launch_browser(p)
@@ -1275,6 +1463,8 @@ def main() -> None:
             render_card(browser, BOOK_16_CH_HTML, ASSETS_DIR / "HUMOR301_book_16_chapters.png", width=1456)
             render_card(browser, L02_BOOK_CARD1_HTML, ASSETS_DIR / "L02_book_card1_rats_and_endorphins.png", width=1456)
             render_card(browser, L02_BOOK_CARD2_HTML, ASSETS_DIR / "L02_book_card2_brain_lesions_and_fmri.png", width=1456)
+            render_card(browser, L03_BOOK_CARD1_HTML, ASSETS_DIR / "L03_book_card1_inverted_u_and_15s_blank.png", width=1456)
+            render_card(browser, L03_BOOK_CARD2_HTML, ASSETS_DIR / "L03_book_card2_compression_and_cutting.png", width=1456)
         finally:
             browser.close()
 
