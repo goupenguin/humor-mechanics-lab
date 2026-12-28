@@ -26,8 +26,8 @@
     "lecture_file": "course/lecture_02_rats_endorphins_and_brain_lesions.md",
     "core_thesis_plain": "从大鼠被挠痒时发出的 50-kHz 超声波笑声、剧场大笑分泌内啡肽提高抗痛能力，到神经科病房三大奇案（讲冷笑话成瘾症 Witzelsucht、无笑意痴笑癫痫、右脑幽默失认）与核磁共振拍到的多巴胺奖赏阀门。",
     "seminar_questions": "1. 为什么右眼眶额叶刹车坏掉后讲出来的全是冷双关？2.『听懂了笑话』和『真觉得好笑』在大脑里差在哪一步？",
-    "status": "in_progress",
-    "taught_at": null
+    "status": "taught",
+    "taught_at": "2026-12-28T15:42:00Z"
   },
   {
     "lesson_id": "L03",
@@ -41,7 +41,7 @@
     "lecture_file": "course/lecture_03_tension_release_and_compression.md",
     "core_thesis_plain": "串起日本落语大师桂枝雀的『紧张与缓和』、心理学理解难度倒 U 型曲线、句号后 1.5 秒留给听众自己脑补画面的黄金时间，以及信息压缩速度公式。",
     "seminar_questions": "1. 为什么句尾自己打一串『哈哈哈』反而让人笑不出来？2. 拆解《洋葱新闻》怎么靠六个字折完一个人五十年的拖延。",
-    "status": "queued",
+    "status": "next",
     "taught_at": null
   },
   {
