@@ -41,8 +41,8 @@
     "lecture_file": "course/lecture_03_tension_release_and_compression.md",
     "core_thesis_plain": "串起日本落语大师桂枝雀的『紧张与缓和』、心理学理解难度倒 U 型曲线、句号后 1.5 秒留给听众自己脑补画面的黄金时间，以及信息压缩速度公式。",
     "seminar_questions": "1. 为什么句尾自己打一串『哈哈哈』反而让人笑不出来？2. 拆解《洋葱新闻》怎么靠六个字折完一个人五十年的拖延。",
-    "status": "in_progress",
-    "taught_at": null
+    "status": "taught",
+    "taught_at": "2026-12-29T15:25:00Z"
   },
   {
     "lesson_id": "L04",
@@ -56,7 +56,7 @@
     "lecture_file": "course/lecture_04_truth_pain_and_benign_violation.md",
     "core_thesis_plain": "从霍布斯《利维坦》、弗洛伊德《三文鱼配蛋黄酱》省下的压抑心累，到编剧教材『实话加痛处』、良性冒犯实验与远近心理距离规律，以及绝境黑色幽默的伦理底线。",
     "seminar_questions": "1. 为什么小糗事发生在『刚刚我自己身上』最好笑，大灾大难却得拉远了才好笑？2. 急诊科医护私下的黑色玩笑和外人幸灾乐祸有什么本质区别？",
-    "status": "queued",
+    "status": "next",
     "taught_at": null
   },
   {

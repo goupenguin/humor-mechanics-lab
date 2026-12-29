@@ -1,11 +1,12 @@
 {
   "course_title": "HUMOR-301：人类幽默原理、跨学科原典与喜剧工程大学研讨课",
   "pedagogy_standard": "deep-seminar-skill (v1.1 3-layer progressive + Scheme C) + humor-mechanics (v0.2.0-writers-room)",
-  "current_lecture_id": "L03",
+  "current_lecture_id": "L04",
   "branch_stack": [],
   "completed_lectures": [
     "L01",
-    "L02"
+    "L02",
+    "L03"
   ],
   "review_queue": [
     {
@@ -14,8 +15,10 @@
       "status": "active_spaced_review"
     }
   ],
-  "unit_reviews_generated": [],
+  "unit_reviews_generated": [
+    "course/unit_01_review_dialogue.md"
+  ],
   "master_coursebook_path": "course/HUMOR-301_COMPLETE_COURSEBOOK.md",
   "auto_sync_after_every_turn": true,
-  "updated_at": "2026-12-28T17:04:15Z"
+  "updated_at": "2026-12-29T15:27:49Z"
 }
