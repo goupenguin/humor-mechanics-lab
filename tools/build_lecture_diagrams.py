@@ -1455,6 +1455,173 @@ html, body, .canvas {{ width: 1456px; }}
 """
 
 
+L04_BOOK_CARD1_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+html, body, .canvas {{ width: 1456px; }}
+.old-grid {{ display: grid; grid-template-columns: 1fr 1fr; gap: 24px; width: 100%; align-items: stretch; }}
+.sec-t {{ font-size: 21px; font-weight: 700; margin-bottom: 12px; color: #ffffff; line-height: 1.38; }}
+.p-blk {{
+  padding: 13px 16px; border-radius: 13px; margin-bottom: 11px;
+  background: rgba(7,16,24,0.72); border: 1px solid rgba(186,208,255,0.18);
+  font-size: 14.8px; color: #e3edfc; line-height: 1.56;
+}}
+.stuck-blk {{
+  margin-top: auto; padding: 12px 16px; border-radius: 13px;
+  background: rgba(255,107,107,0.11); border: 1px solid rgba(255,125,125,0.45);
+  font-size: 14.4px; color: #ffdada; line-height: 1.54;
+}}
+.bvt-banner {{
+  margin-top: 22px; padding: 20px 26px; border-radius: 20px;
+  background: linear-gradient(145deg, rgba(46,215,189,0.15), rgba(91,140,255,0.13));
+  border: 1.6px solid rgba(46,215,189,0.72);
+}}
+.lights-row {{ display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 12px; }}
+.light-card {{
+  padding: 13px 17px; border-radius: 14px; background: rgba(7,16,24,0.8);
+  border: 1px solid rgba(186,208,255,0.2); font-size: 14.6px; color: #e8f1ff; line-height: 1.55;
+}}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">🛡️ 为什么解开几何题没人笑？从霍布斯、弗洛伊德到红绿灯法则</div>
+<div class="subtitle">Hobbes (1651)《利维坦》 × Freud (1905)《诙谐》 × McGraw &amp; Warren (2010) 良性冒犯实验</div>
+
+<div class="old-grid">
+  <div class="card card-orange" style="display:flex;flex-direction:column">
+    <span class="badge b-orange">古典优越论 · Thomas Hobbes (1651)</span>
+    <div class="sec-t">👑 “突然涌起的得意”（Sudden Glory）</div>
+    <div class="p-blk">
+      <strong>抓准了哪半边：</strong>几何三角形不会丢脸。看端架子的领导扣错衬衫扣子，或回头笑话买跑步机挂秋裤的自己，总得有人体面塌了一角才好笑。
+    </div>
+    <div class="stuck-blk">
+      🧱 <strong>卡在哪一步：</strong>街上看见老人真摔断腿、恶霸欺负弱小，你处境也比受害者强，却只会心疼和愤怒。光有痛处与优越感，分不清<strong>幽默</strong>和<strong>残忍</strong>。
+    </div>
+  </div>
+
+  <div class="card card-blue" style="display:flex;flex-direction:column">
+    <span class="badge b-blue">心理省力账 · Sigmund Freud (1905)</span>
+    <div class="sec-t">🍣 用一句歪理晃晕“体面警察”</div>
+    <div class="p-blk">
+      <strong>原书真迹：</strong>《借救命钱吃三文鱼配蛋黄酱》（“没钱吃不起 + 有钱不许吃 = 永远吃不上”）、《媒人护短说漏嘴》。用严密歪理晃晕脑子里的管教警察，把平时憋着守规矩的精神力气放出来。
+    </div>
+    <div class="stuck-blk">
+      🧱 <strong>卡在哪一步：</strong>把耍小无赖和戳穿虚伪讲透了，却解释不了六个月婴儿玩躲猫猫和小老鼠被挠痒痒为什么也会笑。
+    </div>
+  </div>
+</div>
+
+<div class="bvt-banner">
+  <div style="font-size:20px;font-weight:700;color:#63f5df">
+    🚦 McGraw &amp; Warren (2010) 良性冒犯统合规则：红灯（破格痛处）+ 绿灯（安全无害）必须同一秒亮起
+  </div>
+  <div class="lights-row">
+    <div class="light-card" style="border-color:rgba(255,125,125,0.48)">
+      <strong>🔴 缺了红灯（全规矩无痛处）→ 不笑：</strong><br>
+      数学老师画几何辅助线、自己挠自己腋窝（只有赞叹或无感）。<br>
+      <strong>⚫ 缺了绿灯（真危险真受伤）→ 不笑：</strong><br>
+      黑巷陌生人抓你肋骨、虔诚老教友看教堂抽奖送悍马（惊恐或反感）。
+    </div>
+    <div class="light-card" style="border-color:rgba(46,215,189,0.65)">
+      <strong>🔴 + 🟢 红绿双灯同时亮 → 发笑：</strong><br>
+      • <strong>路人看教堂抽奖送悍马：</strong>看出神圣配豪车很违和 + 觉得没害人。<br>
+      • <strong>拿自己小狼狈自嘲：</strong>既有实话加痛处（红灯），又是自己打自己零伤害（绿灯天然满格）。
+    </div>
+  </div>
+</div>
+</div></body></html>
+"""
+
+
+L04_BOOK_CARD2_HTML = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+{COMMON_CSS}
+html, body, .canvas {{ width: 1456px; }}
+.v1-grid {{ display: grid; grid-template-columns: 1.06fr 0.94fr; gap: 24px; width: 100%; align-items: stretch; }}
+.sec-t {{ font-size: 21px; font-weight: 700; margin-bottom: 12px; color: #ffffff; line-height: 1.38; }}
+.er-note {{
+  margin-top: 12px; padding: 13px 16px; border-radius: 14px;
+  background: rgba(7,16,24,0.75); border: 1px solid rgba(255,212,59,0.42);
+  font-size: 14.3px; color: #e9f0ff; line-height: 1.54;
+}}
+.key-item {{
+  padding: 12px 16px; border-radius: 13px; margin-bottom: 10px;
+  background: rgba(7,16,24,0.74); border: 1px solid rgba(186,208,255,0.18);
+  font-size: 14.5px; color: #e4edfc; line-height: 1.54;
+}}
+</style></head><body><div class="canvas">
+<div class="bg-glow-tl"></div><div class="bg-glow-tr"></div>
+<div class="title">✂️ 远近心理距离“双向交叉线” × 第一卷四把钥匙总合拢</div>
+<div class="subtitle">McGraw et al. (2012) 五组距离实验 · Katie Watson (2011) 急诊科黑色幽默底线 · 第一卷收官总图</div>
+
+<div class="v1-grid">
+  <div class="card card-blue" style="padding:22px 24px;display:flex;flex-direction:column">
+    <span class="badge b-blue">McGraw et al. (2012) · “悲剧加时间”只说对了一半</span>
+    <div class="sec-t">📈 小狼狈拉近才够味，大麻烦拉远才脱险</div>
+
+    <svg viewBox="0 0 620 268" width="100%" height="252" style="display:block">
+      <text x="16" y="20" fill="#c8d4e8" font-size="13.5" font-weight="600">▲ 好笑程度</text>
+      <line x1="40" y1="216" x2="594" y2="216" stroke="#5c7099" stroke-width="2"/>
+      <line x1="40" y1="216" x2="40" y2="32" stroke="#5c7099" stroke-width="2"/>
+
+      <!-- Mild mishap: close = high, far = low -->
+      <path d="M 74 66 C 215 92, 365 182, 542 198" fill="none" stroke="#2ed7bd" stroke-width="4.2" stroke-linecap="round"/>
+      <circle cx="74" cy="66" r="7" fill="#2ed7bd" stroke="#fff" stroke-width="2"/>
+      <circle cx="542" cy="198" r="5.5" fill="#6c7e9c"/>
+      <rect x="56" y="28" width="224" height="27" rx="7" fill="#091f24" stroke="#2ed7bd" stroke-opacity="0.6"/>
+      <text x="168" y="46" text-anchor="middle" fill="#63f5df" font-size="13.2" font-weight="700">🩹 轻度小狼狈：越近越好笑</text>
+
+      <rect x="364" y="136" width="222" height="26" rx="6" fill="#071018" stroke="#5c7099" stroke-opacity="0.45"/>
+      <text x="475" y="154" text-anchor="middle" fill="#9fb0cc" font-size="12.3">↓ 太远无聊：“十年前外地人撞门”</text>
+
+      <!-- Severe tragedy: close = low, far = high -->
+      <path d="M 74 198 C 225 178, 375 94, 542 66" fill="none" stroke="#ffd43b" stroke-width="4.2" stroke-linecap="round"/>
+      <circle cx="542" cy="66" r="7" fill="#ffd43b" stroke="#fff" stroke-width="2"/>
+      <circle cx="74" cy="198" r="5.5" fill="#ff9b52"/>
+      <rect x="334" y="28" width="244" height="27" rx="7" fill="#211c08" stroke="#ffd43b" stroke-opacity="0.6"/>
+      <text x="456" y="46" text-anchor="middle" fill="#ffe066" font-size="13.2" font-weight="700">🌪️ 重度大麻烦：拉远才变笑谈</text>
+
+      <rect x="52" y="136" width="198" height="26" rx="6" fill="#071018" stroke="#ff9b52" stroke-opacity="0.45"/>
+      <text x="151" y="154" text-anchor="middle" fill="#ffc18a" font-size="12.3">↓ 太近扎心：“刚被裁 / 真摔伤”</text>
+
+      <text x="108" y="238" text-anchor="middle" fill="#9fb0cc" font-size="12.5">近（五分钟前 · 我自己 · 真事）</text>
+      <text x="496" y="238" text-anchor="middle" fill="#9fb0cc" font-size="12.5">远（多年后 · 他人 · 夸张假想“跨年”）</text>
+      <text x="316" y="262" text-anchor="middle" fill="#c8d4e8" font-size="13.5" font-weight="600">心理距离（时间 · 空间 · 亲疏 · 假想度） →</text>
+    </svg>
+
+    <div class="er-note">
+      🚑 <strong>急诊室黑色幽默人伦底线（Watson 2011）：</strong> 只许火线上受煎熬的一线人员退回<strong>后台休息室</strong>冲着死神与荒唐流程抱团喘气；严禁安全高位者站在前台拿弱者的真伤口找乐子。
+    </div>
+  </div>
+
+  <div class="card card-teal" style="padding:22px 24px;display:flex;flex-direction:column">
+    <span class="badge b-teal">第一卷收官 · 身体与大脑里的四把钥匙</span>
+    <div class="sec-t">🗝️ 触发人类发笑的完整链条（零术语版）</div>
+
+    <div class="key-item">
+      <strong>① 第 1 章 · 被自己骗到才好笑</strong><br>
+      前半句故意留白，哄你顺着习惯暗中补进默认画面，结尾突然穿帮（抓错奖赏）。
+    </div>
+
+    <div class="key-item">
+      <strong>② 第 2 章 · 老喇叭与发奖员</strong><br>
+      信号越过烂梗刹车，触发多巴胺发奖员，借用哺乳动物古老打闹喇叭拉动横膈膜挤出内啡肽止痛。
+    </div>
+
+    <div class="key-item">
+      <strong>③ 第 3 章 · 半秒松开与 1.5 秒留白</strong><br>
+      卡在 <strong>0.5～1.2 秒</strong>跨半步高速折叠信息，包袱钉在句末即停，留 <strong>1.5 秒</strong>放脑内电影。
+    </div>
+
+    <div class="key-item" style="border-color:rgba(46,215,189,0.65);margin-bottom:0">
+      <strong>④ 第 4 章 · 红绿双灯同亮与远近调距</strong><br>
+      既要有实话加痛处（红灯），又要安全无害（绿灯）→ 下一卷正式进厨房拆<strong>八种喜剧招式</strong>！
+    </div>
+  </div>
+</div>
+</div></body></html>
+"""
+
+
 def main() -> None:
     with sync_playwright() as p:
         browser = launch_browser(p)
@@ -1465,6 +1632,8 @@ def main() -> None:
             render_card(browser, L02_BOOK_CARD2_HTML, ASSETS_DIR / "L02_book_card2_brain_lesions_and_fmri.png", width=1456)
             render_card(browser, L03_BOOK_CARD1_HTML, ASSETS_DIR / "L03_book_card1_inverted_u_and_15s_blank.png", width=1456)
             render_card(browser, L03_BOOK_CARD2_HTML, ASSETS_DIR / "L03_book_card2_compression_and_cutting.png", width=1456)
+            render_card(browser, L04_BOOK_CARD1_HTML, ASSETS_DIR / "L04_book_card1_hobbes_freud_and_bvt.png", width=1456)
+            render_card(browser, L04_BOOK_CARD2_HTML, ASSETS_DIR / "L04_book_card2_distance_cross_and_vol1_map.png", width=1456)
         finally:
             browser.close()
 
