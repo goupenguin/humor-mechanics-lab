@@ -59,7 +59,7 @@ flowchart LR
 可以直接在线阅读已发布的研讨课讲义：
 - [第一讲｜为什么“回家看见空调漏水”不好笑？——从康德、Suls 两阶段模型到 MIT 心智排错论](course/lecture_01_epistemic_debugging.md)
 - [第一讲原典专章｜《Inside Jokes》五大支柱及康德、Suls、ACL 2024 最佳论文深度拆读](course/lecture_01b_inside_jokes_and_primary_texts.md)
-- [第二讲｜多写五个字，笑点为什么就凉了？——脑成像双通路、理解难度倒 U 曲线与信息压缩进度理论](course/lecture_02_compression_and_timing.md)
+- [第四讲｜实话、痛处与安全线——从取笑别人、拿自己开涮到急诊室里的黑色玩笑](course/lecture_04_truth_pain_and_benign_violation.md)
 
 如需在本地跟进完整 12 讲课程或继续扩充数据库与对抗训练批次（仅依赖 Python 3 标准库自带的 `sqlite3`）：
 

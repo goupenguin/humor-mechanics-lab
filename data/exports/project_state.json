@@ -26,8 +26,8 @@
   },
   {
     "key": "current_lesson_id",
-    "value": "L03",
-    "updated_at": "2026-12-26T11:10:11Z"
+    "value": "L04",
+    "updated_at": "2027-01-01T08:01:59Z"
   },
   {
     "key": "next_batch_id",
@@ -41,8 +41,8 @@
   },
   {
     "key": "current_lecture",
-    "value": "L02",
-    "updated_at": "2026-12-26T17:53:06Z"
+    "value": "L04",
+    "updated_at": "2027-01-01T08:01:59Z"
   },
   {
     "key": "syllabus_version",
